@@ -1,7 +1,7 @@
 {
   "sourceId": "pandora-rivista",
   "sourceName": "Pandora Rivista",
-  "fetchedAt": "2026-11-28T01:38:14.663292+00:00",
+  "fetchedAt": "2026-11-28T22:31:05.501892+00:00",
   "items": [
     {
       "title": "Alessandro Vanoli - Iniziare da Oriente",
@@ -46,22 +46,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Ezio Mauro - Democrazie in crisi",
-      "url": "https://www.youtube.com/watch?v=BCv3DwoDy0c",
-      "description": "Ezio Mauro - giornalista e saggista - è stato ospite al Festival Essenziale/Presente 2025, che si è svolto dal 6 all'8 giugno a Fiorano Modenese, in dialogo con Daniele Molteni.\n\n🔔 Iscriviti al canale e attiva le notifiche per non perdere i prossimi video.\n\nPandora Rivista è un progetto che parla linguaggi diversi: una rivista cartacea, un archivio online, podcast, festival e ricerche. Scopri Pandora Rivista: https://www.pandorarivista.it \n\n📱 Puoi seguirci anche su:\n▸ Instagram https://www.insta",
-      "date": "2026-10-01",
-      "thumbnail": "https://i3.ytimg.com/vi/BCv3DwoDy0c/hqdefault.jpg",
-      "videoId": "BCv3DwoDy0c",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
@@ -193,6 +177,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Laura Imai Messina – I confini segreti del Giappone",
+      "url": "https://www.youtube.com/watch?v=I5bsGuNWZNE",
+      "description": "Laura Imai Messina e Simona Vinci – scrittrici – sono state ospiti dei Dialoghi di Pandora Rivista, dialogando a partire dal libro \"I confini segreti del Giappone\" (Einaudi) di Laura Imai Messina. \n\n🔔 Iscriviti al canale e attiva le notifiche per non perdere i prossimi video.\n\nPandora Rivista è un progetto che parla linguaggi diversi: una rivista cartacea, un archivio online, podcast, festival e ricerche. Scopri Pandora Rivista: https://www.pandorarivista.it \n\n📱 Puoi seguirci anche su:\n▸ Instagr",
+      "date": "2026-11-28",
+      "thumbnail": "https://i2.ytimg.com/vi/I5bsGuNWZNE/hqdefault.jpg",
+      "videoId": "I5bsGuNWZNE",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

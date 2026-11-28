@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-11-28T01:38:27.613560+00:00",
+  "fetchedAt": "2026-11-28T22:31:16.923837+00:00",
   "items": [
     {
       "title": "衣は、身体にいちばん近い文明システムである｜30年後のファッションを考える",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "人間が一日に話す言葉の数は年々減っている｜研究結果",
+      "url": "https://wired.jp/article/sz-what-scientists-learned-by-eavesdropping-on-thousands-of-people/",
+      "description": "科学者たちが何千もの人々の話を盗み聞きしてわかったのは、わたしたちが日常会話を失っていることだった──そんな研究結果を受けて、わたしは自分の生活を1週間録音してみた。",
+      "date": "Sat, 28 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -52,35 +68,35 @@
       }
     },
     {
-      "title": "気候変動で雪氷圏が「安全限界」を越えたいま、地球の“安定”に向けて必要なこと",
-      "url": "https://wired.jp/article/cryosphere-beyond-planetary-safe-operating-space/",
-      "description": "これまで人類文明を支えてきた氷床や海氷、積雪、永久凍土といった凍結した領域が安定状態から逸脱し、地球にとって安全とされる限界を超えた。その「安全限界」を国際研究チームが4つの指標で数値化し、気候政策に生かすよう提案している。",
-      "date": "Wed, 25 Nov 2026",
+      "title": "『GTA6』は、バードウォッチャーにとっての楽園だった",
+      "url": "https://wired.jp/article/gta-vi-birders-paradise/",
+      "description": "クルマを盗み、犯罪に手を染めるだけが『グランド・セフト・オートVI』の楽しみ方ではない。熱心なバードウォッチャーが、双眼鏡を手にゲームの世界に生息する62種の野鳥を探し求めた。",
+      "date": "Sat, 28 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "ジェフ・ベゾスが出資、「知能のアルゴリズム」を探す大胆な挑戦",
-      "url": "https://wired.jp/article/sz-jeff-bezos-is-funding-a-wild-hunt-for-the-brains-core-algorithm/",
-      "description": "5億ドルの資金を調達したスタートアップFlourishは、神経細胞を顕微鏡で観察することで、まったく新しいAIを生み出そうとしている。",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "アシックス × ヘラルボニー、草野絵美展ほか──編集部が注目する5つのトピック【WIRED INSIDER】",
+      "url": "https://wired.jp/article/insider-asics-heralbony-yuimanakazato-fancl-emikusano-shiro/",
+      "description": "最新のプロダクトから思考を揺さぶるイベントまで、編集部がいま注目するアレコレを紹介！",
+      "date": "Sat, 28 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -215,22 +231,6 @@
       "title": "AIが数学界屈指の難問「リーマン予想」を証明。人間はその解読に苦闘している",
       "url": "https://wired.jp/article/ai-solved-maths-most-famous-problem/",
       "description": "Anthropicの研究者がAIを使い、167年間未解決だったリーマン予想の証明を公開した。1,700万行に及ぶ証明は人間の直感に反する部分が多く、数学者たちが内容を理解するには数カ月かかるとみられている。",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "ジェンスン・フアン、CEO復帰後初の全社員集会で謝罪。「個人として極めて深刻な過ち」",
-      "url": "https://wired.jp/article/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return/",
-      "description": "NVIDIAのCEOに復帰したジェンスン・フアンは、社内規定に違反したことを認める一方、取締役会の判断の正当性を主張した。従業員への接し方や後継者計画にも言及したが、社内には依然として復帰への懸念が残る。",
       "date": "Wed, 25 Nov 2026",
       "thumbnail": "",
       "videoId": "",

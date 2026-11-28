@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-11-28T01:38:00.162415+00:00",
+  "fetchedAt": "2026-11-28T22:30:46.784081+00:00",
   "items": [
     {
       "title": "Ken Mogi: „Die größte Weisheit besteht darin, sich der eigenen Unwissenheit bewusst zu sein“",
@@ -68,6 +68,22 @@
       }
     },
     {
+      "title": "Mit Habermas das Klima retten",
+      "url": "https://www.philomag.de/artikel/mit-habermas-das-klima-retten",
+      "description": "Unser demokratisches System ist oft träge und schwerfällig. Hat es ausgedient, wenn es darum geht, effektiv gegen die Klimakrise vorzugehen? Keineswegs, argumentiert Friederike Otto. Demokratie ist nicht das Hindernis, sondern die Lösung des Problems.",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
       "title": "KI-gemanagte Arbeit",
       "url": "https://www.philomag.de/artikel/ki-gemanagte-arbeit",
       "description": "Der Einsatz von künstlicher Intelligenz in der Arbeitswelt hat drastische Folgen. Er wirkt sich auf soziale Praktiken, die kollektive Identität unter den Beschäftigten und ihr politisches Engagement aus. Ist das Ergebnis ein entpolitisiertes, isoliertes und algorithmengesteuertes Berufsleben? Eine kritische Analyse.",
@@ -94,22 +110,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Mit Habermas das Klima retten",
-      "url": "https://www.philomag.de/artikel/mit-habermas-das-klima-retten",
-      "description": "Unser demokratisches System ist oft träge und schwerfällig. Hat es ausgedient, wenn es darum geht, effektiv gegen die Klimakrise vorzugehen? Keineswegs, argumentiert Friederike Otto. Demokratie ist nicht das Hindernis, sondern die Lösung des Problems.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20

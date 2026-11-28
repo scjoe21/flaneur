@@ -1,7 +1,7 @@
 {
   "sourceId": "leparoleelecose",
   "sourceName": "Le parole e le cose",
-  "fetchedAt": "2026-11-28T01:38:05.443723+00:00",
+  "fetchedAt": "2026-11-28T22:30:53.199169+00:00",
   "items": [
     {
       "title": "La lotta è la realtà dell’amore. Note sull’avvenire della filosofia in accademia a partire da un testo di Bertrando Spaventa",
@@ -14,22 +14,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Vita vecchia e nuova di Lamberto Pignotti",
-      "url": "https://www.leparoleelecose.it/vita-vecchia-e-nuova-di-lamberto-pignotti/",
-      "description": "La storia di Lamberto Pignotti si guarda come un lungo piano-sequenza. Uno imbraccia la macchina e va incontro agli eventi, li riprende senza interruzioni seguendo un andamento continuo. Guarda le cose dal suo punto di vista, che naturalmente è soggettivo ma oggettivamente comune. Lui, fiorentino di nascita (1926) e oggi romano …  read more  \"Vita vecchia e nuova di Lamberto Pignotti\" \n Source",
-      "date": "Wed, 18 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -97,6 +81,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Francesco Guccini, l’ultimo crepuscolare",
+      "url": "https://www.leparoleelecose.it/francesco-guccini-lultimo-crepuscolare/",
+      "description": "È appena uscito il numero 70 di «Gradiva. International Journal of Italian Poetry». Pubblichiamo l’editoriale di Alessandro Carrera, dedicato a Francesco Guccini. Più di dieci anni fa ho insegnato, nella mia università, un corso sulle vite parallele della poesia e della canzone italiana dagli anni Cinquanta ad oggi. Per ragioni …  read more  \"Francesco Guccini, l’ultimo crepuscolare\" \n Source",
+      "date": "Sat, 28 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
