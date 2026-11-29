@@ -1,7 +1,7 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-11-28T22:31:08.092434+00:00",
+  "fetchedAt": "2026-11-29T23:06:27.395608+00:00",
   "items": [
     {
       "title": "How AI has made us rethink what 'intelligence' is | Pasterski, Lawson, Borowski, Wooldridge",
@@ -164,22 +164,6 @@
       }
     },
     {
-      "title": "Žižek's Favourite Stalinist Joke",
-      "url": "https://www.youtube.com/shorts/YOKJr_ZTk2c",
-      "description": "With a free trial, you can watch the full [debate/talk] NOW at https://iai.tv/video/nature-friend-or-foe?utm_source=YouTube&utm_medium=description\n\n#stalinism #communism #philosophy #comedy #jokes",
-      "date": "2026-11-18",
-      "thumbnail": "https://i2.ytimg.com/vi/YOKJr_ZTk2c/hqdefault.jpg",
-      "videoId": "YOKJr_ZTk2c",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "What is the Egoist Machine? | Erin Meryl McGurk",
       "url": "https://www.youtube.com/shorts/Zuv-lbRQm9E",
       "description": "Listen to the full interview here: https://pfot.riverside.com/ \n\n#education #study #philosophy #politics\n\n@erinmerylstudy",
@@ -225,6 +209,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "Alan Turing was wrong | Hilary Lawson",
+      "url": "https://www.youtube.com/shorts/J1bfGshwvKY",
+      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/the-hype-and-limits-of-ai?utm_source=YouTube&utm_medium=description\n\n#ai #artificialintelligence #intelligence",
+      "date": "2026-11-29",
+      "thumbnail": "https://i3.ytimg.com/vi/J1bfGshwvKY/hqdefault.jpg",
+      "videoId": "J1bfGshwvKY",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

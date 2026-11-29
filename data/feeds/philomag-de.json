@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-11-28T22:30:46.784081+00:00",
+  "fetchedAt": "2026-11-29T23:05:52.762518+00:00",
   "items": [
     {
       "title": "Ken Mogi: „Die größte Weisheit besteht darin, sich der eigenen Unwissenheit bewusst zu sein“",
@@ -16,22 +16,6 @@
         "phil": 5,
         "flaneur": 4,
         "novelty": 0,
-        "total": 34
-      }
-    },
-    {
-      "title": "Liebe in Zeiten der Rackets",
-      "url": "https://www.philomag.de/artikel/liebe-zeiten-der-rackets",
-      "description": "Skrupelloses Machtstreben und grotesker US-Alltagswahnsinn bestimmen seit jeher die Welt von GTA. In der langen Wartezeit auf den neuesten Teil hat die Wirklichkeit die Satire der Spiele in beiderlei Hinsicht längst eingeholt. GTA 6 reagiert darauf, indem es seiner zynischen Weltsicht eine Liebesgeschichte entgegensetzt.",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 34,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 5,
         "total": 34
       }
     },
@@ -164,6 +148,22 @@
       }
     },
     {
+      "title": "Der schmutzige Körper der KI",
+      "url": "https://www.philomag.de/artikel/der-schmutzige-koerper-der-ki",
+      "description": "Rechenzentren sind ökologisch verheerend und ökonomisch fragwürdig. Dennoch werden sie gerade überall gebaut. Steckt dahinter die Sehnsucht nach dem großen Anderen, der uns beherrscht und umfängt? Zeit für eine Entzauberung.",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
       "title": "Kuscheln statt KI",
       "url": "https://www.philomag.de/artikel/kuscheln-statt-ki",
       "description": "Ausgelagerte Entscheidungen, Chatbots als Freunde, die Natur als Nebensache: Das Silicon Valley beschert uns eine Existenz ohne Verbundenheit. Doch es gibt einen Ausweg – zu erkennen, was das Leben lebenswert macht.",
@@ -212,19 +212,19 @@
       }
     },
     {
-      "title": "Der schmutzige Körper der KI",
-      "url": "https://www.philomag.de/artikel/der-schmutzige-koerper-der-ki",
-      "description": "Rechenzentren sind ökologisch verheerend und ökonomisch fragwürdig. Dennoch werden sie gerade überall gebaut. Steckt dahinter die Sehnsucht nach dem großen Anderen, der uns beherrscht und umfängt? Zeit für eine Entzauberung.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Michel de Montaigne über das sinnvolle Leben",
+      "url": "https://www.philomag.de/artikel/michel-de-montaigne-ueber-das-sinnvolle-leben",
+      "description": "",
+      "date": "Sun, 29 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
+        "daily": 0,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {

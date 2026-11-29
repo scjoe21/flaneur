@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-11-28T22:30:41.589897+00:00",
+  "fetchedAt": "2026-11-29T23:05:45.643015+00:00",
   "items": [
     {
       "title": "Edward Bernays, le manipulateur",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 39
+      }
+    },
+    {
+      "title": "La question qui met l'ambiance",
+      "url": "https://www.youtube.com/shorts/u4JhltJtcmo",
+      "description": "Vous préférez que votre partenaire couche avec vous en pensant à quelqu'un d'autre, ou qu'il couche avec quelqu'un d'autre en pensant à vous ? Dans cette vidéo, je vous explique pourquoi cette question est si difficile, et pourquoi ce qui définit l'amour, c'est le désir de possession.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « L'ÎLE DE LA TENTATION - Comprendre l'infidélité » : https://youtu.be/4fP8XOEapdU\n\n#philosophie #précepteur #amour #couple #jalousie #possess",
+      "date": "2026-11-29",
+      "thumbnail": "https://i2.ytimg.com/vi/u4JhltJtcmo/hqdefault.jpg",
+      "videoId": "u4JhltJtcmo",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 35
       }
     },
     {
@@ -80,22 +96,6 @@
         "phil": 10,
         "flaneur": 0,
         "novelty": 5,
-        "total": 35
-      }
-    },
-    {
-      "title": "La colère ne résout rien",
-      "url": "https://www.youtube.com/shorts/nPaH18abdos",
-      "description": "Qui n'a jamais regretté des paroles prononcées sous le coup de la colère ? Dans cette vidéo, je vous lis un passage de mon livre sur le stoïcisme : pourquoi la colère aggrave ce qui l'a provoquée, et comment elle devient le soldat de l'ego.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de mon livre « Les 10 principes du stoïcisme pour rester maître de soi » : https://amzn.to/4eav3pd (lien rémunéré par Amazon)\n\n#philosophie #précepteur #stoïcisme #colère #ego #sénèque #émotions",
-      "date": "2026-11-10",
-      "thumbnail": "https://i3.ytimg.com/vi/nPaH18abdos/hqdefault.jpg",
-      "videoId": "nPaH18abdos",
-      "priority": 35,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
         "total": 35
       }
     },

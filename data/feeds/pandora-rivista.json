@@ -1,7 +1,7 @@
 {
   "sourceId": "pandora-rivista",
   "sourceName": "Pandora Rivista",
-  "fetchedAt": "2026-11-28T22:31:05.501892+00:00",
+  "fetchedAt": "2026-11-29T23:06:24.087749+00:00",
   "items": [
     {
       "title": "Alessandro Vanoli - Iniziare da Oriente",
@@ -30,22 +30,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Nadia Urbinati, Luca Baldissara e Carlo Altini - Nata democratica",
-      "url": "https://www.youtube.com/watch?v=QdytxI9KuPA",
-      "description": "Nadia Urbinati - politologa -, Luca Baldissara - storico contemporaneista - e Carlo Altini - storico della filosofia - sono stati ospiti al Festival Essenziale/Presente 2026, che si è svolto dal 4 al 7 giugno a Fiorano Modenese, in un dialogo a partire dal libro “'Nata democratica\" (il Mulino) di Nadia Urbinati e Luca Baldissara.\n\n🔔 Iscriviti al canale e attiva le notifiche per non perdere i prossimi video.\n\nPandora Rivista è un progetto che parla linguaggi diversi: una rivista cartacea, un arch",
-      "date": "2026-10-04",
-      "thumbnail": "https://i2.ytimg.com/vi/QdytxI9KuPA/hqdefault.jpg",
-      "videoId": "QdytxI9KuPA",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
@@ -177,6 +161,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Marcella Cocchi, Massimo Giannini e Piero Ignazi - I partiti dall’altare alla polvere",
+      "url": "https://www.youtube.com/watch?v=DMN8Q6SwWiA",
+      "description": "Piero Ignazi - politologo - e Massimo Giannini - giornalista e saggista - sono stati ospiti al Festival del Presente 2026, che si è svolto dal 1 al 18 ottobre a Bologna, in un dialogo moderato da Marcella Cocchi a partire dal libro \"Alle urne alle urne! I partiti dall'altare alla polvere\" (il Mulino) di Piero Ignazi.\n\n🔔 Iscriviti al canale e attiva le notifiche per non perdere i prossimi video.\n\nPandora Rivista è un progetto che parla linguaggi diversi: una rivista cartacea, un archivio online, ",
+      "date": "2026-11-29",
+      "thumbnail": "https://i1.ytimg.com/vi/DMN8Q6SwWiA/hqdefault.jpg",
+      "videoId": "DMN8Q6SwWiA",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

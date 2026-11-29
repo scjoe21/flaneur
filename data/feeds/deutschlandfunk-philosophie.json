@@ -1,7 +1,7 @@
 {
   "sourceId": "deutschlandfunk-philosophie",
   "sourceName": "Sein und Streit (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-11-28T22:30:45.118895+00:00",
+  "fetchedAt": "2026-11-29T23:05:50.337657+00:00",
   "items": [
     {
       "title": "Digitale neue Welt: Smartphones zielen auf das Kind in uns",
@@ -52,6 +52,22 @@
       }
     },
     {
+      "title": "130 Jahre Sprechblase: Als die Bilder sprechen lernten",
+      "url": "https://www.deutschlandfunkkultur.de/130-jahre-sprechblase-als-die-bilder-sprechen-lernten-100.html",
+      "description": "Der Comic „The Yellow Kid“, erschienen 1896, gilt als Geburtsstunde der Sprechblase – einer Kulturtechnik, die mittlerweile so unseren Alltag bestimmt, dass wir kaum darüber nachdenken. Grund für eine philosophische Würdigung, meint Andrea Roedig. Roedig, Andrea www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 23,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 23
+      }
+    },
+    {
       "title": "100 Jahre Foucault – Sein Denken prägt die Gegenwart bis heute",
       "url": "https://www.deutschlandfunkkultur.de/michel-foucault-auf-der-buchmesse-die-bedingungen-der-gegenwart-denken-100.html",
       "description": "Michel Foucault ist zu seinem 100. Geburtstag längst ein philosophischer Klassiker geworden – aber einer, dessen Grundideen immer wieder aktualisiert werden können. Was hätte er zur Krise der Demokratie und dem Phänomen der Macht heute zu sagen? Aguigah, René www.deutschlandfunkkultur.de, Sein und Streit",
@@ -62,22 +78,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Zum 100. Geburtstag Michel Foucaults: Das Lachen des Philosophen",
-      "url": "https://www.deutschlandfunkkultur.de/zum-100-geburtstag-michel-foucaults-das-lachen-des-philosophen-100.html",
-      "description": "Wenige Denker sind heute so einflussreich wie Michel Foucault (1926-1984) mit seinen Gedanken zu Macht und Biopolitik, Selbstsorge und Sexualität. Ulrich Johannes Schneider hat ihn noch live erlebt und weiß: Wer ihm zuhört, findet auch Humor. Aguigah, René; Schneider, Ulrich Johannes www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 04 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
@@ -132,19 +132,19 @@
       }
     },
     {
-      "title": "Wo beginnt, wo endet politische Verantwortung?",
-      "url": "https://www.deutschlandfunkkultur.de/philosophicum-lech-dialog-wo-beginnt-wo-endet-politische-verantwortung-100.html",
-      "description": "Rechtsruck, Klimakrise und KI-Revolution: Die liberale Demokratie steht unter Druck. Die Journalistin Anna Schneider und der Philosoph Stefan Gosepath diskutieren kontrovers über Horizonte sowie Grenzen politischer Verantwortung.  Miller, Simone www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 27 Sep 2026",
+      "title": "Konservative in den USA – Auf dem Weg in die Post-Trump-Ära",
+      "url": "https://www.deutschlandfunkkultur.de/konservatives-denken-in-den-usa-auf-dem-weg-in-die-post-trump-aera-100.html",
+      "description": "Die \"Midterms\" haben die Post-Trump-Ära eingeläutet. Wohin bewegt sich das konservative Denken in den USA? Kann es sich aus dem populistischen Würgegriff lösen? Ein Gespräch mit Claudia Brühwiler, Professorin für Politische Theorie und Amerikanistik. Eilenberger, Wolfram; Brühwiler, Claudia www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 29 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
+        "daily": 0,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {
@@ -177,6 +177,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Adorno-Vorlesungen: Melinda Cooper über die Anachronismen in unserer Zeit",
+      "url": "https://www.deutschlandfunkkultur.de/adorno-vorlesungen-melinda-cooper-ueber-die-anachronismen-in-unserer-zeit-100.html",
+      "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://www.deutschlandfunkkultur.de/menschsein-im-ai-zeitalter-was-eine-ki-niemals-koennte-100.html",
       "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 18 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Gefährliche KI: Bombenstimmung im Silicon Valley",
-      "url": "https://www.deutschlandfunkkultur.de/gefaehrliche-ki-bombenstimmung-im-silicon-valley-100.html",
-      "description": "Pollmann, Arnd www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 20 Sep 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

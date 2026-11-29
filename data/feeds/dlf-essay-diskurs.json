@@ -1,7 +1,7 @@
 {
   "sourceId": "dlf-essay-diskurs",
   "sourceName": "Essay und Diskurs (Deutschlandfunk)",
-  "fetchedAt": "2026-11-28T22:31:03.871990+00:00",
+  "fetchedAt": "2026-11-29T23:06:20.442874+00:00",
   "items": [
     {
       "title": "Wer sind wir, und wenn ja, wie viele? Über die Möglichkeit kollektiver Identität in pluralen Gesellschaften",
@@ -84,22 +84,6 @@
       }
     },
     {
-      "title": "Im Reinen sein - Gefiltertes Leben: Wie viel Gutes ist zu viel?",
-      "url": "https://www.deutschlandfunk.de/gefiltertes-leben-wie-viel-gutes-ist-zu-viel-100.html",
-      "description": "Je dicker die Luft, desto mehr filtern wir. Doch je mehr wir filtern, desto dünnhäutiger werden wir. Sind die Filter der Neuzeit die Lösung unserer Probleme? Oder verlieren wir durch ein möglichst störungsfreies Dasein die Fähigkeit zum Überleben? Von Liv Apollonia Scharbatke www.deutschlandfunk.de, Essay und Diskurs",
-      "date": "Sun, 23 Aug 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
       "title": "Kleider machen Macht – Eine politische Geschichte der Mode",
       "url": "https://www.deutschlandfunk.de/kleider-machen-macht-eine-politische-geschrichte-der-mode-100.html",
       "description": "Wenn die Geschichte der Mode politisch erzählt wird, dann wird sie zu einer Geschichte der Ordnung, so Diana Weis, Professorin für Modejournalismus. Sie erklärt unter anderem, warum es ein Irrtum ist, dass Mode Ausdruck von Individualität ist. Weis, Diana; Jantschek, Thorsten www.deutschlandfunk.de, Essay und Diskurs",
@@ -161,6 +145,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 19
+      }
+    },
+    {
+      "title": "Kulturkampf mit dem Rotstift - Wer zahlt den Preis für die Sparpolitik?",
+      "url": "https://www.deutschlandfunk.de/kulturkampf-mit-dem-rotstift-wer-zahlt-den-preis-fuer-die-sparpolitik-102.html",
+      "description": "Der Staat in den aktuellen Krisen „muss sparen“. Zu den Sparmaßnahmen gehört auf allen Ebenen der Politik, vom Bund bis in die Gemeinden, die Kultur. Um diese Sparmaßnahmen zu rechtfertigen, findet ein schleichender Paradigmenwechsel statt. Metz, Markus; Seeßlen, Georg www.deutschlandfunk.de, Essay und Diskurs",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {

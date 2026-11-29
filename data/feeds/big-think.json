@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-11-28T22:30:59.067670+00:00",
+  "fetchedAt": "2026-11-29T23:06:13.848254+00:00",
   "items": [
     {
       "title": "How propagandists weaponize archaeology to rewrite the past",
@@ -25,22 +25,6 @@
       "description": "When was the last time you did nothing? By that, I don’t mean scrolling through social media, mowing the lawn, or fretting over the latest office drama. I mean a do-nothingness with no purpose and no goal other than to just enjoy being.  \n If you’re like most modern adults, you’ll likely have trouble recalling such a luxurious moment, and even if you could, would you openly admit it? The more you think about it, the more you realize how incredibly difficult it is not only to find the time for no",
       "date": "Tue, 24 Nov 2026",
       "thumbnail": "https://bigthink.com/wp-content/uploads/2023/02/niksen.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "The universe built its own telescope out of space and time",
-      "url": "https://bigthink.com/series/the-big-think-interview/telescopes-universe-past/",
-      "description": "When you see the sun, you’re seeing it as it was eight minutes ago. When you see the Andromeda galaxy, the light reaching your eyes left 2.5 million years ago. Astronomer Michelle Thaller, who spent 28 years at NASA, explains why everyone who looks at the sky is looking back in time. She also explains how today’s telescopes can now see the universe as it was more than 12 billion years ago. \n This video  The universe built its own telescope out of space and time  is featured on  Big Think .",
-      "date": "Tue, 24 Nov 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/11/A1-Web-Thaller.jpg?quality=85&w=640",
       "videoId": "",
       "priority": 30,
       "scoreDetail": {
@@ -113,6 +97,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 10
+      }
+    },
+    {
+      "title": "Be more like “Fat Philippe”",
+      "url": "https://bigthink.com/mini-philosophy/be-more-like-fat-philippe/",
+      "description": "A Frenchman changed my life. I didn’t really know it then, but these things take time. Stratification, the botanists call it — when a seed needs the right conditions to grow roots. And when I was in my early 20s, a Frenchman stratified my life. \n For years, someone named Lucy managed to find every conceivable way to infuriate me. I couldn’t tell if it was an intentional kind of micro-bullying or if we were just two incompatible humans forced together too often, but either way, she brought my blo",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/11/TSE-3_lead-wine-glass.png?quality=80&w=640",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 5
       }
     },
     {

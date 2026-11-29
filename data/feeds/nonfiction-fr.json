@@ -1,7 +1,7 @@
 {
   "sourceId": "nonfiction-fr",
   "sourceName": "Nonfiction.fr",
-  "fetchedAt": "2026-11-28T22:31:02.162160+00:00",
+  "fetchedAt": "2026-11-29T23:06:18.205390+00:00",
   "items": [
     {
       "title": "Anton Jäger et Olivier Roy : comment refaire du collectif ?",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 10,
         "total": 30
+      }
+    },
+    {
+      "title": "Diego Muzzio, ou l’écriture comme expérience",
+      "url": "https://www.nonfiction.fr/article-12937-diego-muzzio-ou-lecriture-comme-experience.htm",
+      "description": "Entre déracinement, lenteur de la création et contraintes éditoriales, l’écrivain argentin Diego Muzzio interroge le sens et les conditions de l’acte d’écrire. Deux ou trois lignes : c’est parfois à cela que se résume le résultat de plusieurs heures de travail pour Diego Muzzio. À rebours d’une époque qui érige la productivité et la rapidité d’exécution en valeurs cardinales, l’écrivain argentin revendique le droit pour la création littéraire de prendre son temps. \r\n\r\n Né à Buenos Aires et insta",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 29,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 29
       }
     },
     {
@@ -49,38 +65,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
-      }
-    },
-    {
-      "title": "Saint-Nazaire au travail : nourrir et régaler avec les produits d’ici",
-      "url": "https://www.nonfiction.fr/article-12888-saint-nazaire-au-travail-nourrir-et-regaler-avec-les-produits-dici.htm",
-      "description": "La Compagnie «    Pourquoi se lever le matin    ! » s’est donné pour but d’apporter le point de vue du travail, exprimé par ceux qui le font, dans les débats qui agitent notre société : santé, alimentation, enseignement, transport, énergie, solidarité…  \r\n\r\n  Cette première série s’intéresse à la fabrique d’un territoire par le travail : à Saint-Nazaire, c’est toute une société qui se ramifie autour des chantiers de l’Atlantique, où se croisent et collaborent des métiers d’une infinie diversité.",
-      "date": "Mon, 19 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Patrick Modiano : des trous dans la mémoire",
-      "url": "https://www.nonfiction.fr/article-12880-patrick-modiano-des-trous-dans-la-memoire.htm",
-      "description": "* Myriam Anissimov a également publié une  critique  du roman de Patrick Modiano.  \r\n\r\n Avec ce roman   dont le narrateur parle de lui-même à la troisième personne, le prix Nobel de littérature 2014 poursuit sa méditation sur la mémoire, l’identité, la solitude et le poids du silence. \r\n\r\n  Un «  spectateur nocturne  »  \r\n\r\n «  Depuis quand Van Walle avait-il l’impression que le monde ne lui apparaissait plus qu’à travers une vitre ? Il essayait de remonter le cours des années. Depuis cinq, dix ",
-      "date": "Sat, 17 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 23,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 23
       }
     },
     {
@@ -145,6 +129,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 14
+      }
+    },
+    {
+      "title": "« La Clémence de Titus » : Mozart, ou la grandeur fragile du pardon",
+      "url": "https://www.nonfiction.fr/article-12939-la-clemence-de-titus-mozart-ou-la-grandeur-fragile-du-pardon.htm",
+      "description": "Certaines œuvres révèlent leur beauté à qui sait dépasser les apparences. Longtemps restée dans l'ombre des grands opéras de Mozart,  La Clémence de Titus  méritait pourtant la place singulière qu’elle a su conquérir. Composé en 1791, soit quelques mois avant la mort de Mozart, cet ultime  opera seria  promet bien plus qu’une célébration des vertus d’un souverain. Derrière le récit édifiant d’un empereur qui préfère le pardon à la vengeance, Mozart fait entendre une musique traversée par le dout",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

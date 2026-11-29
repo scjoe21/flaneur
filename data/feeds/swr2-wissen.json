@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-11-28T01:38:14.574816+00:00",
+  "fetchedAt": "2026-11-29T23:06:23.864462+00:00",
   "items": [
     {
       "title": "Wirecard und Cum-Ex – Warum Wirtschaftsbetrug so einfach ist",
@@ -52,22 +52,6 @@
       }
     },
     {
-      "title": "Eltern-Blogs und Momfluencer – Wie Social Media die Erziehung beeinflusst",
-      "url": "https://www.swr.de/swrkultur/wissen/eltern-blogs-und-momfluencer-wie-social-media-die-erziehung-beeinflusst-100.html",
-      "description": "Wenn Eltern heute zu Geburt, Schwangerschaft und Erziehung Fragen haben, landen sie schnell bei Influencern. Die Inhalte sind aber oft kommerziell, widersprüchlich oder gar falsch.",
-      "date": "Thu, 12 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
       "title": "Neue Prüfungskultur – Wie Schule Leistung zeitgemäß bewerten kann",
       "url": "https://www.swr.de/swrkultur/wissen/neue-pruefungskultur-wie-schule-leistung-zeitgemaess-bewerten-kann-100.html",
       "description": "Erste Schulen setzen auf eine neue Prüfungskultur, z.B. mit Lerntagebüchern statt Klassenarbeiten. Bei Abschlussprüfungen aber gibt es kaum Spielraum.",
@@ -97,6 +81,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 24
+      }
+    },
+    {
+      "title": "Wie sich Menschenrechte verändern",
+      "url": "https://www.swr.de/swrkultur/wissen/wie-sich-menschenrechte-veraendern-100.html",
+      "description": "Ob wir über die Überwachungssoftware Palantir reden oder über eine Klarnamenpflicht – bei diesen Themen sind Menschenrechte berührt, an die früher niemand dachte.",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {

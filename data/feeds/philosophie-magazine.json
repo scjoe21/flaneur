@@ -1,8 +1,24 @@
 {
   "sourceId": "philosophie-magazine",
   "sourceName": "Philosophie Magazine",
-  "fetchedAt": "2026-11-28T22:30:42.127759+00:00",
+  "fetchedAt": "2026-11-29T23:05:47.428888+00:00",
   "items": [
+    {
+      "title": "Comment résiste une démocratie ?",
+      "url": "https://www.philomag.com/articles/comment-resiste-une-democratie",
+      "description": "",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "Santé mentale : bienvenue dans l’âge du spectre",
       "url": "https://www.philomag.com/articles/sante-mentale-bienvenue-dans-lage-du-spectre",
@@ -33,22 +49,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
-      }
-    },
-    {
-      "title": "Ma petite-fille, la méthode et Spinoza",
-      "url": "https://www.philomag.com/articles/ma-petite-fille-la-methode-et-spinoza",
-      "description": "",
-      "date": "Sun, 15 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
       }
     },
     {

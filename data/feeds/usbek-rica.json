@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-11-28T22:30:42.426776+00:00",
+  "fetchedAt": "2026-11-29T23:05:47.552779+00:00",
   "items": [
     {
       "title": "Et si la meilleure manière de prévenir la dépression, c’était de réduire les inégalités de genre ?",
@@ -100,22 +100,6 @@
       }
     },
     {
-      "title": "Faut-il dire la vérité à une personne fan d’un chanteur qui se révèle être une IA ?",
-      "url": "https://usbeketrica.com/fr/article/faut-il-dire-la-verite-a-une-personne-fan-d-un-chanteur-qui-se-revele-etre-une-ia",
-      "description": "TRIBUNE // L'impératif de vérité doit-il primer au risque de détruire une émotion réelle ? C'est la question que se pose Marius Bertolucci, Maître de Conférences en Sciences de Gestion à l'Institut de Management Public et Gouvernance Territoriale, lorsqu'il découvre qu'un chanteur de blues dont les chansons émeuvent son ami est en réalité une IA.",
-      "date": "Thu, 12 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 15
-      }
-    },
-    {
       "title": "AVANT-POSTE",
       "url": "https://usbeketrica.com/fr/article/competences-un-bien-commun",
       "description": "Dans cet épisode d’Avant-poste, le podcast de l’Unédic, la journaliste Léa Lejeune reçoit Samuel Durand, réalisateur et spécialiste du futur du travail. Au cœur de leur échange : la question des compétences, qui ne relève plus seulement des parcours individuels, mais devient un enjeu collectif, au cœur de l’équilibre du marché du travail.",
@@ -177,6 +161,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Faut-il achever la Ve République ?",
+      "url": "https://usbeketrica.com/fr/article/faut-il-achever-la-veme-republique",
+      "description": "ARCHIVE // Au XXIe siècle, pas de démocratie digne de ce nom sans constitution. Mais ces textes fondateurs sont-ils des outils d’émancipation ou de domination ? Nous avons exploré le futur du constitutionnalisme avec la juriste Lauréline Fontaine et la députée Delphine Batho (Génération Écologie). Un entretien paru en avril 2025 dans les pages de FUTUR, le magazine d’Usbek & Rica.",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

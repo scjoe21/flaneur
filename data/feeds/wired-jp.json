@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-11-28T22:31:16.923837+00:00",
+  "fetchedAt": "2026-11-29T23:06:32.429796+00:00",
   "items": [
     {
       "title": "衣は、身体にいちばん近い文明システムである｜30年後のファッションを考える",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "AI時代、子どもたちは何をどう学ぶべきなのか？",
+      "url": "https://wired.jp/article/what-should-children-learn-without-ai/",
+      "description": "学校で紙の教科書やノートを使った学習への回帰が進む一方、AIを活用した「デジタル教師」の導入も模索されている。AIが教育に浸透するなか、子どもたちが身につけるべき能力と、その学び方が問い直されている。",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -65,6 +81,70 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "月の水氷や土壌を資源に。中国の研究チームが開発ロードマップを提案",
+      "url": "https://wired.jp/article/china-lunar-resource-development-roadmap-2050/",
+      "description": "中国の研究チームが、月を起点とする地球外資源の開発・利用に向けた3段階のロードマップを提案した。月の極域にある水氷の利用や、月の土壌からの酸素生成、資材製造を優先し、技術の実証を進める構想だ。",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "【まもなく本セール！】Amazonブラックフライデー2026 おすすめ目玉商品226選＆攻略法",
+      "url": "https://wired.jp/article/amazon-blackfriday-2026-preparation-3/",
+      "description": "Amazonブラックフライデー2026の本セールが11月30日に始まる。年に一度のビッグセールの攻略法と、チェックしておくべきおすすめの目玉商品を紹介しよう。",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "フェラーリは東京・六本木で誰の欲望に火をつけたのか",
+      "url": "https://wired.jp/article/ferrari-festival-tokyo-2026/",
+      "description": "17台のフェラーリが、東京ミッドタウンの芝生の広場に並んだ。Ferrari Festival Tokyo 2026は誰に何を届けたのか、跳ね馬の歴史、欲望、そしてAIというキーワードから読み解く。",
+      "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "小惑星の衝突から地球を守るには？ 探査機「Hera」が検証する軌道変更技術",
+      "url": "https://wired.jp/article/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems/",
+      "description": "ESAの探査機「Hera」は今年11月、NASAが2022年に成功させた軌道変更実験の舞台となった小惑星に到達した。2029年の小惑星アポフィスの地球接近を前に、地球防衛技術の実用化に向けた追跡調査が本格化している。",
+      "date": "Sat, 28 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -148,90 +228,10 @@
       }
     },
     {
-      "title": "【先行セール開催中！】Amazonブラックフライデー2026 おすすめ目玉商品196選＆攻略法",
-      "url": "https://wired.jp/article/amazon-blackfriday-2026-preparation-2/",
-      "description": "Amazonブラックフライデー2026の先行セールがスタートした。年に一度のビッグセールの攻略法と、事前にチェックしておくべきおすすめの目玉商品を紹介しよう。",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
       "title": "16歳でAIミサイル企業を創業、“殺害コスト”削減を目指す",
       "url": "https://wired.jp/article/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
       "description": "16歳のヘンリス・ダンズバーグスは高校を中退し、AI誘導ミサイルのスタートアップでYコンビネーターに採択された。ウクライナ侵攻を機に防衛分野に関心を抱き、欧米の同盟国を守る製品の開発を目指している。",
       "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AIの「潜在空間」は、いかにして人類の創造性を解き放つのか？──Latent Space｜WIRED Futures Conference 2026 レポート",
-      "url": "https://wired.jp/article/wired-futures-conference-2026-latent-space-keisuke-nagami-kent-kajitani/",
-      "description": "AIの「潜在空間」を探索すると、わたしたちのアイデアやアウトプットはどう変わりうるのか？ HATRAの長見佳祐とPOSTS代表の梶谷健人を迎えたライブポッドキャストから、一部抜粋・編集してお届けする。",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Amazonプライム・ビデオで観るべきおすすめドラマ・番組34選【2026年最新】",
-      "url": "https://wired.jp/article/best-shows-amazon-prime-2026/",
-      "description": "『ブレードランナー 2099』から『X-ファイル』、『ロード・オブ・ザ・リング：力の指輪』まで。いまプライム・ビデオで見逃せないシリーズを紹介する。",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "アップルのFace ID開発者が挑む、AIによる脳の健康分析",
-      "url": "https://wired.jp/article/the-apple-faceid-veteran-building-a-frontier-ai-model-for-the-human-brain/",
-      "description": "うつ病やPTSD、パーキンソン病などを診断する脳スキャン技術を開発するスタートアップのHemispheric。目指すのは、血液検査並みに安価で手軽な脳検査の実現だ。",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AIが数学界屈指の難問「リーマン予想」を証明。人間はその解読に苦闘している",
-      "url": "https://wired.jp/article/ai-solved-maths-most-famous-problem/",
-      "description": "Anthropicの研究者がAIを使い、167年間未解決だったリーマン予想の証明を公開した。1,700万行に及ぶ証明は人間の直感に反する部分が多く、数学者たちが内容を理解するには数カ月かかるとみられている。",
-      "date": "Wed, 25 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
