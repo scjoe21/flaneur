@@ -1,24 +1,8 @@
 {
   "sourceId": "noema",
   "sourceName": "Noema Magazine",
-  "fetchedAt": "2026-11-29T23:06:14.879772+00:00",
+  "fetchedAt": "2026-12-04T13:50:55.620514+00:00",
   "items": [
-    {
-      "title": "How Aristotle Anticipated The AI Era",
-      "url": "https://www.noemamag.com/building-the-new-equilibrium-economy",
-      "description": "The post  How Aristotle Anticipated The AI Era  appeared first on  NOEMA .",
-      "date": "Thu, 05 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
     {
       "title": "When AIs Become Unruly Swarms",
       "url": "https://www.noemamag.com/when-ais-become-unruly-swarms",
@@ -68,19 +52,51 @@
       }
     },
     {
-      "title": "The Sediment Of Culture Shapes Political Order",
-      "url": "https://www.noemamag.com/the-sediment-of-culture-shapes-political-order",
-      "description": "The post  The Sediment Of Culture Shapes Political Order  appeared first on  NOEMA .",
-      "date": "Fri, 30 Oct 2026",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "description": "The post  Intellectual Debt After Generative AI  appeared first on  NOEMA .",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "A Wikipedia Of Alternative Facts?",
+      "url": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "description": "The post  A Wikipedia Of Alternative Facts?  appeared first on  NOEMA .",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Road To Modernity Leads West From China",
+      "url": "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+      "description": "The post  The Road To Modernity Leads West From China  appeared first on  NOEMA .",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -136,22 +152,6 @@
       "url": "https://www.noemamag.com/a-generation-revolts",
       "description": "The post  A Generation Revolts  appeared first on  NOEMA .",
       "date": "Thu, 12 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "In Praise Of Japan’s Failure To Keep Up",
-      "url": "https://www.noemamag.com/in-praise-of-japans-failure-to-keep-up",
-      "description": "The post  In Praise Of Japan’s Failure To Keep Up  appeared first on  NOEMA .",
-      "date": "Tue, 03 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

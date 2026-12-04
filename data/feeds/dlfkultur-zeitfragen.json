@@ -1,24 +1,8 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-11-29T23:06:21.286020+00:00",
+  "fetchedAt": "2026-12-04T13:51:00.194461+00:00",
   "items": [
-    {
-      "title": "Smart Store und Plauderkasse - Wie sich Supermärkte neu erfinden",
-      "url": "https://www.deutschlandfunkkultur.de/zwischen-smart-store-und-plauderkasse-wie-sich-supermaerkte-neu-erfinden-100.html",
-      "description": "Supermärkte versprechen den großen Einkauf zum kleinen Preis. Doch die Konkurrenz ist groß - darum suchen Händler immer neue Wege, Kunden anzulocken: Der Supermarkt soll Treffpunkt sein, Dörfer zusammenhalten und vor Einsamkeit bewahren. Mit Erfolg? Gugel, Susanne; Gabriel, Thorsten www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Tue, 03 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 43,
-      "scoreDetail": {
-        "daily": 30,
-        "phil": 5,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 43
-      }
-    },
     {
       "title": "Comedians auf Tour: Wo im Lande wird wie gelacht?",
       "url": "https://www.deutschlandfunkkultur.de/comedians-auf-tour-eine-etwas-andere-rundreise-durch-deutschland-100.html",
@@ -52,6 +36,22 @@
       }
     },
     {
+      "title": "Analoge Schule in digitalen Zeiten",
+      "url": "https://www.deutschlandfunkkultur.de/schule-ki-digitalisierung-100.html",
+      "description": "Die Digitalisierung verändert den Alltag an deutschen Schulen. Für einige Schüler macht die KI die Hausaufgaben und verändert den Umgang mit Wissen. Andere Kinder wiederum haben kein eigenes Tablet. Wie kann sich Schule digital und gerecht verändern? Kreisz, Natalie www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 39,
+      "scoreDetail": {
+        "daily": 30,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 39
+      }
+    },
+    {
       "title": "NS-Verbrechen - Warum die SED jüdische Opfer nicht entschädigt hat",
       "url": "https://www.deutschlandfunkkultur.de/leo-zuckermanns-scheitern-die-sed-und-die-entschaedigung-juedischer-ns-opfer-100.html",
       "description": "Schon 1946 plante die SED eine Entschädigung jüdischer NS-Opfer. Trotz ihrer Vorbehalte gegen Privateigentum ließ sie dafür einen Gesetzentwurf erarbeiten. Doch der ist nie in Kraft getreten, denn mit der Gründung der DDR drehte sich der Wind. Beckmann, Andreas www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -68,19 +68,35 @@
       }
     },
     {
-      "title": "Der Kampf migrantischer Frauen um Gleichberechtigung",
-      "url": "https://www.deutschlandfunkkultur.de/feminismus-migrantische-frauen-frauenbewegung-100.html",
-      "description": "Sie kamen als Gastarbeiterinnen, Ehefrauen, Mütter nach Deutschland - und begannen in den 1970ern, sich gegen strukturelle Diskriminierung zu organisieren. Wie hat die migrantische Frauenbewegung feministische Diskurse geprägt? (Erstsendung: 9.7.2025) Hoffmann, Jule www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Wed, 04 Nov 2026",
+      "title": "Wissenschaftsdiplomatie: Forschung soll vermitteln, wo Politik scheitert",
+      "url": "https://www.deutschlandfunkkultur.de/wissenschaftsdiplomatie-soll-forschung-vermitteln-wo-politik-scheitert-100.html",
+      "description": "Was haben ein Weltraumbahnhof, Forschungsschiffe und internationale Konferenzen gemeinsam? Bei ihnen sind Erkenntnis, wirtschaftliche Interessen und geopolitische Macht miteinander verflochten. Doch können sie auch Frieden stiften? (Erstsendung am 30.7.26) Heller, Lydia www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 35,
+      "priority": 29,
       "scoreDetail": {
-        "daily": 30,
-        "phil": 5,
-        "flaneur": 0,
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 35
+        "total": 29
+      }
+    },
+    {
+      "title": "Mein Urgroßonkel, der Menschenhändler in der Südsee",
+      "url": "https://www.deutschlandfunkkultur.de/mein-urgrossgrossonkel-der-menschenhaendler-in-der-suedsee-100.html",
+      "description": "Ein Familienfund wird zur historischen Recherche: Die Briefe eines Hamburger Kaufmanns zeichnen das Bild der exotischen Kolonie Deutsch-Neuguinea. Doch neben den Erzählungen von Alltag und Abenteuer wird sichtbar, welchen Preis andere dafür zahlten. Scheld, Annette www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 29,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 29
       }
     },
     {
@@ -132,6 +148,22 @@
       }
     },
     {
+      "title": "Mondragón-Genossenschaften - ein Modell für alternatives Wirtschaften",
+      "url": "https://www.deutschlandfunkkultur.de/70-jahre-mondrag-n-genossenschaften-ein-modell-fuer-alternatives-wirtschaften-102.html",
+      "description": "Vor 70 Jahren gründete ein junger Priester in der baskischen Kleinstadt Mondragón eine Genossenschaft. Heute ist sie die größte Industriegenossenschaft der Welt. Ihre Eigentümer sind allein die Beschäftigten. Das Modell trotzt der Wirtschaftskrise. Groß, Martina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Tue, 01 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 23,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 23
+      }
+    },
+    {
       "title": "Transformation - Der schwierige Weg zur klimafreundlichen Industrie",
       "url": "https://www.deutschlandfunkkultur.de/nachhaltige-transformation-der-steinige-weg-zur-klimafreundlichen-industrie-100.html",
       "description": "Die Industrie muss sich verändern, um klimaneutral zu werden. Für Unternehmen ist das ein schwieriger Wandel, der hohe Investitionen erfordert. Doch ausgerechnet die politischen Rahmenbedingungen sind oft unzureichend. (Erstsendung am 2.2.2026) Nordwig,Hellmuth www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -152,38 +184,6 @@
       "url": "https://www.deutschlandfunkkultur.de/mehr-teurer-komplizierter-normen-und-richtlinien-am-bau-100.html",
       "description": "Bauen in Deutschland ist teuer und kompliziert. Das liegt an gestiegenen Preisen für Material und Dienstleistungen – und an immer höheren Standards: An knapp 4.000 DIN-Normen und Richtlinien müssen sich Architekten und Ingenieure halten. (Erstsendung 23.3.26) Schwarz, Marietta www.deutschlandfunkkultur.de, Zeitfragen. Feature",
       "date": "Tue, 10 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Goldsuche in Finnland - Ein Schatz für die Energiewende",
-      "url": "https://www.deutschlandfunkkultur.de/goldsuche-in-finnland-ein-schatz-fuer-die-energiewende-100.html",
-      "description": "Weil der Goldpreis hoch ist, lohnt sich der aufwendige Abbau, etwa in Finnland. Andere für die Energiewende wichtigen Edelmetalle können dabei gleich miterschlossen werden. Nur: Verträgt sich der Bergbau mit dem Umweltschutz? Rauner, Max www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 05 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Karriere machen in der Politik - Das Ende der Ochsentour?",
-      "url": "https://www.deutschlandfunkkultur.de/das-ende-der-ochsentour-wie-man-heute-in-der-politik-karriere-macht-100.html",
-      "description": "Früher begannen politische Karrieren oft am Infostand oder im Ortsverein einer Partei. Es galt, sich hochzuarbeiten. Doch die Rekrutierung über die „Ochsentour“ stößt zunehmend an Grenzen. Für Politik-Quereinsteiger kann das eine Chance sein. Gerstenberg, Ralph www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 02 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,

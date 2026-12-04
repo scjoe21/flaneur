@@ -1,28 +1,12 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-11-29T23:05:46.314217+00:00",
+  "fetchedAt": "2026-12-04T13:50:36.208635+00:00",
   "items": [
-    {
-      "title": "Erving Goffman, le sociologue de la vie quotidienne : Stigmate : dévier de la norme, s’y conformer ou la contourner",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/stigmate-devier-de-la-norme-s-y-conformer-ou-la-contourner-8582152",
-      "description": "durée : 00:58:07  - Avec philosophie - par : Géraldine Mosna-Savoye - Dans les années 1960, après son enquête en hôpital psychiatrique, Erving Goffman s'intéresse à la question du stigmate. Cette notion va déplacer son regard de l'institution aux interactions dans l'espace public. Mais comment regarder ce travail aujourd'hui, avec les évolutions de la sociologie ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haie",
-      "date": "Thu, 19 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 52,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 15,
-        "flaneur": 12,
-        "novelty": 0,
-        "total": 52
-      }
-    },
     {
       "title": "Autorité, une philosophie à (dé)faire : Philip K. Dick : journal d’un écrivain anti-autoritariste",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/philip-k-dick-journal-d-un-ecrivain-anti-autoritariste-1304041",
-      "description": "durée : 00:59:06  - Avec philosophie - par : Géraldine Mosna-Savoye - On connaît Philip K. Dick comme le grand écrivain SF des dystopies totalitaires. Pourtant, sa plus grande œuvre est son Exégèse, des milliers de pages de journal, de notes, où il repense son œuvre et déplie sa vision politique et sa grande question : comment penser une spiritualité sans autorité ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Pacôme Thiel",
+      "description": "durée : 00:59:06  - Avec philosophie - par : Géraldine Mosna-Savoye - On connaît Philip K. Dick comme le grand écrivain SF des dystopies totalitaires. Pourtant, sa plus grande œuvre est son \"Exégèse\", des milliers de pages de journal, de notes, où il repense son œuvre et déplie sa vision politique et sa grande question : comment penser une spiritualité sans autorité ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline ",
       "date": "Thu, 26 Nov 2026",
       "thumbnail": "",
       "videoId": "",
@@ -52,7 +36,23 @@
       }
     },
     {
-      "title": "L'erreur des insomniaques, ou la loi du non-agir",
+      "title": "Comment la Terre peut-elle nous réunir ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mercredi-02-decembre-2026-1064408",
+      "description": "durée : 00:03:52  - Le Pourquoi du comment : philo - par : Frédéric Worms - Il y a dans notre époque un paradoxe du rapport des êtres humains à la Terre : nous découvrons sa vulnérabilité mais dans cette fragilité même, nous voyons encore un espoir \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 10,
+        "total": 30
+      }
+    },
+    {
+      "title": "Le paradoxe des insomniaques, ou la loi du non-agir",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/l-erreur-des-insomniaques-ou-la-loi-du-non-agir-8184195",
       "description": "durée : 00:03:18  - Le Fil philo - par : Romain Graziani - À la veille d'un examen, d'un voyage ou d'un rendez-vous important, vous vous couchez tôt. Le réveil est réglé, tout est prêt... sauf le sommeil. Pourquoi plus on veut dormir, moins on y arrive ? Une chronique sur le paradoxe de l'insomnie et la sagesse taoïste du non-agir.  - équipe : Camille Renard, Virginie Le Duault, Thomas Jost - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et me",
       "date": "Thu, 26 Nov 2026",
@@ -68,26 +68,26 @@
       }
     },
     {
-      "title": "Autorité, une philosophie à (dé)faire : Tuer le père",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/tuer-le-pere-2506446",
-      "description": "durée : 00:59:07  - Avec philosophie - par : Géraldine Mosna-Savoye - Freud est le premier à déployer l'idée d’un meurtre originel du père, fondateur de la civilisation. Revenons donc au début, à ce meurtre, pour comprendre comment la notion d’autorité, à travers la figure du père, structure notre désir et notre rapport aux autres.   - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Silvia Lippi Psychanalyste \n\nVous aimez ce pod",
-      "date": "Tue, 24 Nov 2026",
+      "title": "Le nom sur le bout de la langue : des Entretiens de Confucius aux Essais de Montaigne",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/le-nom-sur-le-bout-de-la-langue-des-entretiens-de-confucius-aux-essais-de-montaigne-9914893",
+      "description": "durée : 00:03:05  - Le Fil philo - par : Romain Graziani - Face à un trou de mémoire, s'obstiner à retrouver un nom oublié ne fait souvent qu'empirer la situation. Comment expliquer ce paradoxe ? Des Entretiens de Confucius aux Essais de Montaigne, découvrez comment l'art du non-agir peut parfois être la meilleure façon de retrouver ce qui nous échappe.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'É",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
       "scoreDetail": {
         "daily": 15,
-        "phil": 10,
+        "phil": 0,
         "flaneur": 0,
-        "novelty": 0,
+        "novelty": 10,
         "total": 25
       }
     },
     {
-      "title": "Pourquoi faut-il s'accorder sur les définitions ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-lundi-23-novembre-2026-9474126",
-      "description": "durée : 00:03:37  - Le Pourquoi du comment : philo - par : Frédéric Worms - Pour se faire la paix et non la guerre, il faut convenir d'un même langage. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Mon, 23 Nov 2026",
+      "title": "Pourquoi se divise-t-on sur les territoires ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mardi-01-decembre-2026-9857724",
+      "description": "durée : 00:03:39  - Le Pourquoi du comment : philo - par : Frédéric Worms - Tous les êtres humains ont besoin d'avoir une forme de souveraineté sur une partie de terre. Mais il faut envisager toutes les passions territoriales et réguler tous les risques de guerre et de paix \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
@@ -100,7 +100,39 @@
       }
     },
     {
-      "title": "Comment définir les définitions ?",
+      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 2 : Orgueil, colère, envie, repentez-vous !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-2-orgueil-colere-envie-repentez-vous-2262764",
+      "description": "durée : 00:58:18  - Avec philosophie - par : Géraldine Mosna-Savoye - Les portes de l'Antépurgatoire ont été franchies... Le voyage commence enfin ! Dans cette aventure, nous rencontrerons des pécheurs à l'amour, disons, mal dirigé. Si vous voulez progresser dans l'ascension, il faudra être prêt·es à vous repentir !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Alessandro Benucci Maître de conférences à l'Université Paris X",
+      "date": "Tue, 01 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Comment se transforme l'image de la Terre ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-lundi-30-novembre-2026-1788625",
+      "description": "durée : 00:03:43  - Le Pourquoi du comment : philo - par : Frédéric Worms - Pour Gaston Bachelard la Terre est rassurante puisqu'elle est à la fois solidité et refuge. Pourtant aujourd'hui il semble qu'il y ait des deux côtés un ébranlement de son image. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "La boussole des définitions 3/3 : Comment définir les définitions ?",
       "url": "https://www.radiofrance.fr",
       "description": "durée : 00:03:49  - Le Pourquoi du comment : philo - par : Frédéric Worms -  Il faut juger les définitions des mots par les principes et par les conséquences \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Wed, 25 Nov 2026",
@@ -116,19 +148,51 @@
       }
     },
     {
-      "title": "Comment les définitions découpent-elles le monde ?",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:03:48  - Le Pourquoi du comment : philo - par : Frédéric Worms - Les définitions sont-elles le reflet d'un monde ? Ou sont-elles, au contraire, la construction d'un monde ? \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Tue, 24 Nov 2026",
+      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 4 : Les Portes du Paradis, tenez-bon, vous y êtes presque !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-4-les-portes-du-paradis-tenez-bon-vous-y-etes-presque-4396980",
+      "description": "durée : 00:58:12  - Avec philosophie - par : Géraldine Mosna-Savoye - L'ascension prend fin... Vous y êtes presque. Un personnage très important arrive : c'est Béatrice, l'amour perdu de Dante. Que va-t-il se passer ? La saison 2 est sur le point de prendre fin.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Martin Rueff Poète, traducteur et professeur français de littérature \n\nVous aimez ce podca",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 19,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "Rose-Marie Lagrave, sociologue : \"Beauvoir n'est pas une icône pour moi mais m'accompagne pour penser la vieillesse\"",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/rose-marie-lagrave-sociologue-sur-la-philosophe-simone-de-beauvoir-5532010",
+      "description": "durée : 00:58:14  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Rose-Marie Lagrave a grandement contribué à faire reconnaître les études féministes, notamment en fondant le master \"Genre, politique et sexualité\". Une maladie et les deuils de la vie l'ont amenée à travailler sur le vieillissement, et donc, à étudier Simone de Beauvoir, autrice de \"La Vieillesse\".  - équipe : Manon de La Selle, Anaïs Ysebaert, Nicolas Berger - invités : Rose-Marie Lagrave Sociologue spécialisée dans l",
+      "date": "Fri, 04 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
+      }
+    },
+    {
+      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 3 : Gourmandise, luxure, avarice… Aimez, mais mieux !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-3-gourmandise-luxure-avarice-aimez-mais-mieux-5503427",
+      "description": "durée : 00:58:30  - Avec philosophie - par : Géraldine Mosna-Savoye - La difficile ascension vers le Paradis se poursuit, et en avançant, nous apprenons avec Dante à mieux mener notre vie. Dans cet épisode, nous rencontrons celleux dont l'amour est mal dirigé. L'heure est toujours à la repentance !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Elisa Brilli Professeure en Italian Studies & Center ",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {
@@ -148,51 +212,19 @@
       }
     },
     {
-      "title": "Platon au pouvoir : réinventons la république !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/platon-au-pouvoir-faut-il-confier-la-cite-aux-philosophes-9181259",
-      "description": "durée : 00:59:42  - Les Philosophes au pouvoir - par : Laurence Devillairs - Une plongée dans la pensée de Platon pour poser une question toujours brûlante : à quoi reconnaît-on un pouvoir juste, et que pourrait nous apprendre la philosophie pour imaginer l'avenir de la République ?  - équipe : Thierry Beauchamp, Souad Boukhorssa - invités : Dimitri El Murr Philosophe, professeur en histoire de la philosophie ancienne et directeur du département de philosophie à l’ENS Paris, Arnaud Macé Professe",
-      "date": "Sat, 21 Nov 2026",
+      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 1 : L'Antépurgatoire, arrêtez de perdre votre temps !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/avec-philosophie-emission-du-lundi-30-novembre-2026-3351411",
+      "description": "durée : 00:58:14  - Avec philosophie - par : Géraldine Mosna-Savoye - \"La Divine Comédie\" de Dante, saison 2 ! Après l’Enfer, entrez dans le Purgatoire ! Après la descente à travers les fosses pourries de péchés, Dante pénètre dans le Purgatoire et se confronte aux interrogations les plus fondamentales. On le suit...\n  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Philippe Guérin Professeur émérit",
+      "date": "Mon, 30 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Autorité, une philosophie à (dé)faire : Contre le lamento de l’autorité perdue",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/contre-le-lamento-de-l-autorite-perdue-7918466",
-      "description": "durée : 00:58:04  - Avec philosophie - par : Géraldine Mosna-Savoye - Que contient le concept d'autorité, celui qu'on brandit à tout bout de champ, notamment dans ces plaintes vagues consistant à proclamer que \"l’autorité est en déclin\" ?   - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Tristan Garcia Écrivain et philosophe français \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limi",
-      "date": "Mon, 23 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
+      "priority": 14,
       "scoreDetail": {
         "daily": 0,
         "phil": 10,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "[Avant-goût ⭐] Découvrez le 1er épisode de \"Chien 51\" de Laurent Gaudé",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:28:48  - Avec philosophie - Écoutez l'intégralité de la série en exclusivité sur l'appli Radio France et sur la plateforme radiofrance.fr \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Sun, 22 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
+        "total": 14
       }
     },
     {
@@ -208,38 +240,6 @@
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Hervé Mazurel, historien : \"Avec Borges, tous les chemins qu'on n'a pas pris continuent à nous hanter\"",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/herve-mazurel-historien-des-sensibilites-sur-l-ecrivain-jorge-luis-borges-5515863",
-      "description": "durée : 00:59:05  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - L'écrivain Jorge Luis Borges est pour Hervé Mazurel, historien du corps, des sensibilités et des imaginaires, un \"Homère moderne\", maître de la littérature de labyrinthes. Perdons-nous donc avec lui dans les méandres de cette écriture vers laquelle il revient chaque été.  - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel - invités : Hervé Mazurel Historien des affects et des imaginaires, maître ",
-      "date": "Fri, 20 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Philosopher l'IA : L'IA, ou la honte d'être humain selon le philosophe Günther Anders",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/l-ia-ou-la-honte-d-etre-humain-selon-le-philosophe-guenther-anders-8446939",
-      "description": "durée : 00:03:10  - Le Fil philo - par : Anne Alombert - Face à des machines de plus en plus performantes, les humains éprouvent parfois un sentiment d'infériorité. Le philosophe Günther Anders a théorisé cette \"honte prométhéenne\" dès les années 1950.  - équipe : Thomas Jost, Massimo Bellini, Elise Leu, Camille Renard, Virginie Le Duault \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Thu, 19 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 5
       }
     }

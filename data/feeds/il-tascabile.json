@@ -1,45 +1,45 @@
 {
   "sourceId": "il-tascabile",
   "sourceName": "Il Tascabile",
-  "fetchedAt": "2026-11-29T23:06:05.124996+00:00",
+  "fetchedAt": "2026-12-04T13:50:45.880822+00:00",
   "items": [
     {
-      "title": "Processo ai data centers",
-      "url": "https://www.iltascabile.com/societa/processo-ai-data-centers/",
-      "description": "La compatibilità tra intelligenza artificiale e vincoli ecologici del pianeta si misura sempre di più in tribunale: come le vertenze legali stanno ridefinendo la  climate litigation . \n L'articolo  Processo ai <i>data centers</i>  proviene da  Il Tascabile .",
-      "date": "Tue, 17 Nov 2026",
+      "title": "La libertà del cane",
+      "url": "https://www.iltascabile.com/scienze/liberta-cane/",
+      "description": "Siamo abituati a pensare al cane come un fedele compagno dell’essere umano, ma la maggior parte dei cani nel mondo vivono liberi e senza padrone. E hanno una vita sociale molto più complessa di quanto si creda. \n L'articolo  La libertà del cane  proviene da  Il Tascabile .",
+      "date": "Mon, 30 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 25,
       "scoreDetail": {
-        "daily": 30,
-        "phil": 0,
+        "daily": 15,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 30
+        "total": 25
       }
     },
     {
-      "title": "La guerra è il contrario del conflitto",
-      "url": "https://www.iltascabile.com/linguaggi/guerra-contrario-conflitto/",
-      "description": "Dal G8 alle piazze per Gaza con Annalisa Camilli: come cambiano le proteste e le repressioni. \n L'articolo  La guerra è il contrario del conflitto  proviene da  Il Tascabile .",
-      "date": "Thu, 19 Nov 2026",
+      "title": "Pensare sotto sorveglianza",
+      "url": "https://www.iltascabile.com/societa/pensare-sorveglianza/",
+      "description": "Come funziona l’autocensura e cosa si perde con le conversazioni che non osiamo più fare. \n L'articolo  Pensare sotto sorveglianza  proviene da  Il Tascabile .",
+      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 15,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
       }
     },
     {
-      "title": "Se morirai prima di me ti mangerò",
-      "url": "https://www.iltascabile.com/letterature/morirai-prima-me-mangero/",
-      "description": "Lutto, debito e cannibalismo in  Fame  di Choi Jin-young. \n L'articolo  Se morirai prima di me ti mangerò  proviene da  Il Tascabile .",
-      "date": "Wed, 18 Nov 2026",
+      "title": "Brutti, sporchi e cattivi",
+      "url": "https://www.iltascabile.com/linguaggi/brutti-sporchi-cattivi/",
+      "description": "Dai  libelles  a  Chapo Trap House : perché la sinistra ha bisogno di ritrovare la volgarità. \n L'articolo  Brutti, sporchi e cattivi  proviene da  Il Tascabile .",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -116,42 +116,42 @@
       }
     },
     {
+      "title": "Troismi di Marie Darrieussecq",
+      "url": "https://www.iltascabile.com/recensioni/troismi-marie-darrieussecq/",
+      "description": "L'articolo  Troismi di Marie Darrieussecq  proviene da  Il Tascabile .",
+      "date": "Fri, 04 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Di dei e mostri",
+      "url": "https://www.iltascabile.com/letterature/dei-mostri/",
+      "description": "Su Massimo Soumaré, Il fantasy nella letteratura giapponese. \n L'articolo  Di dei e mostri  proviene da  Il Tascabile .",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
       "title": "Essere donna nell’industria delle canzonette",
       "url": "https://www.iltascabile.com/linguaggi/essere-donna-industria-canzonette/",
       "description": "Un’intervista a Roberta D’Angelo su cantautorato, punk e reinvenzioni social. \n L'articolo  Essere donna nell’industria delle canzonette  proviene da  Il Tascabile .",
       "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Vivono tra noi di Daniel Lavelle",
-      "url": "https://www.iltascabile.com/recensioni/vivono-tra-noi-di-daniel-lavelle/",
-      "description": "L'articolo  Vivono tra noi di Daniel Lavelle  proviene da  Il Tascabile .",
-      "date": "Fri, 20 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Conoscere il mondo a memoria",
-      "url": "https://www.iltascabile.com/scienze/conoscere-mondo-memoria/",
-      "description": "Da semplice videogioco sulla geografia, GeoGuessr sta diventando il banco di prova per capire cosa separa l’intuizione umana dall’apprendimento automatico. \n L'articolo  Conoscere il mondo a memoria  proviene da  Il Tascabile .",
-      "date": "Mon, 16 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

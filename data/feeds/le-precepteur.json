@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-11-29T23:05:45.643015+00:00",
+  "fetchedAt": "2026-12-04T13:50:35.526262+00:00",
   "items": [
     {
       "title": "Edward Bernays, le manipulateur",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 39
+      }
+    },
+    {
+      "title": "[BAC PHILO] Comment réviser le bac de philo ?",
+      "url": "https://www.youtube.com/shorts/w3ftYU-LhCA",
+      "description": "Tu as peur de ne pas être prêt le jour du bac de philo ? Mon avatar IA te donne une méthode simple pour t'entraîner chaque jour et progresser vraiment.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #révisions #méthode",
+      "date": "2026-12-02",
+      "thumbnail": "https://i4.ytimg.com/vi/w3ftYU-LhCA/hqdefault.jpg",
+      "videoId": "w3ftYU-LhCA",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 35
       }
     },
     {
@@ -68,35 +84,19 @@
       }
     },
     {
-      "title": "La vraie virilité",
-      "url": "https://www.youtube.com/shorts/24tnzSIzjnc",
-      "description": "La virilité, ce n'est pas avoir de gros muscles ou aimer la bagarre. Dans cette vidéo, je vous explique pourquoi la vraie force, c'est la force morale, et pourquoi, comme le disait Camus, « un homme, ça s'empêche ».\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « L'ÎLE DE LA TENTATION - Comprendre l'infidélité » : https://youtu.be/4fP8XOEapdU\n\n#philosophie #précepteur #virilité #masculinité #camus #volonté #fidélité",
-      "date": "2026-11-12",
-      "thumbnail": "https://i3.ytimg.com/vi/24tnzSIzjnc/hqdefault.jpg",
-      "videoId": "24tnzSIzjnc",
-      "priority": 35,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 35
-      }
-    },
-    {
-      "title": "[BAC PHILO] Comment réviser le bac de philo ?",
-      "url": "https://www.youtube.com/shorts/Hwweb_gEks4",
-      "description": "Tu as peur de ne pas être prêt le jour du bac de philo ? Mon avatar IA te donne une méthode simple pour t'entraîner chaque jour et progresser vraiment.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #révisions #méthode",
-      "date": "2026-11-11",
-      "thumbnail": "https://i1.ytimg.com/vi/Hwweb_gEks4/hqdefault.jpg",
-      "videoId": "Hwweb_gEks4",
-      "priority": 35,
+      "title": "On ne gère pas ses émotions",
+      "url": "https://www.youtube.com/shorts/6APM8-Guld8",
+      "description": "Il y a 2 000 ans, les stoïciens avaient compris qu'on ne « gère » pas sa colère : si on doit la gérer, c'est qu'elle a déjà gagné. Dans cette vidéo, je vous explique pourquoi le meilleur moyen de ne pas se mettre en colère, c'est de ne pas la laisser naître, et pourquoi tout commence par l'anticipation.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LE STOÏCISME - Perdre sa colère » : https://youtu.be/RkiZ88orTIo\n\n#philosophie #précepteur #stoïcisme #colère #émotions #",
+      "date": "2026-12-03",
+      "thumbnail": "https://i3.ytimg.com/vi/6APM8-Guld8/hqdefault.jpg",
+      "videoId": "6APM8-Guld8",
+      "priority": 30,
       "scoreDetail": {
         "daily": 20,
         "phil": 10,
         "flaneur": 0,
-        "novelty": 5,
-        "total": 35
+        "novelty": 0,
+        "total": 30
       }
     },
     {

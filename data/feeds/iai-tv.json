@@ -1,7 +1,7 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-11-29T23:06:27.395608+00:00",
+  "fetchedAt": "2026-12-04T13:51:05.276758+00:00",
   "items": [
     {
       "title": "How AI has made us rethink what 'intelligence' is | Pasterski, Lawson, Borowski, Wooldridge",
@@ -17,6 +17,38 @@
         "flaneur": 4,
         "novelty": 15,
         "total": 49
+      }
+    },
+    {
+      "title": "The search for the self | Monima Chadha",
+      "url": "https://www.youtube.com/watch?v=oLsNurT8YNU",
+      "description": "Monima Chadha discusses the mystery of \"the self\" and why we embark on the quest for selfhood at all.\n\nDo we have a true self?\n\nWith a free trial, you can watch the full talk NOW at https://iai.tv/video/selfhood-is-a-grand-illusion-monima-chadha?stage=Stage\n\nMany have heard of the Buddhist teaching that there is \"no self\", but few understand the claim. Oxford University's Monima Chadha takes us back to ancient India to walk us through the great Vasubandhu's original arguments. She explains that,",
+      "date": "2026-12-01",
+      "thumbnail": "https://i4.ytimg.com/vi/oLsNurT8YNU/hqdefault.jpg",
+      "videoId": "oLsNurT8YNU",
+      "priority": 33,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 33
+      }
+    },
+    {
+      "title": "Is AI nothing more than a word calculator? | Lawson, Pasterski, Wooldridge, Borowski",
+      "url": "https://www.youtube.com/watch?v=MD8kZOvQakY",
+      "description": "Hilary Lawson, Sabrina Pasterski, Michael Wooldridge and Audrey Borowski discuss how intelligent artificial intelligence really is.\n\nAre LLMs really nothing more than word calculators?\n\nWith a free trial, you can watch the full debate NOW at https://iai.tv/video/the-hype-and-limits-of-ai?utm_source=YouTube&utm_medium=description\n\nThe world is consumed with the power and potential of AI. Leading tech names like Altman and Musk have claimed it threatens humanity’s future, all while trillions of do",
+      "date": "2026-12-03",
+      "thumbnail": "https://i2.ytimg.com/vi/MD8kZOvQakY/hqdefault.jpg",
+      "videoId": "MD8kZOvQakY",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
       }
     },
     {
@@ -49,6 +81,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 29
+      }
+    },
+    {
+      "title": "Spaghetti or rumpy pumpy? | Trudy Barber",
+      "url": "https://www.youtube.com/shorts/r7PlnpBEIM8",
+      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/why-we-should-embrace-cybersex-trudy-barber?utm_source=YouTube&utm_medium=description\n\n#sex #desire #wish #innovation #ideas",
+      "date": "2026-12-02",
+      "thumbnail": "https://i3.ytimg.com/vi/r7PlnpBEIM8/hqdefault.jpg",
+      "videoId": "r7PlnpBEIM8",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -132,38 +180,6 @@
       }
     },
     {
-      "title": "Weaponising Liberal Democracies | Kishore Mahbubani",
-      "url": "https://www.youtube.com/shorts/UeA6Nu9dUGk",
-      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/the-age-of-the-illiberal-democracy?utm_source=YouTube&utm_medium=description\n\n#government #politics #america #britain #warzone #war",
-      "date": "2026-11-20",
-      "thumbnail": "https://i2.ytimg.com/vi/UeA6Nu9dUGk/hqdefault.jpg",
-      "videoId": "UeA6Nu9dUGk",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Consciousness: fundamental to reality? | Philip Goff",
-      "url": "https://www.youtube.com/watch?v=5JMJAEXCWeA",
-      "description": "Philip Goff discusses panpsychism and the role of fundamental physics in the study of consciousness. \n\nBrought back from our Archive! \n\nWith a free trial, you can watch the full talk NOW at https://iai.tv/video/the-many-voices-of-consciousness?utm_source=YouTube&utm_medium=description\n\nPhilip Goff responds to recent critiques of panpsychism by theoretical physicists Sean Carroll and Sabine Hossenfelder, and then explores some implications for the science of consciousness.\n\nPhilip Goff is a philo",
-      "date": "2026-11-20",
-      "thumbnail": "https://i2.ytimg.com/vi/5JMJAEXCWeA/hqdefault.jpg",
-      "videoId": "5JMJAEXCWeA",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "What is the Egoist Machine? | Erin Meryl McGurk",
       "url": "https://www.youtube.com/shorts/Zuv-lbRQm9E",
       "description": "Listen to the full interview here: https://pfot.riverside.com/ \n\n#education #study #philosophy #politics\n\n@erinmerylstudy",
@@ -218,22 +234,6 @@
       "date": "2026-11-29",
       "thumbnail": "https://i3.ytimg.com/vi/J1bfGshwvKY/hqdefault.jpg",
       "videoId": "J1bfGshwvKY",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Young people are not nostalgic | Louisa Munch",
-      "url": "https://www.youtube.com/shorts/SobUaFTnfMs",
-      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/the-media-manufactures-your-ignorance-with-louisa-munch\n\n#nostalgia #politics #loss #young",
-      "date": "2026-11-21",
-      "thumbnail": "https://i4.ytimg.com/vi/SobUaFTnfMs/hqdefault.jpg",
-      "videoId": "SobUaFTnfMs",
       "priority": 5,
       "scoreDetail": {
         "daily": 5,

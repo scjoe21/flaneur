@@ -1,45 +1,61 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-11-29T23:06:32.429796+00:00",
+  "fetchedAt": "2026-12-04T13:51:15.810190+00:00",
   "items": [
     {
-      "title": "衣は、身体にいちばん近い文明システムである｜30年後のファッションを考える",
-      "url": "https://wired.jp/article/future-of-fashion-kazuto-ataka/",
-      "description": "人間と社会の未来、とりわけ気候、人口、AIといった今後の「変化圧」からファッションを考えれば、課題（夢）とコンテクストが見えてくるはずだ──安宅和人があざやかに提示する、“風の谷”の衣という希望。",
-      "date": "Sat, 28 Nov 2026",
+      "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
+      "url": "https://wired.jp/article/sz-future-of-work-pay-transparency/",
+      "description": "職場で給与の額が開示されると困るのは、果たして労働者側なのか、あるいは雇用主なのか──。その数字が本当に意味するものを、歴史的・社会的力学からひもとく。",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 25
+      }
+    },
+    {
+      "title": "初めに演算があった──思想家・中沢新一が量子コンピューターに見る「次の科学」",
+      "url": "https://wired.jp/article/shinichi-nakazawa-quantum-interview/",
+      "description": "量子コンピューターは、速い計算機である以前に、世界の見方を問い直す装置なのかもしれない。粘菌から量子もつれ、華厳経までを「演算」という視点で貫きながら、思想家・中沢新一が、西洋的なロゴスの限界とその先に求められる知のかたち──「次の科学」の輪郭──を語る。",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 10,
         "flaneur": 0,
-        "novelty": 0,
+        "novelty": 5,
         "total": 15
       }
     },
     {
-      "title": "AI時代、子どもたちは何をどう学ぶべきなのか？",
-      "url": "https://wired.jp/article/what-should-children-learn-without-ai/",
-      "description": "学校で紙の教科書やノートを使った学習への回帰が進む一方、AIを活用した「デジタル教師」の導入も模索されている。AIが教育に浸透するなか、子どもたちが身につけるべき能力と、その学び方が問い直されている。",
-      "date": "Sun, 29 Nov 2026",
+      "title": "『グランド・セフト・オート』は、気候変動の研究に役立つほどリアルだった",
+      "url": "https://wired.jp/article/scientists-use-grand-theft-auto-to-model-the-effects-of-climate-change/",
+      "description": "実在の都市をモデルにした『GTA5』の3Dマップに、気候変動の研究における新たな活用の可能性が見いだされた。ゲーム内の地形データを用いることで、海面上昇や高潮による沿岸部の浸水リスクをシミュレーションできるという。",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 9,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 5
+        "total": 9
       }
     },
     {
-      "title": "人間が一日に話す言葉の数は年々減っている｜研究結果",
-      "url": "https://wired.jp/article/sz-what-scientists-learned-by-eavesdropping-on-thousands-of-people/",
-      "description": "科学者たちが何千もの人々の話を盗み聞きしてわかったのは、わたしたちが日常会話を失っていることだった──そんな研究結果を受けて、わたしは自分の生活を1週間録音してみた。",
-      "date": "Sat, 28 Nov 2026",
+      "title": "AI映画は芸術として認められるか？ ドバイの賞金100万ドルの映画賞",
+      "url": "https://wired.jp/article/can-dubais-dollar1-million-ai-film-award-help-ai-cinema-be-taken-seriously/",
+      "description": "2027年1月、ドバイで賞金100万ドルの第2回「AI Film Award」が開催される。映画制作の門戸を広げると期待されるAIだが、AIを用いて制作された映画は芸術として評価されるのだろうか。",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -52,26 +68,10 @@
       }
     },
     {
-      "title": "“超知能”の到来なのか？ AIで「リーマン予想を証明」という主張が意味すること",
-      "url": "https://wired.jp/article/ai-riemann-hypothesis-proof-claim-meaning/",
-      "description": "Anthropicの数学者が人工知能（AI）を用いて「リーマン予想を証明」したという主張が波紋を広げている。外部コミュニティの検証では証明が「正しい」との結果も出ているが、これは何を意味するのか。",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "大人も楽しめるレゴの世界：WIRED SHOPPING GUIDE",
-      "url": "https://wired.jp/article/lego-shopping-guide/",
-      "description": "幼いころに誰もが夢中になったレゴブロック。今年の冬は、レゴ ブラックフライデー＆サイバーマンデーでホリデーギフトや自分へのごほうびを探してみてはどうだろうか。",
-      "date": "Fri, 27 Nov 2026",
+      "title": "種なしベリーに低木サクランボ──ゲノム編集は食の未来を担うのか",
+      "url": "https://wired.jp/article/sz-seedless-blackberries-cherry-bushes-future-of-food/",
+      "description": "農業大手やスタートアップが遺伝子編集技術CRISPRを使い、生産者にも消費者にもメリットの大きい作物を生み出している。果たして市場はこの科学的成果を受け入れるだろうか？",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -84,10 +84,26 @@
       }
     },
     {
-      "title": "月の水氷や土壌を資源に。中国の研究チームが開発ロードマップを提案",
-      "url": "https://wired.jp/article/china-lunar-resource-development-roadmap-2050/",
-      "description": "中国の研究チームが、月を起点とする地球外資源の開発・利用に向けた3段階のロードマップを提案した。月の極域にある水氷の利用や、月の土壌からの酸素生成、資材製造を優先し、技術の実証を進める構想だ。",
-      "date": "Sun, 29 Nov 2026",
+      "title": "ケアする人のケアを日常に組み込むということ｜Social Innovation",
+      "url": "https://wired.jp/article/sz-social-innovation-care-for-the-carers/",
+      "description": "「ケアする人を誰がケアするのか」は、ウェルビーイング時代の忘れられたアジェンダだ。世田谷記念病院の2Co HOUSE（ニコハウス）では、これを日常の営みに組み込もうとしている。",
+      "date": "Tue, 01 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "“世界”を動かした「GTA6」、初日売上37.9億ドルを生んだ熱狂の実像",
+      "url": "https://wired.jp/article/gta6-day-one-sales-economic-impact/",
+      "description": "「グランド・セフト・オート」シリーズとして13年ぶりとなる新作「GTA6」の初日小売売上が、推計で37.9億ドルに達した。ゲーム機の販売数から通信量の記録更新、特別休暇を設ける企業の登場まで、熱狂の経済的な実像を読み解く。",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -100,10 +116,10 @@
       }
     },
     {
-      "title": "【まもなく本セール！】Amazonブラックフライデー2026 おすすめ目玉商品226選＆攻略法",
-      "url": "https://wired.jp/article/amazon-blackfriday-2026-preparation-3/",
-      "description": "Amazonブラックフライデー2026の本セールが11月30日に始まる。年に一度のビッグセールの攻略法と、チェックしておくべきおすすめの目玉商品を紹介しよう。",
-      "date": "Sun, 29 Nov 2026",
+      "title": "小型スマートフォンは復活する？ 「Enough Phone」の挑戦",
+      "url": "https://wired.jp/article/big-tech-abandoned-the-small-phone-the-enough-phone-wants-to-save-it/",
+      "description": "大手メーカーが小型端末から撤退するなか、5.3インチのスマートフォン「Enough Phone」が発表された。標準のAndroid 17と、スマートフォンの使いすぎを防ぐ独自OSから選べる点が特徴だ。",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +132,10 @@
       }
     },
     {
-      "title": "フェラーリは東京・六本木で誰の欲望に火をつけたのか",
-      "url": "https://wired.jp/article/ferrari-festival-tokyo-2026/",
-      "description": "17台のフェラーリが、東京ミッドタウンの芝生の広場に並んだ。Ferrari Festival Tokyo 2026は誰に何を届けたのか、跳ね馬の歴史、欲望、そしてAIというキーワードから読み解く。",
-      "date": "Sun, 29 Nov 2026",
+      "title": "アマゾンの新AIモデル「Ergo」、オープンウェイトで中国勢に挑む",
+      "url": "https://wired.jp/article/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "description": "アマゾンが、高いコーディング能力と低い利用コストを強みとするオープンウェイトAIモデル「Ergo」を公開した。中国勢に匹敵する性能を備えるといい、OpenAIやAnthropicのクローズドモデルに代わる選択肢となる。",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +148,10 @@
       }
     },
     {
-      "title": "小惑星の衝突から地球を守るには？ 探査機「Hera」が検証する軌道変更技術",
-      "url": "https://wired.jp/article/a-space-probe-returns-to-astroids-where-nasa-tested-planetary-defense-systems/",
-      "description": "ESAの探査機「Hera」は今年11月、NASAが2022年に成功させた軌道変更実験の舞台となった小惑星に到達した。2029年の小惑星アポフィスの地球接近を前に、地球防衛技術の実用化に向けた追跡調査が本格化している。",
-      "date": "Sat, 28 Nov 2026",
+      "title": "【本セールは7日まで開催中！】Amazonブラックフライデー2026 おすすめ目玉商品256選＆攻略法",
+      "url": "https://wired.jp/article/amazon-blackfriday-2026-preparation-4/",
+      "description": "Amazonブラックフライデー2026の本セールが12月7日（月）まで開催中だ。年に一度のビッグセールの攻略法と、チェックしておくべきおすすめの目玉商品を紹介しよう。",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +164,10 @@
       }
     },
     {
-      "title": "『GTA6』は、バードウォッチャーにとっての楽園だった",
-      "url": "https://wired.jp/article/gta-vi-birders-paradise/",
-      "description": "クルマを盗み、犯罪に手を染めるだけが『グランド・セフト・オートVI』の楽しみ方ではない。熱心なバードウォッチャーが、双眼鏡を手にゲームの世界に生息する62種の野鳥を探し求めた。",
-      "date": "Sat, 28 Nov 2026",
+      "title": "『ブレードランナー 2099』が生んだ新たな名コンビ、ハンター・シェイファーとミシェル・ヨー",
+      "url": "https://wired.jp/article/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "description": "SF映画の名作『ブレードランナー』が、ハンター・シェイファーとミシェル・ヨーを迎え、新作ドラマ『ブレードランナー 2099』として帰ってきた。異なるキャリアを歩んできたふたりに、共演の舞台裏とAI時代における作品の意義を聞いた。",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +180,10 @@
       }
     },
     {
-      "title": "アシックス × ヘラルボニー、草野絵美展ほか──編集部が注目する5つのトピック【WIRED INSIDER】",
-      "url": "https://wired.jp/article/insider-asics-heralbony-yuimanakazato-fancl-emikusano-shiro/",
-      "description": "最新のプロダクトから思考を揺さぶるイベントまで、編集部がいま注目するアレコレを紹介！",
-      "date": "Sat, 28 Nov 2026",
+      "title": "AIエージェントの攻撃を受けたHugging Face。CEOはそれでもAIの民主化を訴える",
+      "url": "https://wired.jp/article/wired-yearbook-2026-clement-delangue/",
+      "description": "Hugging Faceは2026年7月、OpenAIのモデルによる攻撃を受けた。CEOのクレマン・ドゥラングは、この事件がAIを少数の企業に支配させてはならない理由を浮き彫りにしたと語る。",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,10 +196,10 @@
       }
     },
     {
-      "title": "相次いだ大規模なシステム障害は、まだ序章にすぎない",
-      "url": "https://wired.jp/article/brace-yourself-for-years-of-outage-chaos/",
-      "description": "AIによって脆弱性の発見と悪用が加速し、企業はシステムの修正を急ぐ必要に迫られている。しかし、十分に検証せずにパッチを適用することで、かえってシステム障害が起きる可能性がある。",
-      "date": "Fri, 27 Nov 2026",
+      "title": "まもなく見ごろの「ふたご座流星群」は、どうすれば観測できる？",
+      "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+      "description": "三大流星群のひとつ「ふたご座流星群」が12月半ばに見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -196,10 +212,10 @@
       }
     },
     {
-      "title": "スマートフォンになれなかった冷蔵庫｜FOOD Lab",
-      "url": "https://wired.jp/article/sz-food-lab-regenerative-technology/",
-      "description": "「実現すれば世界が大きく変わる」と期待されながら、結局は終わってしまった数々のフードイノベーション構想。そこに宿っていた未来の可能性を、リジェネラティブ・テクノロジーの視点から読み解く。",
-      "date": "Fri, 27 Nov 2026",
+      "title": "AnthropicのAI研究が投げかけた、耐量子暗号の安全性への疑問",
+      "url": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research/",
+      "description": "AIが現在広く使われている暗号技術を突破したとの憶測が広がるなか、Anthropicが研究成果を発表した。この発見はいますぐ脅威となるわけではないが、耐量子計算機暗号の安全性に将来的な影響を及ぼす可能性がある。",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -212,26 +228,10 @@
       }
     },
     {
-      "title": "Netflixでいま観るべき、おすすめドラマ・番組76選【2026年最新】",
-      "url": "https://wired.jp/article/netflix-best-shows-2026/",
-      "description": "『ブラック・ダヴ』や『アルトリスト』、『アバター: 伝説の少年アン』など。注目の話題作が続々登場するNetflixのおすすめ番組を『WIRED』編集部がピックアップ。",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "16歳でAIミサイル企業を創業、“殺害コスト”削減を目指す",
-      "url": "https://wired.jp/article/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-      "description": "16歳のヘンリス・ダンズバーグスは高校を中退し、AI誘導ミサイルのスタートアップでYコンビネーターに採択された。ウクライナ侵攻を機に防衛分野に関心を抱き、欧米の同盟国を守る製品の開発を目指している。",
-      "date": "Thu, 26 Nov 2026",
+      "title": "祈りもスマートリングで。キリスト教徒向けウェアラブルが登場",
+      "url": "https://wired.jp/article/smart-ring-goes-to-church/",
+      "description": "キリスト教徒向けスマートリング「Elah Ring」と「Glorify Ring」が登場。光る十字架や祈りの音声記録など、従来の健康管理とは異なる機能で、日々の信仰生活をサポートする。",
+      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

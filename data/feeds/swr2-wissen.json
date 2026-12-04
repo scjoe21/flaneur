@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-11-29T23:06:23.864462+00:00",
+  "fetchedAt": "2026-12-04T13:51:02.674259+00:00",
   "items": [
     {
       "title": "Wirecard und Cum-Ex – Warum Wirtschaftsbetrug so einfach ist",
@@ -20,10 +20,10 @@
       }
     },
     {
-      "title": "Bevölkerungsschutz (2/3) – Warum wir so langsam vorankommen",
-      "url": "https://www.swr.de/swrkultur/wissen/bevoelkerungsschutz-warum-wir-so-langsam-vorankommen-100.html",
-      "description": "Um Katastrophen oder Angriffe auf die Infrastruktur zu überstehen, ist mehr Geld für technische Ausrüstungen nötig. Aber auch wir Bürger müssen uns vor drohenden Gefahren schützen.",
-      "date": "Tue, 17 Nov 2026",
+      "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
+      "url": "https://www.swr.de/swrkultur/wissen/mitgefuehl-warum-wir-auch-mit-uns-selbst-milde-sein-sollten-100.html",
+      "description": "Oft sind wir sehr kritisch mit uns selbst. Doch die Forschung zeigt: Selbstmitgefühl fördert Motivation, Lernbereitschaft nach Rückschlägen und schützt vor Depression und Burnout.",
+      "date": "Fri, 4 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
       "priority": 30,
@@ -36,10 +36,10 @@
       }
     },
     {
-      "title": "Nach dem Waldbrand – Wie sich die Natur schnell erholen kann",
-      "url": "https://www.swr.de/swrkultur/wissen/nach-dem-waldbrand-wie-sich-die-natur-schnell-erholen-kann-100.html",
-      "description": "Feuersbrünste bedrohen Mensch und Natur. Doch Artenvielfalt schützt vor zu großen Schäden. Warum das so ist, zeigt sich besonders gut auf Kangaroo Island in Australien.",
-      "date": "Mon, 16 Nov 2026",
+      "title": "Was von digitalen Daten bleibt – Archivieren und Vergessen im Netz",
+      "url": "https://www.swr.de/swrkultur/wissen/was-von-digitalen-daten-bleibt-archivieren-und-vergessen-im-netz-100.html",
+      "description": "Viele Webseiten sind schon heute für immer verloren, ein Festplattenabsturz kann unser persönliches Archiv vernichten. Wie können wir digitale Daten sinnvoll und sicher erhalten?",
+      "date": "Tue, 1 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
       "priority": 30,
@@ -65,22 +65,6 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 29
-      }
-    },
-    {
-      "title": "Supermarkt der Zukunft – Smartes Einkaufen und sozialer Treffpunkt",
-      "url": "https://www.swr.de/swrkultur/wissen/supermarkt-der-zukunft-smartes-einkaufen-und-sozialer-treffpunkt-100.html",
-      "description": "Manche Supermärkte setzen aufs persönliche Einkaufserlebnis, andere kommen mit Automatisierung, Selbstbezahler-Kassen und wenig Personal aus. Wie sieht der Einkauf der Zukunft aus?",
-      "date": "Sun, 15 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 24
       }
     },
     {
@@ -116,6 +100,22 @@
       }
     },
     {
+      "title": "Das Auto und wir – Eine komplizierte Liebe",
+      "url": "https://www.swr.de/swrkultur/wissen/das-auto-und-wir-eine-komplizierte-liebe-100.html",
+      "description": "Der ADAC, der am 5. Dezember 2026 sein 80. Jubiläum feiert, ist der mitgliederstärkste Verband in Deutschland. Ohne Auto leben? – Für viele nicht vorstellbar. Es steht gleichzeitig für Freiheit und für viele Probleme, die es mit sich bringt.",
+      "date": "Thu, 3 Dec 2026 ",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Bestattungskultur – Neue Rituale im Umgang mit dem Tod",
       "url": "https://www.swr.de/swrkultur/wissen/bestattungskultur-neue-rituale-im-umgang-mit-dem-tod-100.html",
       "description": "Die Hälfte der Deutschen möchte keine klassische Bestattung mehr. Neue Formen wie die Re-Erdigung oder Asche, die in die Erde eines Baumes gegeben wird, werden nun nachgefragt.",
@@ -148,35 +148,51 @@
       }
     },
     {
-      "title": "Liedermacher Wolf Biermann – Wie seine Ausbürgerung die DDR erschütterte",
-      "url": "https://www.swr.de/swrkultur/wissen/liedermacher-wolf-biermann-wie-seine-ausbuergerung-die-ddr-erschuetterte-100.html",
-      "description": "Nach seinem Konzert in Köln am 13.11.1976 entzieht das SED-Regime Wolf Biermann die Staatsbürgerschaft. Die Empörung darüber ist riesig und läutet den Anfang vom Ende der DDR ein.",
-      "date": "Fri, 13 Nov 2026",
+      "title": "Mitgefühl (1/2) – Wann es uns guttut und wann es uns erschöpft",
+      "url": "https://www.swr.de/swrkultur/wissen/mitgefuehl-wann-es-uns-guttut-und-wann-es-uns-erschoepft-100.html",
+      "description": "Studien zeigen: Wer mitfühlt, ist zufriedener. Doch wer ständig für andere da ist, riskiert die sogenannte Compassion Fatigue – emotionale Erschöpfung.",
+      "date": "Fri, 4 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
+        "daily": 0,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 5
       }
     },
     {
-      "title": "Bevölkerungsschutz (1/3) – Was Städte und Gemeinden schon tun",
-      "url": "https://www.swr.de/swrkultur/wissen/bevoelkerungsschutz-was-staedte-und-gemeinden-schon-tun-100.html",
-      "description": "Notfallpläne erarbeiten, Personal schulen, Vorräte anlegen, kostenlose Kurse für Bürger. Viele Gemeinden halten manche Maßnahmen geheim, damit Angreifer keine Infos erhalten.",
-      "date": "Tue, 17 Nov 2026",
+      "title": "Gertrude Bell – Die britische Archäologin, die den Irak erfand",
+      "url": "https://www.swr.de/swrkultur/wissen/gertrude-bell-die-britische-archaeologin-die-den-irak-erfand-100.html",
+      "description": "Der Irak besteht aus den drei Provinzen Mossul, Bagdad und Basra. Die Idee zu seiner Gründung hatte Gertrude Bell 1919. Die Orientforscherin war Beraterin der britischen Regierung.",
+      "date": "Wed, 2 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
+      }
+    },
+    {
+      "title": "Zunderschwamm und Schwarzschimmel – Pilze für Industrie und Medizin",
+      "url": "https://www.swr.de/swrkultur/wissen/zunderschwamm-und-schwarzschimmel-pilze-fuer-industrie-und-medizin-100.html",
+      "description": "Pilze produzieren Antibiotika, sind Aromen für die Lebensmittelindustrie oder Baustoffe der Zukunft. Vielfalt und Potenzial der Pilze werden in der Forschung gerade richtig entdeckt.",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -190,22 +206,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Der Petersdom in Rom – Geschichte des katholischen Wahrzeichens",
-      "url": "https://www.swr.de/swrkultur/wissen/der-petersdom-in-rom-geschichte-des-katholischen-wahrzeichens-100.html",
-      "description": "Der Petersdom war 120 Jahre lang eine Dauerbaustelle. Generationen von Menschen zweifelten, dass sie jemals fertiggestellt würde. Heute ist sie die bekannteste Kirche des Vatikans.",
-      "date": "Mon, 16 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

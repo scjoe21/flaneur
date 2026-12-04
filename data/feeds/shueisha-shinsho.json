@@ -1,8 +1,24 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-11-29T23:06:30.814055+00:00",
+  "fetchedAt": "2026-12-04T13:51:09.331938+00:00",
   "items": [
+    {
+      "title": "日常の一部になる",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/care_genba_art/37883",
+      "description": "2020年、新型コロナウイルスの感染が広がったころ、耳原総合病院では面会が大きく制限されました。患者と家族が会えない。人が集まるイベントも開けない。病院で働く人たちは感染対策をしながら目の前の仕事を続けていました。その […]",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "まじめに働いているのに、なぜ職場で疲弊するのか",
       "url": "https://shinsho-plus.shueisha.co.jp/interview/ebina_kimura/37689",
@@ -52,51 +68,51 @@
       }
     },
     {
-      "title": "「富裕層」と「浮遊層」の街へ　シブヤは絶賛・魔改造中【前編】",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/makaizou_tokyo/37815",
-      "description": "渋谷の夕刻。日中の陽射しが弱まる時刻になると、街の中心に面したピクチャーウインドウのシェードが、音を立てて上がっていく。ガガガガッ、というドラマチックな音響とともに、都市の光景が徐々に表れ、やがて目の前に180度のパノ […]",
-      "date": "Tue, 24 Nov 2026",
+      "title": "あがき続ける球界の盟主—2010〜2011年編",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/hara_giants/37957",
+      "description": "「巨人にとって2位以下は意味がない。ファンの期待に応えるためにも来年は勝つしかない」 　2010年12月5日、巨人のOB総会が行われ、王貞治会長はそう古巣の奮起を促した。前年は球団7年ぶりの日本一に輝き、WBCでは日本代 […]",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 8,
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "変容（トランスフォーメーション）",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/nahanni_mogiken/37961",
+      "description": "人間は、それまでに経験したことがないことに出会うと、言葉を失う。そして、脳の記憶、情動、認知などの回路を総動員して、なんとか深く適応しようとする。 　それは、自身の変容（トランスフォーメーション）につながることもある。 […]",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 8,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 8
+        "total": 0
       }
     },
     {
-      "title": "役割を飛び越える",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/care_genba_art/37872",
-      "description": "2013年1月、後に耳原総合病院のアートディレクターとなる室野愛子さんは、耳原のことをほとんど知らないまま堺へやってきました。国内でもめずらしい、ホスピタルアートを専門に取り組むNPO法人アーツプロジェクトのスタッフと […]",
-      "date": "Tue, 24 Nov 2026",
+      "title": "題名のつけ方とインスマスの「影」について（続き）",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/cthulhu_mythos_maker/37801",
+      "description": "「The Colour out of Space」と「The Shadow out of Time」は、どちらも題名をどう訳すべきか迷う作品だ。 　既訳の題名を見ると、前者に「異次元の色彩」（荒俣宏訳、山中清子訳）、「 […]",
+      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "病院にアートを入れる、ということ",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/care_genba_art/37748",
-      "description": "「ホスピタルアート」という言葉をご存じでしょうか。 　病室の壁に掛けられた絵や、長い廊下の途中に置かれた彫刻。小児病棟の壁いっぱいに描かれた絵を思い浮かべる人もいるかもしれません。病院という、どうしても白く機能的になりが […]",
-      "date": "Mon, 16 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
@@ -136,22 +152,6 @@
       "url": "https://shinsho-plus.shueisha.co.jp/review/37866",
       "description": "松岡正剛は、日本の知的世界のメインストリームで活躍する能力も機会も十分に持ちながら、あえて周縁にとどまった知識人である。中心から遠ざけられたのではない。中心が見落としているものを捉えるために、自ら立つ場所を選んだのだ。 […]",
       "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "赤ちゃんの奇妙な言動にはどんな理由があるのか？",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/hagiharahuman/37763",
-      "description": "Hagihara, H., Ishibashi, M., Moriguchi, Y., & Shinya, Y. (2022). Object labeling activates young children’ […]",
-      "date": "Mon, 16 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

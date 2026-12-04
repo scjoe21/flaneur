@@ -1,7 +1,7 @@
 {
   "sourceId": "philosophie-magazine",
   "sourceName": "Philosophie Magazine",
-  "fetchedAt": "2026-11-29T23:05:47.428888+00:00",
+  "fetchedAt": "2026-12-04T13:50:37.162972+00:00",
   "items": [
     {
       "title": "Comment résiste une démocratie ?",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Francis Wolff : “Face à l’IA, l’humain redevient (enfin) une valeur”",
+      "url": "https://www.philomag.com/articles/francis-wolff-face-lia-lhumain-redevient-enfin-une-valeur",
+      "description": "",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -36,19 +52,51 @@
       }
     },
     {
-      "title": "Srdja Popovic : “Pour que les jeunes prennent le pouvoir, la colère ne suffit pas”",
-      "url": "https://www.philomag.com/articles/srdja-popovic-pour-que-les-jeunes-prennent-le-pouvoir-la-colere-ne-suffit-pas",
+      "title": "Bruno Latour : “C’est un vrai sujet, les toilettes…”",
+      "url": "https://www.philomag.com/articles/bruno-latour-cest-un-vrai-sujet-les-toilettes",
       "description": "",
-      "date": "Mon, 16 Nov 2026",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "“Orgueil et Préjugés” : Jane Austen, féministe avant l’heure",
+      "url": "https://www.philomag.com/articles/orgueil-et-prejuges-jane-austen-feministe-avant-lheure",
+      "description": "",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Vincent Valentin : “David Lisnard est le signe d’un épuisement de la synthèse sociale-libérale”",
+      "url": "https://www.philomag.com/articles/vincent-valentin-david-lisnard-est-le-signe-dun-epuisement-de-la-synthese-sociale",
+      "description": "",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -184,54 +232,6 @@
       "url": "https://www.philomag.com/articles/cetait-vieux-avant-la-jeunesse-est-elle-devenue-post-reactionnaire",
       "description": "",
       "date": "Fri, 20 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "David Bessis : “En mathématiques, l’être humain maîtrise 0,1 % des articles, l’IA connaît tout”",
-      "url": "https://www.philomag.com/articles/david-bessis-en-mathematiques-letre-humain-maitrise-01-des-articles-lia-connait-tout",
-      "description": "",
-      "date": "Wed, 18 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "“Hunger Games” : les sources du récit, les clichés du succès",
-      "url": "https://www.philomag.com/articles/hunger-games-les-sources-du-recit-les-cliches-du-succes",
-      "description": "",
-      "date": "Wed, 18 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "L’histoire est-elle un éternel recommencement ?",
-      "url": "https://www.philomag.com/articles/lhistoire-est-elle-un-eternel-recommencement",
-      "description": "",
-      "date": "Tue, 17 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

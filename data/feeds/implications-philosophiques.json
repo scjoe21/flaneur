@@ -1,7 +1,7 @@
 {
   "sourceId": "implications-philosophiques",
   "sourceName": "Implications Philosophiques",
-  "fetchedAt": "2026-11-29T23:05:48.963205+00:00",
+  "fetchedAt": "2026-12-04T13:50:38.340414+00:00",
   "items": [
     {
       "title": "Ép. 10 Repenser l’éthique de la performance, avec Chloé Bonifas",
@@ -33,6 +33,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 24
+      }
+    },
+    {
+      "title": "Ép. 11 Ne pas concevoir l’ineffable, avec Alexandre El Omeiri",
+      "url": "https://www.implications-philosophiques.org/ep-11-ne-pas-concevoir-lineffable-les-rapports-de-la-pensee-au-langage-dans-la-medecine-alieniste-francaise-avec-alexandre-el-omeiri/",
+      "description": "Comment la psychiatrie naissante a-t-elle pensé la folie à partir d’une certaine conception des rapports entre la pensée et le langage ? Pourquoi une part du vécu des patients a-t-elle résisté à ces cadres théoriques, au point de rester longtemps impensée par les aliénistes ? Et comment leurs successeurs, derniers aliénistes, psychanalystes et phénoménologues, ont-ils tenté de dépasser cette impasse, et que nous dit cette histoire de la manière dont se forment les concepts et les savoirs psychia",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -110,22 +126,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Compte-rendu critique  — La nature du capital. Politique et ontologie chez le jeune Marx",
-      "url": "https://www.implications-philosophiques.org/recension-la-nature-du-capital-politique-et-ontologie-chez-le-jeune-marx/",
-      "description": "Antoine Auvé. Le marxisme écologique, ou « écomarxisme », désigne un courant de pensée à la fois théorique et militant qui, depuis la première moitié du XXe siècle et plus particulièrement depuis le début du XXIe, tente d’articuler les problématiques écologiques contemporaines à la critique marxienne du capitalisme, et par là même à renouveler l’étude du corpus marxien, ce qui conduit ainsi à réinterroger les grandes catégories de la « critique de l’économie politique », dorénavant pensées comme",
-      "date": "Sat, 14 Feb 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

@@ -1,7 +1,7 @@
 {
   "sourceId": "the-point",
   "sourceName": "The Point Magazine",
-  "fetchedAt": "2026-11-29T23:06:27.485972+00:00",
+  "fetchedAt": "2026-12-04T13:51:05.326793+00:00",
   "items": [
     {
       "title": "Good Alienation",
@@ -49,6 +49,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Klein and Taylor at Colonus",
+      "url": "https://thepointmag.com/criticism/klein-and-taylor-at-colonus/",
+      "description": "End Times Fascism  is a book about politics, yes. But it is also an unusually concentrated expression of what Raymond Williams called a structure of feeling. \n The post  Klein and Taylor at Colonus  appeared first on  The Point Magazine .",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 9,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
       }
     },
     {
@@ -126,22 +142,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "After the Sublime",
-      "url": "https://thepointmag.com/criticism/after-the-sublime/",
-      "description": "The problem with  Backrooms —like much of the online content that inspired it—is less that it relies too much on vibe and more that it fails to understand what makes that vibe interesting in the first place. \n The post  After the Sublime  appeared first on  The Point Magazine .",
-      "date": "Wed, 16 Sep 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

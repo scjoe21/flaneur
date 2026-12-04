@@ -1,7 +1,7 @@
 {
   "sourceId": "kangaeruhito",
   "sourceName": "考える人 (Shincho)",
-  "fetchedAt": "2026-11-29T23:06:28.459736+00:00",
+  "fetchedAt": "2026-12-04T13:51:06.264183+00:00",
   "items": [
     {
       "title": "なぜ「介護は傷つく」のか",
@@ -33,6 +33,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "15.渡辺玲という巨人",
+      "url": "https://kangaeruhito.jp/article/764489",
+      "description": "南インド料理を広めた「真の立役者」 　僕はネット記事などの中で「南インド料理を広めた立役者」という感じの文言で紹介されることがあります。それを見るたびに肝を冷やし、可能であれば、と、その部分の削除をお願いします。記事内容 […]",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -84,19 +100,35 @@
       }
     },
     {
-      "title": "第3回　かぶの美貌",
-      "url": "https://kangaeruhito.jp/article/764451",
-      "description": "変貌したかぶ 　かぶというと、古くから日本にある野菜に思えるが、実は中央アジアから大陸を経て入ってきた外来種だ。 　長い時間をかけて様々なルートで持ち込まれ、日本各地の風土に合わせて姿を変えた結果、世界でも珍しいほどかぶ […]",
-      "date": "Tue, 17 Nov 2026",
+      "title": "第４回　ネギの地力",
+      "url": "https://kangaeruhito.jp/article/764534",
+      "description": "ネギは１年中採れる 　四季の変化に富むということは、季節ごとに気象条件が大きく振れるということでもある。同じ畑で野菜を作っていても、夏と冬とでは、原産地が異なる作物を相手にしているような感覚を持つ。 　ネギはその最たるも […]",
+      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
         "flaneur": 0,
-        "novelty": 5,
-        "total": 5
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "第2回　いや～やめたほうがいいですよ",
+      "url": "https://kangaeruhito.jp/article/764502",
+      "description": "（この連載は隔週更新予定です。）",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -120,38 +152,6 @@
       "url": "https://kangaeruhito.jp/article/764401",
       "description": "「特別なご馳走」から「プレーンビリヤニ」へ 　さて、ここまでずっと「ビリヤニとは肉料理である」と言い切ってきましたが、インド料理に詳しい人は、こんな疑問も持ったのではないでしょうか。 「じゃあベジビリヤニやエッグビリヤニ […]",
       "date": "Thu, 19 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "第1回　ひとり出版社？",
-      "url": "https://kangaeruhito.jp/article/764420",
-      "description": "（この連載は隔週更新予定です。）",
-      "date": "Mon, 16 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "7．ディスレクシア――本を読むのが遅い",
-      "url": "https://kangaeruhito.jp/article/764487",
-      "description": "そもそも脳は文字を読み書きするようにはできていない 　ある小学3年生の男子。国語の授業で教科書を順番に音読する時間は、忘れることができないほどの辛い時間でした。自分の番が近づくにつれ心臓が早鐘を打ち、手のひらが汗で湿りま […]",
-      "date": "Sun, 15 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

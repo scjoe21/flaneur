@@ -1,7 +1,7 @@
 {
   "sourceId": "keisobiblio",
   "sourceName": "Keiso Bibliophile (Keiso Shobo)",
-  "fetchedAt": "2026-11-29T23:06:32.094701+00:00",
+  "fetchedAt": "2026-12-04T13:51:11.408905+00:00",
   "items": [
     {
       "title": "コヨーテ歩き撮り#261",
@@ -36,22 +36,6 @@
       }
     },
     {
-      "title": "コヨーテ歩き撮り#260",
-      "url": "https://keisobiblio.com/2026/10/19/coyote260/",
-      "description": "鶴岡市の旧・櫛引町地区を走っていると巨大な彫刻が目に入った。強く惹かれるものあり。気がつくと、あっちにもこっちにも。この土地出身の彫刻家・富樫実の作品だった。彼のすべての彫刻は「空（くう）にかける階段」と題されている。\n\nWhile driving through the former Kushibiki Machi, a massive sculpture caught my eye. Instantly I liked it immensely!  They were everywhere. The sculptures are the work of Togashi Minoru, a native of the area.  Titled “Stairs to the Void,” they truly exude a sense of greatness.",
-      "date": "Mon, 19 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "あとがきたちよみ『意識の辺縁――意識障害、胎児、脳オルガノイド、動物、AIのための倫理学』",
       "url": "https://keisobiblio.com/2026/11/05/atogakitachiyomi_ishikinohenen/",
       "description": "「おわりに」「訳者あとがき」を公開しました。",
@@ -68,19 +52,67 @@
       }
     },
     {
-      "title": "憲法学の散歩道第50回　リアルでない法学とは何か？",
-      "url": "https://keisobiblio.com/2026/10/06/hasebeyasuo1006/",
-      "description": "ロンドン大学ユニヴァーシティ・コレッジ（University College London: UCL  [...]",
-      "date": "Tue, 06 Oct 2026",
+      "title": "憲法学の散歩道第51回　暴力は司法を支え、梯子を外す",
+      "url": "https://keisobiblio.com/2026/12/02/hasebeyasuo51/",
+      "description": "ロバート・カヴァー（1943−1986）はボストンで生まれ、プリンストン大学とコロンビア大学ロースクールで学び、1972年から42歳での早すぎる死まで、イェール大学ロースクールで教えた。ハーヴァード・ロー・レビューに掲載された論文「ノモスとナラティヴ」で知られる。人が日々、その中で生きざるを得ないノモス（意味秩序）が、そして正と邪、合法と違法とを醸しだすノモスと不可分に関係し、深刻な問題を引き起こす暴力が、分析される。……",
+      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 9,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
+      }
+    },
+    {
+      "title": "あとがきたちよみ『対話でゆるくサバイバル――世渡り下手なボクらの居場所』",
+      "url": "https://keisobiblio.com/2026/12/03/atogakitachiyomi_taiwadeyuruku/",
+      "description": "「はじめに」を公開しました。",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "あとがきたちよみ『科学のレシピ――方法・推理・目的から科学を読み解く』",
+      "url": "https://keisobiblio.com/2026/12/01/atogakitachiyomi_kagakunorecipe/",
+      "description": "「日本語版序文」「本書について」「はじめに」「訳者あとがき」を公開しました。",
+      "date": "Tue, 01 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "あとがきたちよみ『密売人と聖職者――利害関係者による規制政策の功罪』",
+      "url": "https://keisobiblio.com/2026/11/30/atogakitachiyomi_mitsubainintoseishokusha/",
+      "description": "「第1章　密売人と聖職者：勝利をもたらす結託」「第4章　罪深い嗜好品：本当の密売人と聖職者は誰か？」を公開しました。",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -120,38 +152,6 @@
       "url": "https://keisobiblio.com/2026/11/04/atogakitachiyomi_gendaimediaeventron2/",
       "description": "「はじめに」「序章」「おわりに」を公開しました。",
       "date": "Wed, 04 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "あとがきたちよみ『知識とは何だろうか［原著第5版］――認識論入門』",
-      "url": "https://keisobiblio.com/2026/10/29/atogakitachiyomi_chishikitohanandarouka2/",
-      "description": "「訳者解説」を公開しました。",
-      "date": "Thu, 29 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "コヨーテ歩き撮り#259",
-      "url": "https://keisobiblio.com/2026/10/05/coyote259/",
-      "description": "霧の中の高層湿原、池塘の静謐な美しさ。月山８合目付近。\nWetlands at a high altitude. The serene beauty of the ponds are striking and feels sacred on this mountain called “The Moon Mountain (Gassan).”  Tradtionally, Mount Gassan has been considered the realm of the dead.",
-      "date": "Mon, 05 Oct 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

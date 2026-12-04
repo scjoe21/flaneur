@@ -1,7 +1,7 @@
 {
   "sourceId": "hedgehog-review",
   "sourceName": "The Hedgehog Review",
-  "fetchedAt": "2026-11-29T23:06:27.755223+00:00",
+  "fetchedAt": "2026-12-04T13:51:05.467082+00:00",
   "items": [
     {
       "title": "The Digital Hive and the End of a Common World",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "On Dissenters and Martyrs",
+      "url": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+      "description": "A society doesn’t need to produce martyrs—it would be a very cruel place if it did.",
+      "date": "Thu, 03 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 9,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
       }
     },
     {
@@ -62,22 +78,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "The Last Great American Novel",
-      "url": "https://hedgehogreview.com/web-features/thr/posts/the-last-great-american-novel",
-      "description": "Can the Great American Novel be written in the age of BookTok?",
-      "date": "Wed, 23 Sep 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

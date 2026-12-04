@@ -1,22 +1,22 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-11-29T23:05:52.762518+00:00",
+  "fetchedAt": "2026-12-04T13:50:41.556788+00:00",
   "items": [
     {
-      "title": "Ken Mogi: „Die größte Weisheit besteht darin, sich der eigenen Unwissenheit bewusst zu sein“",
-      "url": "https://www.philomag.de/artikel/ken-mogi-die-groesste-weisheit-besteht-darin-sich-der-eigenen-unwissenheit-bewusst-zu",
-      "description": "Alltagsstress und turbulente Weltlage – wie kann man da innerlich im Gleichgewicht bleiben? Der Neurowissenschaftler Ken Mogi findet die Anleitung dafür bei den antiken Stoikern, den Samurai und bei Taylor Swift.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Das Spielen lässt sich nicht abschalten",
+      "url": "https://www.philomag.de/artikel/das-spielen-laesst-sich-nicht-abschalten",
+      "description": "Die EU will Online-Plattformen ihre süchtig machenden Spielmechaniken austreiben. Mit der Philosophie der Spiele von C. Thi Nguyen lässt sich zeigen, wie die Partie, zu der uns die Plattformen einladen, trotzdem immer weiterläuft.",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 34,
+      "priority": 25,
       "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 4,
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 34
+        "total": 25
       }
     },
     {
@@ -52,6 +52,22 @@
       }
     },
     {
+      "title": "Francis Fukuyama: „Es gibt eine große Sehnsucht nach Freiheit“",
+      "url": "https://www.philomag.de/artikel/francis-fukuyama-es-gibt-eine-grosse-sehnsucht-nach-freiheit",
+      "description": "Der Politikwissenschaftler Francis Fukuyama wurde mit der These vom Ende der Geschichte berühmt. Nun stellt er in einem neuen Buch seine Prognose auf den Prüfstand. Ein Gespräch über die gegenwärtige Rolle der USA und die Chancen von Demokratie gegen autoritäre Tendenzen.",
+      "date": "Mon, 30 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
       "title": "Mit Habermas das Klima retten",
       "url": "https://www.philomag.de/artikel/mit-habermas-das-klima-retten",
       "description": "Unser demokratisches System ist oft träge und schwerfällig. Hat es ausgedient, wenn es darum geht, effektiv gegen die Klimakrise vorzugehen? Keineswegs, argumentiert Friederike Otto. Demokratie ist nicht das Hindernis, sondern die Lösung des Problems.",
@@ -68,35 +84,35 @@
       }
     },
     {
-      "title": "KI-gemanagte Arbeit",
-      "url": "https://www.philomag.de/artikel/ki-gemanagte-arbeit",
-      "description": "Der Einsatz von künstlicher Intelligenz in der Arbeitswelt hat drastische Folgen. Er wirkt sich auf soziale Praktiken, die kollektive Identität unter den Beschäftigten und ihr politisches Engagement aus. Ist das Ergebnis ein entpolitisiertes, isoliertes und algorithmengesteuertes Berufsleben? Eine kritische Analyse.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Rüdiger Safranski: „Der Maschinengeist ist ein rein rationaler, kalkulatorischer Geist“",
+      "url": "https://www.philomag.de/artikel/ruediger-safranski-der-maschinengeist-ist-ein-rein-rationaler-kalkulatorischer-geist",
+      "description": "KI kann Dinge, die wir nicht können. Ist die schöpferische Freiheit des Menschen damit an ein Ende gelangt? Oder muss sich unser lebendiger Geist lediglich neu orientieren? Ein Gespräch mit Rüdiger Safranski über technologischen Animismus, Bewusstsein als ungelöstes Herstellungsproblem und Gewaltenteilung im Bereich der Lebensmächte.",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 0,
+        "phil": 15,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
       }
     },
     {
-      "title": "Francis Fukuyama: „Es gibt eine große Sehnsucht nach Freiheit“",
-      "url": "https://www.philomag.de/artikel/francis-fukuyama-es-gibt-eine-grosse-sehnsucht-nach-freiheit",
-      "description": "Der Politikwissenschaftler Francis Fukuyama wurde mit der These vom Ende der Geschichte berühmt. Nun stellt er in einem neuen Buch seine Prognose auf den Prüfstand. Ein Gespräch über die gegenwärtige Rolle der USA und die Chancen von Demokratie gegen autoritäre Tendenzen.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Haltung als Selbstschutz",
+      "url": "https://www.philomag.de/artikel/haltung-als-selbstschutz",
+      "description": "Gerade in Nahbeziehungen sind Menschen leicht verletzbar. Wie sich schützen, ohne sich zu verpanzern? Unsere Kolumnistin Millay Hyatt plädiert für innere Festigkeit.",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
+        "daily": 15,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
       }
     },
     {
@@ -116,19 +132,67 @@
       }
     },
     {
-      "title": "Rüdiger Safranski: „Der Maschinengeist ist ein rein rationaler, kalkulatorischer Geist“",
-      "url": "https://www.philomag.de/artikel/ruediger-safranski-der-maschinengeist-ist-ein-rein-rationaler-kalkulatorischer-geist",
-      "description": "KI kann Dinge, die wir nicht können. Ist die schöpferische Freiheit des Menschen damit an ein Ende gelangt? Oder muss sich unser lebendiger Geist lediglich neu orientieren? Ein Gespräch mit Rüdiger Safranski über technologischen Animismus, Bewusstsein als ungelöstes Herstellungsproblem und Gewaltenteilung im Bereich der Lebensmächte.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "„You Can See Everything“ und der Wunsch nach Transparenz",
+      "url": "https://www.philomag.de/artikel/you-can-see-everything-und-der-wunsch-nach-transparenz",
+      "description": "In ihrem neuen Dokumentarfilm versuchen Nathan Fielder und Lance Oppenheim in die verurteilte Betrügerin Elizabeth Holmes hineinzuschauen. Doch während ihre Versuche, sie zu verstehen, wieder und wieder ins Leere laufen, verstrickt sich Fielder zunehmend selbst in die Angelegenheit. Was  You Can See Everything  über unsere Schaulust verrät.",
+      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 14,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 15,
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 14
+      }
+    },
+    {
+      "title": "Sie lebten glücklich… und beschlossen dann, zu heiraten",
+      "url": "https://www.philomag.de/artikel/sie-lebten-gluecklich-und-beschlossen-dann-zu-heiraten",
+      "description": "Im Umfeld unseres Autors heiraten immer mehr Paare erst nach vielen Jahren Beziehung. Er fragt sich: Ist das Ritual womöglich dabei, seine Funktion zu ändern?",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
+      }
+    },
+    {
+      "title": "Der schmutzige Körper der KI",
+      "url": "https://www.philomag.de/artikel/der-schmutzige-koerper-der-ki",
+      "description": "Rechenzentren sind ökologisch verheerend und ökonomisch fragwürdig. Dennoch werden sie gerade überall gebaut. Steckt dahinter die Sehnsucht nach dem großen Anderen, der uns beherrscht und umfängt? Zeit für eine Entzauberung.",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "Der Befehl zum Deutschsein",
+      "url": "https://www.philomag.de/artikel/der-befehl-zum-deutschsein",
+      "description": "Der AfD-Politiker Hans-Thomas Tillschneider bezieht sich positiv auf Martin Heideggers Rektoratsrede von 1933 – erntet scharfe Kritik und rechtfertigt sich wenig überzeugend. Ihm geht es um simple Verdrehungen: Mit Heidegger soll Kultur als völkisch und die Unterwerfung von Wissenschaft und Kunst als Befreiung erscheinen.",
+      "date": "Tue, 01 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
@@ -148,67 +212,19 @@
       }
     },
     {
-      "title": "Der schmutzige Körper der KI",
-      "url": "https://www.philomag.de/artikel/der-schmutzige-koerper-der-ki",
-      "description": "Rechenzentren sind ökologisch verheerend und ökonomisch fragwürdig. Dennoch werden sie gerade überall gebaut. Steckt dahinter die Sehnsucht nach dem großen Anderen, der uns beherrscht und umfängt? Zeit für eine Entzauberung.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Was will der grüne Hadrian?",
+      "url": "https://www.philomag.de/artikel/was-will-der-gruene-hadrian",
+      "description": "Am Rande der Klimakonferenz COP31 in Antalya hissten Greenpeace-Aktivisten ein Banner, auf dem stand: „History is watching“. Was könnten sie damit gemeint haben? Drei Deutungen.",
+      "date": "Mon, 30 Nov 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Kuscheln statt KI",
-      "url": "https://www.philomag.de/artikel/kuscheln-statt-ki",
-      "description": "Ausgelagerte Entscheidungen, Chatbots als Freunde, die Natur als Nebensache: Das Silicon Valley beschert uns eine Existenz ohne Verbundenheit. Doch es gibt einen Ausweg – zu erkennen, was das Leben lebenswert macht.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Müde vom Sein",
-      "url": "https://www.philomag.de/artikel/muede-vom-sein",
-      "description": "Wir sind erschöpft von der Welt, und nicht nur das: Das Sein selbst, die Natur ist es ebenfalls. Ein Gespräch über ontologisch-existenzielle Erschöpfung, das Unbehagen an der Zivilisation und die Suche nach einer neuen Lebensweise.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "KI-Apokalypse und das kartesische Cogito",
-      "url": "https://www.philomag.de/artikel/ki-apokalypse-und-das-kartesische-cogito",
-      "description": "Wird KI eines Tages ihre eigene Moral entwickeln, uns Menschen gar auslöschen? Statt nur solchen Science-Fiction-Vorstellungen nachzuhängen, sollten wir uns auch fragen: Was, wenn die dunkle Seite der KI mehr mit uns gemein hat, als uns lieb ist?",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {
@@ -222,22 +238,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Loneliness Influencer",
-      "url": "https://www.philomag.de/artikel/loneliness-influencer",
-      "description": "In den Sozialen Medien kursieren zahlreiche Videos, in denen junge Frauen ihr Single-Dasein zelebrieren. Zeigt sich darin eine neue Figur der Einsamen?",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

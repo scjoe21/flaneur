@@ -1,8 +1,24 @@
 {
   "sourceId": "nonfiction-fr",
   "sourceName": "Nonfiction.fr",
-  "fetchedAt": "2026-11-29T23:06:18.205390+00:00",
+  "fetchedAt": "2026-12-04T13:50:58.009736+00:00",
   "items": [
+    {
+      "title": "Surmonter le désordre mondial",
+      "url": "https://www.nonfiction.fr/article-12942-surmonter-le-desordre-mondial.htm",
+      "description": "Dans un monde de l’immédiateté et du tous-azimuts, où la vérité s’entremêle aux  fake news  propagées par certains dirigeants et certains médias, comment faire de la géopolitique un outil de compréhension pérenne ? C’est le défi que relève Émilie Aubry au quotidien avec son émission  Le Dessous des cartes  sur ARTE, et ce nouvel atlas. L’objectif est de présenter 20 repères stables comme le renforcement de la Pologne, les inégalités provoquées par l’IA, la place du soja ou encore les menaces ter",
+      "date": "Wed, 02 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 39,
+      "scoreDetail": {
+        "daily": 30,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 39
+      }
+    },
     {
       "title": "Anton Jäger et Olivier Roy : comment refaire du collectif ?",
       "url": "https://www.nonfiction.fr/article-12920-anton-jager-et-olivier-roy-comment-refaire-du-collectif.htm",
@@ -46,22 +62,6 @@
       "scoreDetail": {
         "daily": 20,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Les racines historiques de l’extrême droite française",
-      "url": "https://www.nonfiction.fr/article-12895-les-racines-historiques-de-lextreme-droite-francaise.htm",
-      "description": "Professeur à Sorbonne Université, Olivier Dard est l’un des meilleurs spécialistes du nationalisme et de la vie politique des droites. Il propose aujourd’hui une volumineuse et magistrale synthèse sur ce courant. L’ouvrage remonte le fil du temps, faisant commencer cette histoire à 1870, puis plonge dans les arcanes des différentes familles. Il analyse comment ce courant s’est positionné face aux grands événements de la période contemporaine, de l’Affaire Dreyfus jusqu’à aujourd’hui. Les figures",
-      "date": "Tue, 27 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 25
