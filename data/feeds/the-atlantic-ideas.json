@@ -1,13 +1,13 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-04T13:50:55.322013+00:00",
+  "fetchedAt": "2026-12-04T22:26:10.178608+00:00",
   "items": [
     {
-      "title": "How the Law Broke America",
-      "url": "https://www.theatlantic.com/ideas/2026/12/legal-process-bureaucracy-government/689590/?utm_source=feed",
+      "title": "Congress Is Suddenly Remembering How to Do Its Job",
+      "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/?utm_source=feed",
       "description": "",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -68,8 +68,56 @@
       }
     },
     {
-      "title": "The World’s Tiniest Coup",
+      "title": "Brasília, Where City Planning Went Too Far",
+      "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-04",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "The Smallest Coup in the World",
       "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-04",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "Democrats and Republicans Can Agree on One Thing",
+      "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-04",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Aaron Rodgers Violated the Code",
+      "url": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/?utm_source=feed",
       "description": "",
       "date": "2026-12-04",
       "thumbnail": "",
@@ -184,54 +232,6 @@
       "url": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/?utm_source=feed",
       "description": "",
       "date": "2026-12-01",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "What ‘Mindfulness’ Misses",
-      "url": "https://www.theatlantic.com/ideas/2026/12/meditation-mindfulness-wellness-problem/689525/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-01",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "What the Race Realists Get Wrong",
-      "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/?utm_source=feed",
-      "description": "",
-      "date": "2026-11-30",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Best Way to Stop Corruption",
-      "url": "https://www.theatlantic.com/ideas/2026/11/corruption-solution-civil-recovery/689581/?utm_source=feed",
-      "description": "",
-      "date": "2026-11-30",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

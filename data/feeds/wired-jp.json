@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-04T13:51:15.810190+00:00",
+  "fetchedAt": "2026-12-04T22:26:27.698582+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -97,6 +97,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "観想的AIとは何か？ 仏教の智慧でAIに「思いやり」を実装する",
+      "url": "https://wired.jp/article/contemplative-ai-super-alignment/",
+      "description": "仏教の瞑想を手本に、善く振る舞う理由をAIの内側に組み込もうとする「観想的AI（Contemplative AI）」。はたしてそれはスピリチュアルな夢想なのか？ あるいは究極のアライメントなのか？",
+      "date": "Fri, 04 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research/",
       "description": "AIが現在広く使われている暗号技術を突破したとの憶測が広がるなか、Anthropicが研究成果を発表した。この発見はいますぐ脅威となるわけではないが、耐量子計算機暗号の安全性に将来的な影響を及ぼす可能性がある。",
       "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "祈りもスマートリングで。キリスト教徒向けウェアラブルが登場",
-      "url": "https://wired.jp/article/smart-ring-goes-to-church/",
-      "description": "キリスト教徒向けスマートリング「Elah Ring」と「Glorify Ring」が登場。光る十字架や祈りの音声記録など、従来の健康管理とは異なる機能で、日々の信仰生活をサポートする。",
-      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

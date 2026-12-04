@@ -1,24 +1,8 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-12-04T13:51:05.276758+00:00",
+  "fetchedAt": "2026-12-04T22:26:21.542657+00:00",
   "items": [
-    {
-      "title": "How AI has made us rethink what 'intelligence' is | Pasterski, Lawson, Borowski, Wooldridge",
-      "url": "https://www.youtube.com/watch?v=DF8jyfEjymo",
-      "description": "Hilary Lawson, Sabrina Pasterski, Audrey Borowski and Michael Wooldridge debate whether true intelligence has to be embodied.\n\nIs AI actually intelligent?\n\nWith a free trial, you can watch the full debate NOW at https://iai.tv/video/the-hype-and-limits-of-ai?utm_source=YouTube&utm_medium=description\n\nThe world is consumed with the power and potential of AI.  Leading tech names like Altman and Musk have claimed it threatens humanity’s future. All while trillions of dollars are being invested.  Th",
-      "date": "2026-11-21",
-      "thumbnail": "https://i1.ytimg.com/vi/DF8jyfEjymo/hqdefault.jpg",
-      "videoId": "DF8jyfEjymo",
-      "priority": 49,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 15,
-        "total": 49
-      }
-    },
     {
       "title": "The search for the self | Monima Chadha",
       "url": "https://www.youtube.com/watch?v=oLsNurT8YNU",
@@ -81,6 +65,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 29
+      }
+    },
+    {
+      "title": "Do Hospices Work? | Kathleen Stock",
+      "url": "https://www.youtube.com/shorts/FUjGNLxZgRw",
+      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/when-compassion-turns-dangerous?utm_source=YouTube&utm_medium=description\n\n#dying #death #philosophy",
+      "date": "2026-12-04",
+      "thumbnail": "https://i3.ytimg.com/vi/FUjGNLxZgRw/hqdefault.jpg",
+      "videoId": "FUjGNLxZgRw",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {

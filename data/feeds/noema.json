@@ -1,7 +1,7 @@
 {
   "sourceId": "noema",
   "sourceName": "Noema Magazine",
-  "fetchedAt": "2026-12-04T13:50:55.620514+00:00",
+  "fetchedAt": "2026-12-04T22:26:10.575494+00:00",
   "items": [
     {
       "title": "When AIs Become Unruly Swarms",
@@ -20,19 +20,19 @@
       }
     },
     {
-      "title": "Democrats Should Not Revert To The Status Quo Ante",
-      "url": "https://www.noemamag.com/democrats-should-not-revert-to-the-status-quo-ante",
-      "description": "The post  Democrats Should Not Revert To The Status Quo Ante  appeared first on  NOEMA .",
-      "date": "Fri, 06 Nov 2026",
+      "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
+      "url": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
+      "description": "The post  The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel  appeared first on  NOEMA .",
+      "date": "Fri, 04 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 9,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 10
+        "total": 9
       }
     },
     {

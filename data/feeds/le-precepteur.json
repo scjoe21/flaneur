@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-04T13:50:35.526262+00:00",
+  "fetchedAt": "2026-12-04T22:25:48.062244+00:00",
   "items": [
     {
       "title": "Edward Bernays, le manipulateur",
@@ -64,22 +64,6 @@
         "phil": 15,
         "flaneur": 0,
         "novelty": 5,
-        "total": 35
-      }
-    },
-    {
-      "title": "La politique est la nouvelle religion",
-      "url": "https://www.youtube.com/shorts/pLXoX7sWuk8",
-      "description": "Un religieux veut convertir, un militant veut convaincre. L'un se réfère à un texte sacré, l'autre à une doctrine. Dans cette vidéo, je vous explique pourquoi le militantisme politique fonctionne aujourd'hui exactement comme une religion : des idées qu'on n'a plus le droit de remettre en question, des prêtres qui donnent la ligne à suivre… et un diable à combattre.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #politique #religion #militantisme #idéologie #dogme",
-      "date": "2026-11-13",
-      "thumbnail": "https://i1.ytimg.com/vi/pLXoX7sWuk8/hqdefault.jpg",
-      "videoId": "pLXoX7sWuk8",
-      "priority": 35,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
         "total": 35
       }
     },
@@ -241,6 +225,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "LE SECTARISME, MALADIE INFANTILE DU MILITANTISME",
+      "url": "https://www.youtube.com/watch?v=6O6fpILrYNw",
+      "description": "Convaincu de détenir la vérité, le militant ne cherche pas à comprendre l'autre, mais à lui imposer ses idées. Il perçoit le doute comme une faiblesse, la nuance comme une trahison, et le monde comme le théâtre d'un affrontement entre le juste et l'injuste. Cette conception conduit le militant à rejeter ce qui fonde l'esprit philosophique : le doute.\n\nL'épisode aborde les notions de militantisme, de sectarisme, de certitude et de doute.\n\n📖 Le résumé de l'épisode et les livres cités : https://www",
+      "date": "2026-12-04",
+      "thumbnail": "https://i3.ytimg.com/vi/6O6fpILrYNw/hqdefault.jpg",
+      "videoId": "6O6fpILrYNw",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     }
   ]

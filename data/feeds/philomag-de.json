@@ -1,8 +1,24 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-04T13:50:41.556788+00:00",
+  "fetchedAt": "2026-12-04T22:25:55.290831+00:00",
   "items": [
+    {
+      "title": "Ken Mogi: „Die größte Weisheit besteht darin, sich der eigenen Unwissenheit bewusst zu sein“",
+      "url": "https://www.philomag.de/artikel/ken-mogi-die-groesste-weisheit-besteht-darin-sich-der-eigenen-unwissenheit-bewusst-zu",
+      "description": "Alltagsstress und turbulente Weltlage – wie kann man da innerlich im Gleichgewicht bleiben? Der Neurowissenschaftler Ken Mogi findet die Anleitung dafür bei den antiken Stoikern, den Samurai und bei Taylor Swift.",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 34,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 34
+      }
+    },
     {
       "title": "Das Spielen lässt sich nicht abschalten",
       "url": "https://www.philomag.de/artikel/das-spielen-laesst-sich-nicht-abschalten",
@@ -14,22 +30,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Ist da noch jemand wach?",
-      "url": "https://www.philomag.de/artikel/ist-da-noch-jemand-wach",
-      "description": "Die Analytische Philosophie erscheint als öffentlichkeitsscheu und weltfremd. Dennoch beherrscht sie die deutschen Universitäten. Welche Freiheit des Denkens wird sich aber eröffnen, wenn KI ihr das Feld streitig macht? Ein Plädoyer für eine neue Aufklärung von Wolfram Eilenberger.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 20,
         "flaneur": 0,
         "novelty": 0,
         "total": 25
@@ -62,22 +62,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Mit Habermas das Klima retten",
-      "url": "https://www.philomag.de/artikel/mit-habermas-das-klima-retten",
-      "description": "Unser demokratisches System ist oft träge und schwerfällig. Hat es ausgedient, wenn es darum geht, effektiv gegen die Klimakrise vorzugehen? Keineswegs, argumentiert Friederike Otto. Demokratie ist nicht das Hindernis, sondern die Lösung des Problems.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
@@ -206,6 +190,22 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "KI-Apokalypse und das kartesische Cogito",
+      "url": "https://www.philomag.de/artikel/ki-apokalypse-und-das-kartesische-cogito",
+      "description": "Wird KI eines Tages ihre eigene Moral entwickeln, uns Menschen gar auslöschen? Statt nur solchen Science-Fiction-Vorstellungen nachzuhängen, sollten wir uns auch fragen: Was, wenn die dunkle Seite der KI mehr mit uns gemein hat, als uns lieb ist?",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 10

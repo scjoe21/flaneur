@@ -1,274 +1,6 @@
 {
   "weeks": [
     {
-      "week": "2026-W24",
-      "tags": [
-        "관음충동",
-        "죽음의직시",
-        "이미지윤리",
-        "문화상대주의",
-        "몽테뉴",
-        "문명과야만",
-        "행복의진정성",
-        "고통의의미",
-        "생명윤리",
-        "처벌의정당성",
-        "법과빈곤",
-        "비범죄화",
-        "성장신화",
-        "탈성장",
-        "경제와형이상학",
-        "음식의진정성",
-        "시뮬라크르",
-        "소비와신뢰",
-        "신체적인식론",
-        "독서문화",
-        "디지털세대",
-        "자아개념",
-        "정체성의구성",
-        "흄",
-        "이념의종교화",
-        "허위의식",
-        "취소문화",
-        "존재의미",
-        "인정욕구",
-        "도덕심리",
-        "이민논쟁",
-        "공공담론",
-        "트레이드오프",
-        "수피철학",
-        "자아소멸",
-        "사랑의존재론",
-        "의식철학",
-        "인공지능",
-        "마음의정의",
-        "여가철학",
-        "피로사회",
-        "존재방식",
-        "텍스트신뢰",
-        "AI글쓰기",
-        "독해의변화"
-      ],
-      "articles": [
-        {
-          "title": "사고 현장을 멈춰 바라보는 우리",
-          "summary": "지나쳐야 한다고 알면서도 발걸음이 멈추는 그 순간의 철학",
-          "philosopher": "플라톤 (Plato)",
-          "philosophers": [
-            "플라톤 (Plato)",
-            "아리스토텔레스 (Aristotle)"
-          ],
-          "tags": [
-            "관음충동",
-            "죽음의직시",
-            "이미지윤리"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/circulez-y-rien-voir-faut-il-sen-vouloir-dobserver-une-scene-daccident",
-          "originalTitle": "“Circulez, y a rien à voir” : faut-il s’en vouloir d’observer une scène d’accident ?"
-        },
-        {
-          "title": "'야만'이라는 말의 함정",
-          "summary": "다른 문화를 미개하다고 부르는 순간, 우리는 무엇을 잃는가",
-          "philosopher": "몽테뉴 (Michel de Montaigne)",
-          "philosophers": [
-            "몽테뉴 (Michel de Montaigne)"
-          ],
-          "tags": [
-            "문화상대주의",
-            "몽테뉴",
-            "문명과야만"
-          ],
-          "sourceUrl": "https://www.youtube.com/shorts/cntxpe5nScI",
-          "originalTitle": "La barbarie"
-        },
-        {
-          "title": "알약 하나가 모든 것을 바꾼다면",
-          "summary": "고통 없이 행복해질 수 있다면, 그 행복은 여전히 우리의 것인가",
-          "philosopher": "노직 (Robert Nozick)",
-          "philosophers": [
-            "노직 (Robert Nozick)"
-          ],
-          "tags": [
-            "행복의진정성",
-            "고통의의미",
-            "생명윤리"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=lo7iJnq_U9M",
-          "originalTitle": "Pourquoi cette histoire de pilules nous rend fou"
-        },
-        {
-          "title": "무임승차, 처벌받아야 하는가",
-          "summary": "버스 무임승차를 감옥으로 보내는 법, 우리는 왜 이것을 당연히 여겼나",
-          "philosopher": "칸트 (Immanuel Kant)",
-          "philosophers": [
-            "칸트 (Immanuel Kant)"
-          ],
-          "tags": [
-            "처벌의정당성",
-            "법과빈곤",
-            "비범죄화"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/schwarzfahren-strafe-gefaengnis-kommentar-100.html",
-          "originalTitle": "Kommentar - Schwarzfahren abschaffen - anstatt die Strafen dafür"
-        },
-        {
-          "title": "성장은 왜 멈출 수 없는 신이 됐나",
-          "summary": "GDP가 오르면 모두가 행복해진다는 믿음, 그것은 언제부터 종교가 되었나",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "성장신화",
-            "탈성장",
-            "경제와형이상학"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/wachstum-wirtschaft-104.html",
-          "originalTitle": "Wirtschaft im Wandel - Warum wächst hier nichts mehr?"
-        },
-        {
-          "title": "우리는 무엇을 먹는다고 생각하는가",
-          "summary": "라벨에 '자연산'이라 적혀 있지만, 그 음식에는 자연이 없다",
-          "philosopher": "보드리야르 (Jean Baudrillard)",
-          "philosophers": [
-            "보드리야르 (Jean Baudrillard)",
-            "짐멜 (Georg Simmel)"
-          ],
-          "tags": [
-            "음식의진정성",
-            "시뮬라크르",
-            "소비와신뢰"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=8VFFaMrxuxM",
-          "originalTitle": "So gefährlich sind Fertiggerichte für unsere Gesundheit | NANO Doku"
-        },
-        {
-          "title": "Z세대는 왜 다시 서점으로 향하는가",
-          "summary": "스크린에 지친 세대가 종이책을 고르는 장면 속 철학적 역설",
-          "philosopher": "메를로퐁티 (Maurice Merleau-Ponty)",
-          "philosophers": [
-            "메를로퐁티 (Maurice Merleau-Ponty)"
-          ],
-          "tags": [
-            "신체적인식론",
-            "독서문화",
-            "디지털세대"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=gOk534311FY",
-          "originalTitle": "La Generazione Z sta salvando le Librerie? con Edoardo Scioscia, Libraccio"
-        },
-        {
-          "title": "'자기 자신이 되라'는 말의 함정",
-          "summary": "가장 많이 듣는 조언이 왜 가장 공허한 말이 되었는가",
-          "philosopher": "흄 (David Hume)",
-          "philosophers": [
-            "흄 (David Hume)"
-          ],
-          "tags": [
-            "자아개념",
-            "정체성의구성",
-            "흄"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=SP4pOihAn8g",
-          "originalTitle": "\"Essere se stessi\" è la frase più STUPIDA che puoi sentire (ecco perché) | con Fabio Cantelli"
-        },
-        {
-          "title": "진보가 종교가 될 때",
-          "summary": "비판 대신 파문, 의심 대신 교리—좌파는 어떻게 신학이 되었나",
-          "philosopher": "마르크스 (Karl Marx)",
-          "philosophers": [
-            "마르크스 (Karl Marx)",
-            "블로흐 (Ernst Bloch)"
-          ],
-          "tags": [
-            "이념의종교화",
-            "허위의식",
-            "취소문화"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=WVEWUL5Aeg0",
-          "originalTitle": "La Sinistra Social è diventata una Religione: Erri De Luca SCOMUNICATO, Zerocalcare SANTO!"
-        },
-        {
-          "title": "나는 중요한 사람인가",
-          "summary": "존재가 사라진 뒤에도 '의미 있었나'를 묻는 인간의 이상한 본능",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "존재의미",
-            "인정욕구",
-            "도덕심리"
-          ],
-          "sourceUrl": "https://philosophybites.libsyn.com/rebecca-newberger-goldstein-on-mattering",
-          "originalTitle": "Rebecca Newberger Goldstein on Mattering"
-        },
-        {
-          "title": "이민 논쟁에서 도덕을 빼면",
-          "summary": "선악의 언어로 가득 찬 이민 토론, 숫자와 교환으로 돌아갈 수 있을까",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "이민논쟁",
-            "공공담론",
-            "트레이드오프"
-          ],
-          "sourceUrl": "https://aeon.co/essays/more-migration-or-less-migration-the-answer-is-boring",
-          "originalTitle": "Make immigration boring"
-        },
-        {
-          "title": "나를 지워야 사랑이 된다",
-          "summary": "수피 전통이 말하는 사랑—자아를 녹이는 것이 진짜 연결이다",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "수피철학",
-            "자아소멸",
-            "사랑의존재론"
-          ],
-          "sourceUrl": "https://philosophynow.org/issues/173/Love_and_Emptiness_in_the_Sufi_Tradition",
-          "originalTitle": "Love & Emptiness in the Sufi Tradition"
-        },
-        {
-          "title": "AI가 바꾸는 '마음'의 정의",
-          "summary": "AI가 생각한다면, 우리가 생각한다는 건 무엇을 뜻하는가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "의식철학",
-            "인공지능",
-            "마음의정의"
-          ],
-          "sourceUrl": "https://bigthink.com/philosophy/how-ai-is-quietly-changing-what-we-think-the-human-mind-is/",
-          "originalTitle": "How AI is quietly changing what we think the human mind is"
-        },
-        {
-          "title": "휴가가 당신을 쉬게 하지 못하는 이유",
-          "summary": "기다리던 휴가인데 왜 돌아오면 더 지쳐있는가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "여가철학",
-            "피로사회",
-            "존재방식"
-          ],
-          "sourceUrl": "https://bigthink.com/mini-philosophy/3-reasons-why-holidays-arent-making-you-more-relaxed/",
-          "originalTitle": "3 reasons why holidays aren’t making you more relaxed"
-        },
-        {
-          "title": "읽기가 불안해진 시대",
-          "summary": "AI가 쓴 글들 사이에서 독자는 무엇을 믿어야 하는가?",
-          "philosopher": "발터 벤야민 (Walter Benjamin)",
-          "philosophers": [
-            "발터 벤야민 (Walter Benjamin)"
-          ],
-          "tags": [
-            "텍스트신뢰",
-            "AI글쓰기",
-            "독해의변화"
-          ],
-          "sourceUrl": "https://www.theatlantic.com/ideas/2026/06/ai-writing-reading-nazir/687419/?utm_source=feed",
-          "originalTitle": "Why Reading Is Now Restless"
-        }
-      ]
-    },
-    {
       "week": "2026-W25",
       "tags": [
         "과잉관광",
@@ -7274,6 +7006,268 @@
           ],
           "sourceUrl": "https://gendai.media/articles/-/173311",
           "originalTitle": "「好きな色は何ですか？」に答えられない…35歳を過ぎた日本の「おじさん」に起きている意外な変化"
+        }
+      ]
+    },
+    {
+      "week": "2026-W50",
+      "tags": [
+        "물질성",
+        "도시 인프라",
+        "신체 정치",
+        "어덜티즘",
+        "훈육",
+        "교육권력",
+        "젠더",
+        "서사와 권력",
+        "결혼과 선택",
+        "확장된 마음",
+        "시각 언어",
+        "인지 도구",
+        "동물 공감",
+        "도덕의 기원",
+        "인간 중심주의",
+        "자율성",
+        "기술 의존",
+        "편리함의 역설",
+        "욕망",
+        "소비",
+        "소유와 사용",
+        "보존",
+        "기후위기",
+        "선택의 윤리",
+        "자기검열",
+        "디지털 감시",
+        "표현의 자유",
+        "이주",
+        "정체성",
+        "고향의 역설",
+        "초현실주의",
+        "언어의 소비화",
+        "문화 흡수",
+        "실재",
+        "관계적 존재론",
+        "물리학과 철학",
+        "소통",
+        "주의 자원",
+        "관계의 심리학",
+        "대화",
+        "지식",
+        "이해의 착각",
+        "급여 투명성",
+        "직장 불평등",
+        "민주적 평등",
+        "돌봄",
+        "감정의 복잡성",
+        "자아 소멸",
+        "법과 폭력",
+        "규범 질서",
+        "법철학"
+      ],
+      "articles": [
+        {
+          "title": "화장실이 철학의 주제가 될 때",
+          "summary": "브루노 라투르가 '화장실'을 진지하게 말할 때, 우리는 무엇을 놓치고 있던 것인가?",
+          "philosopher": "브루노 라투르 (Bruno Latour)",
+          "tags": [
+            "물질성",
+            "도시 인프라",
+            "신체 정치"
+          ],
+          "sourceUrl": "https://www.philomag.com/articles/bruno-latour-cest-un-vrai-sujet-les-toilettes",
+          "originalTitle": "Bruno Latour : “C’est un vrai sujet, les toilettes…”"
+        },
+        {
+          "title": "\"너를 위해서야\"라는 말의 함정",
+          "summary": "벌을 주는 어른은 정말 아이를 위하는가, 아니면 권력을 행사하는가?",
+          "philosopher": "프란시스코 페레르 (Francisco Ferrer)",
+          "tags": [
+            "어덜티즘",
+            "훈육",
+            "교육권력"
+          ],
+          "sourceUrl": "https://theconversation.com/si-je-te-punis-cest-pour-ton-bien-vraiment-contre-ladultisme-penser-une-education-mutuelle-293002",
+          "originalTitle": "« Si je te punis, c’est pour ton bien », vraiment ? Contre l’adultisme, penser une éducation mutuelle"
+        },
+        {
+          "title": "오만과 편견: 오스틴은 왜 페미니스트인가",
+          "summary": "200년 전 소설이 오늘의 젠더 권력을 꿰뚫는 이유는 무엇인가?",
+          "philosopher": "제인 오스틴 (Jane Austen)",
+          "tags": [
+            "젠더",
+            "서사와 권력",
+            "결혼과 선택"
+          ],
+          "sourceUrl": "https://www.philomag.com/articles/orgueil-et-prejuges-jane-austen-feministe-avant-lheure",
+          "originalTitle": "“Orgueil et Préjugés” : Jane Austen, féministe avant l’heure"
+        },
+        {
+          "title": "말풍선이 세계를 바꿨다",
+          "summary": "130년 전 작은 흰 타원이 등장한 이후, 우리는 완전히 다른 방식으로 말하고 생각하게 됐다",
+          "philosopher": "앤디 클라크 (Andy Clark)",
+          "tags": [
+            "확장된 마음",
+            "시각 언어",
+            "인지 도구"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/130-jahre-sprechblase-als-die-bilder-sprechen-lernten-100.html",
+          "originalTitle": "130 Jahre Sprechblase: Als die Bilder sprechen lernten"
+        },
+        {
+          "title": "동물의 사회는 왜 우리를 불편하게 하는가",
+          "summary": "동물이 우정을 나누고 공감한다면, 인간의 특별함은 어디서 오는가?",
+          "philosopher": "프란스 드 발 (Frans de Waal)",
+          "tags": [
+            "동물 공감",
+            "도덕의 기원",
+            "인간 중심주의"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=FUmlnWJaba0",
+          "originalTitle": "Das komplexe Sozialleben der Tiere | NANO"
+        },
+        {
+          "title": "편리할수록 우리는 왜 더 무력해지는가",
+          "summary": "앱이 생각을 대신하는 시대, 우리는 조용히 무엇을 잃어가고 있는가?",
+          "philosopher": "지빌레 안데를 (Sibylle Anderl)",
+          "tags": [
+            "자율성",
+            "기술 의존",
+            "편리함의 역설"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=MRGIo7BI284",
+          "originalTitle": "Bequeme neue Welt: Verlernen wir das Menschsein? | Sternstunde Philosophie | SRF Kultur"
+        },
+        {
+          "title": "욕망은 왜 어떤 것은 닳게 하고 어떤 것은 새것으로 남기는가",
+          "summary": "값비싼 옷엔 태그가 붙어 있고, 낡은 드라이버엔 40년의 땀이 배어 있다",
+          "philosopher": "에라클리토스 (Heraclitus)",
+          "tags": [
+            "욕망",
+            "소비",
+            "소유와 사용"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=RULsJVaJoY4",
+          "originalTitle": "Ogni desiderio si paga con l'ANIMA (Eraclito aveva ragione)"
+        },
+        {
+          "title": "무엇을 구하고 무엇을 포기할 것인가",
+          "summary": "기후위기 앞에서 모든 것을 보존할 수 없다면, 우리는 어떻게 선택해야 하는가?",
+          "philosopher": "",
+          "tags": [
+            "보존",
+            "기후위기",
+            "선택의 윤리"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/scienze/scegliere-cosa-salvare/",
+          "originalTitle": "Scegliere cosa salvare"
+        },
+        {
+          "title": "감시당할 때 우리는 왜 말을 삼키는가",
+          "summary": "누군가 보고 있다는 느낌만으로 우리는 이미 하고 싶은 말을 지운다.",
+          "philosopher": "조르조 아감벤 (Giorgio Agamben)",
+          "tags": [
+            "자기검열",
+            "디지털 감시",
+            "표현의 자유"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/societa/pensare-sorveglianza/",
+          "originalTitle": "Pensare sotto sorveglianza"
+        },
+        {
+          "title": "새 나라에 익숙해질수록 옛 집이 낯설어진다",
+          "summary": "이민자의 역설—적응에 성공할수록 고향은 더 멀어진다",
+          "philosopher": "알프레드 슈츠 (Alfred Schutz)",
+          "tags": [
+            "이주",
+            "정체성",
+            "고향의 역설"
+          ],
+          "sourceUrl": "https://psyche.co/ideas/feeling-at-home-in-a-new-country-makes-you-a-stranger-in-the-old",
+          "originalTitle": "Feeling at home in a new country makes you a stranger in the old"
+        },
+        {
+          "title": "초현실주의는 어떻게 광고 언어가 됐나",
+          "summary": "'초현실적'이라는 말이 혁명에서 마케팅 문구로 추락한 이야기",
+          "philosopher": "앙드레 브르통 (André Breton)",
+          "tags": [
+            "초현실주의",
+            "언어의 소비화",
+            "문화 흡수"
+          ],
+          "sourceUrl": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
+          "originalTitle": "How the ‘surreal’ was drained of its radical potential"
+        },
+        {
+          "title": "궁극의 실재는 존재하는가",
+          "summary": "물리학자이자 철학자 로벨리가 묻는다—우리가 보는 세계는 진짜인가?",
+          "philosopher": "카를로 로벨리 (Carlo Rovelli)",
+          "tags": [
+            "실재",
+            "관계적 존재론",
+            "물리학과 철학"
+          ],
+          "sourceUrl": "https://philosophybites.libsyn.com/carlo-rovelli-on-the-nature-of-reality",
+          "originalTitle": "Carlo Rovelli on the Nature of Reality"
+        },
+        {
+          "title": "말이 왜 목에서 막히는가",
+          "summary": "어떤 사람 앞에서는 하고 싶은 말이 사라진다—그 침묵의 정체는 무엇인가?",
+          "philosopher": "미하이 칙센트미하이 (Mihaly Csikszentmihalyi)",
+          "tags": [
+            "소통",
+            "주의 자원",
+            "관계의 심리학"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=2GkOFwJHWQc",
+          "originalTitle": "Why You Go Quiet Around Certain People (You're Not Boring)"
+        },
+        {
+          "title": "대화할수록 왜 우리는 엇갈리는가",
+          "summary": "아는 것 같지만 사실은 모른다—설명의 착각이 관계를 망치는 방식",
+          "philosopher": "존 듀이 (John Dewey)",
+          "tags": [
+            "대화",
+            "지식",
+            "이해의 착각"
+          ],
+          "sourceUrl": "https://bigthink.com/mini-philosophy/one-reason-were-getting-worse-at-talking-with-each-other/",
+          "originalTitle": "One reason we’re getting worse at talking with each other"
+        },
+        {
+          "title": "당신의 월급을 모두가 안다면",
+          "summary": "급여 공개가 의무화된 직장에서 숫자 하나가 드러내는 권력과 불평등의 지형도",
+          "philosopher": "엘리자베스 앤더슨 (Elizabeth Anderson)",
+          "tags": [
+            "급여 투명성",
+            "직장 불평등",
+            "민주적 평등"
+          ],
+          "sourceUrl": "https://wired.jp/article/sz-future-of-work-pay-transparency/",
+          "originalTitle": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK"
+        },
+        {
+          "title": "돌봄은 왜 우리를 상처 입히는가",
+          "summary": "간병의 고통은 체력이 아닌 관계의 복잡성에서 비롯된다는 불편한 진실",
+          "philosopher": "넬 나딩스 (Nel Noddings)",
+          "tags": [
+            "돌봄",
+            "감정의 복잡성",
+            "자아 소멸"
+          ],
+          "sourceUrl": "https://kangaeruhito.jp/article/764555",
+          "originalTitle": "なぜ「介護は傷つく」のか"
+        },
+        {
+          "title": "법은 왜 폭력 위에 세워지는가",
+          "summary": "정의를 말하는 법원 뒤에는 언제나 강제력이 숨어 있다—그 불편한 진실을 직면할 때",
+          "philosopher": "로버트 커버 (Robert Cover)",
+          "tags": [
+            "법과 폭력",
+            "규범 질서",
+            "법철학"
+          ],
+          "sourceUrl": "https://keisobiblio.com/2026/12/02/hasebeyasuo51/",
+          "originalTitle": "憲法学の散歩道第51回　暴力は司法を支え、梯子を外す"
         }
       ]
     }

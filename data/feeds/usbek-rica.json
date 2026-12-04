@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-04T13:50:37.323412+00:00",
+  "fetchedAt": "2026-12-04T22:25:51.690071+00:00",
   "items": [
     {
       "title": "« Pour peser sur le long terme, il faut faire des compromis »",
@@ -84,6 +84,22 @@
       }
     },
     {
+      "title": "L'intelligence artificielle, nouvelle fabrique des émotions",
+      "url": "https://usbeketrica.com/fr/article/l-ia-la-nouvelle-fabrique-des-emotions",
+      "description": "TRIBUNE // Nous avons appris à penser la puissance numérique à travers ses infrastructures : semi-conducteurs, câbles, cloud, plateformes, données. Mais il y a désormais un éléphant dans la pièce : les systèmes qui commencent à intervenir dans la manière dont nous nous représentons le monde, explique Sébastien Crozier, président du think tank Géopolitique du numérique.",
+      "date": "Fri, 04 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "« Il faut espérer que l’IA, si elle transforme le paysage musical, n'altère pas sa diversité »",
       "url": "https://usbeketrica.com/fr/article/il-faut-esperer-que-l-ia-si-elle-transforme-le-paysage-musical-ne-vienne-pas-alterer-cette-diversite",
       "description": "Conflit avec les ayants droit, peur d'une uniformisation de la création, obsolescence programmée de l’humain... La musique est la première industrie créative à avoir subi de plein fouet l’irruption de l’IA Pourtant, cette technologie peut être mise au service de la découvrabilité des œuvres, et ainsi faciliter la récupération des droits d'auteurs. De quoi bientôt sceller la réconciliation ? On a posé la question à Lisa Bost, responsable sectorielle numérique et référente IA chez Bpifrance, et Pi",
@@ -129,22 +145,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
-      }
-    },
-    {
-      "title": "AVANT-POSTE",
-      "url": "https://usbeketrica.com/fr/article/competences-un-bien-commun",
-      "description": "Dans cet épisode d’Avant-poste, le podcast de l’Unédic, la journaliste Léa Lejeune reçoit Samuel Durand, réalisateur et spécialiste du futur du travail. Au cœur de leur échange : la question des compétences, qui ne relève plus seulement des parcours individuels, mais devient un enjeu collectif, au cœur de l’équilibre du marché du travail.",
-      "date": "Wed, 18 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 14,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 14
       }
     },
     {
