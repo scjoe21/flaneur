@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-05T17:31:11.017453+00:00",
+  "fetchedAt": "2026-12-05T22:44:09.027665+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -33,6 +33,22 @@
         "flaneur": 8,
         "novelty": 0,
         "total": 18
+      }
+    },
+    {
+      "title": "「世界の黒人化」とAIの恐怖──アシル・ンベンベと、死すべき星｜テクノロジーの哲学マップから考える〈技術哲学入門〉",
+      "url": "https://wired.jp/article/series-philosophy-of-technology-19/",
+      "description": "AIをめぐる激しい対立は、実は一元論同士の内輪もめだった──抜け出す道は多元論にあるのか、それとも、多元論は理想に過ぎないのか。アフリカの哲学者アシル・ンベンベを手がかりに、多元論に現実を動かす力を探る。",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 15
       }
     },
     {
@@ -215,22 +231,6 @@
       "title": "まもなく見ごろの「ふたご座流星群」は、どうすれば観測できる？",
       "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
       "description": "三大流星群のひとつ「ふたご座流星群」が12月半ばに見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AnthropicのAI研究が投げかけた、耐量子暗号の安全性への疑問",
-      "url": "https://wired.jp/article/anthropic-lattice-post-quantum-encryption-research/",
-      "description": "AIが現在広く使われている暗号技術を突破したとの憶測が広がるなか、Anthropicが研究成果を発表した。この発見はいますぐ脅威となるわけではないが、耐量子計算機暗号の安全性に将来的な影響を及ぼす可能性がある。",
       "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
