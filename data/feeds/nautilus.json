@@ -1,7 +1,7 @@
 {
   "sourceId": "nautilus",
   "sourceName": "Nautilus",
-  "fetchedAt": "2026-12-05T08:28:06.304593+00:00",
+  "fetchedAt": "2026-12-05T17:31:06.395192+00:00",
   "items": [
     {
       "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
@@ -36,6 +36,22 @@
       }
     },
     {
+      "title": "How Artificial Intelligence Got Its Name",
+      "url": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/",
+      "description": "Stanford University computer scientist John McCarthy first coined the term in the 1950s \n The post  How Artificial Intelligence Got Its Name  appeared first on  Nautilus .",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/AdobeStock_1727686947.jpeg?w=564",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Can “Beginner’s Mind” Help AI with Creativity?",
       "url": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
       "description": "Less data may be more when it comes to certain kinds of AI problem solving \n The post  Can “Beginner’s Mind” Help AI with Creativity?  appeared first on  Nautilus .",
@@ -46,22 +62,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "The Molecular Secrets of the Water Bear’s Remarkable Resilience",
-      "url": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313/",
-      "description": "How tardigrades survive drying out \n The post  The Molecular Secrets of the Water Bear’s Remarkable Resilience  appeared first on  Nautilus .",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Ark_van_Noach_3.0_door_Arno_Coenen_Eusebiuskerk_Arnhem_01_cropped.jpg?w=564",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -132,19 +132,19 @@
       }
     },
     {
-      "title": "New Evidence Suggests Exposing Babies to Nuts Curbs Serious Food Allergies Later",
-      "url": "https://nautil.us/new-evidence-suggests-exposing-babies-to-nuts-curbs-serious-food-allergies-later-1287309/",
-      "description": "Let them eat peanut butter \n The post  New Evidence Suggests Exposing Babies to Nuts Curbs Serious Food Allergies Later  appeared first on  Nautilus .",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2509568425.jpg?w=564",
+      "title": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
+      "url": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/",
+      "description": "An exciting discovery from samples returned in 2023 \n The post  Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu  appeared first on  Nautilus .",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Bennu_mosaic_OSIRIS-REx.jpg?w=564",
       "videoId": "",
-      "priority": 5,
+      "priority": 4,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 5
+        "total": 4
       }
     },
     {

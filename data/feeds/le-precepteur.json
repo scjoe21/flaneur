@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-05T08:27:28.398889+00:00",
+  "fetchedAt": "2026-12-05T17:30:21.273691+00:00",
   "items": [
     {
       "title": "Edward Bernays, le manipulateur",
@@ -68,6 +68,22 @@
       }
     },
     {
+      "title": "[BAC PHILO] Comment avoir une bonne note en philo ?",
+      "url": "https://www.youtube.com/shorts/YJityTJkABI",
+      "description": "Qu'est-ce qu'un correcteur attend vraiment de ta copie de philo ? Mon avatar IA t'explique ce qui fait la différence le jour du bac.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #méthode #copie",
+      "date": "2026-12-05",
+      "thumbnail": "https://i2.ytimg.com/vi/YJityTJkABI/hqdefault.jpg",
+      "videoId": "YJityTJkABI",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
+      }
+    },
+    {
       "title": "On ne gère pas ses émotions",
       "url": "https://www.youtube.com/shorts/6APM8-Guld8",
       "description": "Il y a 2 000 ans, les stoïciens avaient compris qu'on ne « gère » pas sa colère : si on doit la gérer, c'est qu'elle a déjà gagné. Dans cette vidéo, je vous explique pourquoi le meilleur moyen de ne pas se mettre en colère, c'est de ne pas la laisser naître, et pourquoi tout commence par l'anticipation.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LE STOÏCISME - Perdre sa colère » : https://youtu.be/RkiZ88orTIo\n\n#philosophie #précepteur #stoïcisme #colère #émotions #",
@@ -112,22 +128,6 @@
         "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "[BAC PHILO] Comment avoir une bonne note en philo ?",
-      "url": "https://www.youtube.com/shorts/kmblOxN8fWQ",
-      "description": "Qu'est-ce qu'un correcteur attend vraiment de ta copie de philo ? Mon avatar IA t'explique ce qui fait la différence le jour du bac.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #méthode #copie",
-      "date": "2026-11-14",
-      "thumbnail": "https://i4.ytimg.com/vi/kmblOxN8fWQ/hqdefault.jpg",
-      "videoId": "kmblOxN8fWQ",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 30
       }
     },

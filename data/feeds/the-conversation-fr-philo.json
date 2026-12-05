@@ -1,7 +1,7 @@
 {
   "sourceId": "the-conversation-fr-philo",
   "sourceName": "The Conversation France — Philosophie",
-  "fetchedAt": "2026-12-05T08:27:54.427058+00:00",
+  "fetchedAt": "2026-12-05T17:30:54.308745+00:00",
   "items": [
     {
       "title": "GTA VI : pourquoi tuer des piétons dans un jeu vidéo choque moins qu’une agression sexuelle virtuelle ?",
@@ -49,6 +49,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Le « hygge » danois, d’une conception de la vie bonne à un marketing du bonheur mondialisé",
+      "url": "https://theconversation.com/le-hygge-danois-dune-conception-de-la-vie-bonne-a-un-marketing-du-bonheur-mondialise-296721",
+      "description": "",
+      "date": "2026-12-05",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 14,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 14
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://theconversation.com/ce-que-les-sciences-sociales-doivent-a-edgar-morin-289070",
       "description": "",
       "date": "2026-08-09",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Le totalitarisme numérique est-il inéluctable ?",
-      "url": "https://theconversation.com/le-totalitarisme-numerique-est-il-ineluctable-287104",
-      "description": "",
-      "date": "2026-07-26",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

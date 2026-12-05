@@ -1,7 +1,7 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-05T08:27:28.818921+00:00",
+  "fetchedAt": "2026-12-05T17:30:21.816800+00:00",
   "items": [
     {
       "title": "Autorité, une philosophie à (dé)faire : Philip K. Dick : journal d’un écrivain anti-autoritariste",
@@ -196,22 +196,6 @@
       }
     },
     {
-      "title": "Autorité, une philosophie à (dé)faire : Theodor W. Adorno : un fasciste sommeille-t-il en nous ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/theodor-w-adorno-un-fasciste-sommeille-t-il-en-nous-3919278",
-      "description": "durée : 00:59:06  - Avec philosophie - par : Géraldine Mosna-Savoye - En 1950, des chercheurs de l’université de Berkeley publient \"Études sur la personnalité autoritaire\". Parmi eux, le grand philosophe Adorno. Peu après la Seconde Guerre mondiale, l'étude explore les origines du fascisme comme une manifestation de dispositions qui se trouveraient dans la psyché !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Hélène Frappa",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 1 : L'Antépurgatoire, arrêtez de perdre votre temps !",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/avec-philosophie-emission-du-lundi-30-novembre-2026-3351411",
       "description": "durée : 00:58:14  - Avec philosophie - par : Géraldine Mosna-Savoye - \"La Divine Comédie\" de Dante, saison 2 ! Après l’Enfer, entrez dans le Purgatoire ! Après la descente à travers les fosses pourries de péchés, Dante pénètre dans le Purgatoire et se confronte aux interrogations les plus fondamentales. On le suit...\n  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Philippe Guérin Professeur émérit",
@@ -225,6 +209,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 14
+      }
+    },
+    {
+      "title": "Marx au pouvoir : libérons-nous de nos aliénations !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/karl-marx-au-pouvoir-l-emancipation-ou-la-dictature-8657016",
+      "description": "durée : 01:00:02  - Les Philosophes au pouvoir - par : Laurence Devillairs - Et si Karl Marx était au pouvoir aujourd’hui ? Face au triomphe du capitalisme, à la crise du travail et aux nouvelles formes d’aliénation, que resterait-il de son projet d’émancipation ? Sa pensée peut-elle encore nous aider à imaginer une autre société ?  - équipe : Thierry Beauchamp, Souad Boukhorssa - invités : Dominique Méda Sociologue, haute-fonctionnaire et philosophe française, Jean-Numa Ducange Historien, profe",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
