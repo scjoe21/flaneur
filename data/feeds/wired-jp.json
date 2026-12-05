@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-05T01:19:03.482418+00:00",
+  "fetchedAt": "2026-12-05T04:44:19.442540+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -52,22 +52,6 @@
       }
     },
     {
-      "title": "『グランド・セフト・オート』は、気候変動の研究に役立つほどリアルだった",
-      "url": "https://wired.jp/article/scientists-use-grand-theft-auto-to-model-the-effects-of-climate-change/",
-      "description": "実在の都市をモデルにした『GTA5』の3Dマップに、気候変動の研究における新たな活用の可能性が見いだされた。ゲーム内の地形データを用いることで、海面上昇や高潮による沿岸部の浸水リスクをシミュレーションできるという。",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 9,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 9
-      }
-    },
-    {
       "title": "AI映画は芸術として認められるか？ ドバイの賞金100万ドルの映画賞",
       "url": "https://wired.jp/article/can-dubais-dollar1-million-ai-film-award-help-ai-cinema-be-taken-seriously/",
       "description": "2027年1月、ドバイで賞金100万ドルの第2回「AI Film Award」が開催される。映画制作の門戸を広げると期待されるAIだが、AIを用いて制作された映画は芸術として評価されるのだろうか。",
@@ -97,6 +81,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "『ブレードランナー 2099』の未来世界は人間の手でつくられた",
+      "url": "https://wired.jp/article/blade-runner-2099-behind-the-scenes/",
+      "description": "新作ドラマ『ブレードランナー 2099』では、熱気と色彩にあふれる未来都市が描かれる。過去作の美学を受け継ぎながら、生成AIを使わず独自の世界をつくり上げた制作陣に、その舞台裏を訊いた。",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
       }
     },
     {
