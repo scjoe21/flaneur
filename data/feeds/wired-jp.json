@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-05T22:44:09.027665+00:00",
+  "fetchedAt": "2026-12-05T23:29:33.783454+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -49,6 +49,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 15
+      }
+    },
+    {
+      "title": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む",
+      "url": "https://wired.jp/article/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+      "description": "ドイツのQ.ANTは、光の波としての性質を利用する「フォトニックプロセッサー」で、AIのエネルギー消費削減を目指す。光演算技術の研究開発は、日本のNTTなど、世界各国の企業や研究機関で進められている。",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://wired.jp/article/wired-yearbook-2026-clement-delangue/",
       "description": "Hugging Faceは2026年7月、OpenAIのモデルによる攻撃を受けた。CEOのクレマン・ドゥラングは、この事件がAIを少数の企業に支配させてはならない理由を浮き彫りにしたと語る。",
       "date": "Thu, 03 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "まもなく見ごろの「ふたご座流星群」は、どうすれば観測できる？",
-      "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
-      "description": "三大流星群のひとつ「ふたご座流星群」が12月半ばに見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
-      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
