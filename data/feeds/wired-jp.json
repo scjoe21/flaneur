@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-05T04:44:19.442540+00:00",
+  "fetchedAt": "2026-12-05T08:28:13.798571+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -33,22 +33,6 @@
         "flaneur": 8,
         "novelty": 0,
         "total": 18
-      }
-    },
-    {
-      "title": "初めに演算があった──思想家・中沢新一が量子コンピューターに見る「次の科学」",
-      "url": "https://wired.jp/article/shinichi-nakazawa-quantum-interview/",
-      "description": "量子コンピューターは、速い計算機である以前に、世界の見方を問い直す装置なのかもしれない。粘菌から量子もつれ、華厳経までを「演算」という視点で貫きながら、思想家・中沢新一が、西洋的なロゴスの限界とその先に求められる知のかたち──「次の科学」の輪郭──を語る。",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 15
       }
     },
     {
@@ -97,6 +81,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "閉園した水族館に取り残された2頭のシャチは、いまも救出を待っている",
+      "url": "https://wired.jp/article/frances-last-orcas-are-still-waiting-to-be-rescued/",
+      "description": "フランスで閉園した水族館には、いまも2頭のシャチが取り残されている。移送計画が難航し、施設の老朽化が進むなか、ドローンの操縦者たちが上空から親子の姿を記録し続けている。",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
