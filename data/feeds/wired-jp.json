@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-04T23:32:13.117306+00:00",
+  "fetchedAt": "2026-12-05T01:19:03.482418+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 25
+      }
+    },
+    {
+      "title": "1月16日開幕！冬の札幌が「雪の惑星」になる、札幌国際芸術祭2027",
+      "url": "https://wired.jp/article/siaf2027-planetsnow-opening/",
+      "description": "巨大な顔のロボットが人類の過去を語り、アンドロイドが博物館に現れ、雪の広場では光る岩のあいだを歩く──。札幌国際芸術祭2027（SIAF2027）は、札幌を「雪の惑星（PLANET SNOW）」に見立て、街や暮らしを新たな視点で捉え直す。",
+      "date": "Sat, 05 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 18,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 18
       }
     },
     {
@@ -72,22 +88,6 @@
       "url": "https://wired.jp/article/sz-seedless-blackberries-cherry-bushes-future-of-food/",
       "description": "農業大手やスタートアップが遺伝子編集技術CRISPRを使い、生産者にも消費者にもメリットの大きい作物を生み出している。果たして市場はこの科学的成果を受け入れるだろうか？",
       "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "ケアする人のケアを日常に組み込むということ｜Social Innovation",
-      "url": "https://wired.jp/article/sz-social-innovation-care-for-the-carers/",
-      "description": "「ケアする人を誰がケアするのか」は、ウェルビーイング時代の忘れられたアジェンダだ。世田谷記念病院の2Co HOUSE（ニコハウス）では、これを日常の営みに組み込もうとしている。",
-      "date": "Tue, 01 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
