@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-05T23:29:33.783454+00:00",
+  "fetchedAt": "2026-12-06T04:18:50.270918+00:00",
   "items": [
     {
       "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
@@ -84,22 +84,6 @@
       }
     },
     {
-      "title": "種なしベリーに低木サクランボ──ゲノム編集は食の未来を担うのか",
-      "url": "https://wired.jp/article/sz-seedless-blackberries-cherry-bushes-future-of-food/",
-      "description": "農業大手やスタートアップが遺伝子編集技術CRISPRを使い、生産者にも消費者にもメリットの大きい作物を生み出している。果たして市場はこの科学的成果を受け入れるだろうか？",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
       "title": "『ブレードランナー 2099』の未来世界は人間の手でつくられた",
       "url": "https://wired.jp/article/blade-runner-2099-behind-the-scenes/",
       "description": "新作ドラマ『ブレードランナー 2099』では、熱気と色彩にあふれる未来都市が描かれる。過去作の美学を受け継ぎながら、生成AIを使わず独自の世界をつくり上げた制作陣に、その舞台裏を訊いた。",
@@ -113,6 +97,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "すべての男性に「低テストステロン」検査を──遠隔医療大手Himsの挑戦",
+      "url": "https://wired.jp/article/telehealth-giant-hims-testosterone-therapy/",
+      "description": "米国で規制薬物テストステロンの補充療法提供を開始したHims。ただしそれはアンチエイジングや男らしさを取り戻すためのものではない。",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
