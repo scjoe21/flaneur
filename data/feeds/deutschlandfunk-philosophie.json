@@ -1,7 +1,7 @@
 {
   "sourceId": "deutschlandfunk-philosophie",
   "sourceName": "Sein und Streit (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-06T04:18:16.858439+00:00",
+  "fetchedAt": "2026-12-06T23:17:44.922139+00:00",
   "items": [
     {
       "title": "Digitale neue Welt: Smartphones zielen auf das Kind in uns",
@@ -68,19 +68,19 @@
       }
     },
     {
-      "title": "100 Jahre Foucault – Sein Denken prägt die Gegenwart bis heute",
-      "url": "https://www.deutschlandfunkkultur.de/michel-foucault-auf-der-buchmesse-die-bedingungen-der-gegenwart-denken-100.html",
-      "description": "Michel Foucault ist zu seinem 100. Geburtstag längst ein philosophischer Klassiker geworden – aber einer, dessen Grundideen immer wieder aktualisiert werden können. Was hätte er zur Krise der Demokratie und dem Phänomen der Macht heute zu sagen? Aguigah, René www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 11 Oct 2026",
+      "title": "KI-Apokalypse – ausgebüxte Maschinen oder Milliardäre?",
+      "url": "https://www.deutschlandfunkkultur.de/ki-apokalypse-als-ablenkungsmanoever-100.html",
+      "description": "Verselbstständigt sich die Künstliche Intelligenz? Der Philosoph Thomas Metzinger und der Ökonom Maximilian Kasy sehen das Problem woanders, nämlich bei wenigen Superreichen, die sich der demokratischen Kontrolle entzogen haben. Kasy, Maximilian; Metzinger, Thomas; Rohde, Stephanie www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 06 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 15,
+        "daily": 5,
         "phil": 5,
         "flaneur": 0,
-        "novelty": 0,
-        "total": 20
+        "novelty": 5,
+        "total": 15
       }
     },
     {
@@ -116,19 +116,19 @@
       }
     },
     {
-      "title": "Autorität: Worauf wir hören sollten - und worauf nicht",
-      "url": "https://www.deutschlandfunkkultur.de/autoritaet-lisz-hirn-100.html",
-      "description": "Autoritarismus, antiautoritäre Erziehung - und die KI, der wir immer mehr Macht geben: das Thema Autorität ist brandaktuell. Die Wiener Philosophin Lisz Hirn erklärt, was gute von schlechter Autorität unterscheidet - und wo wir Widerstand leisten müssen. Newmark, Catherie; Hirn, Lisz www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 18 Oct 2026",
+      "title": "Adventskalender 2026: \"Der kleine Herr Heimlich wartet auf Weihnachten\"",
+      "url": "https://www.deutschlandfunkkultur.de/adventskalender-2026-der-kleine-herr-heimlich-wartet-auf-weihnachten-100.html",
+      "description": "Kohlick, Anne www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 06 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 9,
       "scoreDetail": {
         "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
+        "phil": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 10
+        "total": 9
       }
     },
     {
@@ -180,6 +180,22 @@
       }
     },
     {
+      "title": "Königin Kristina von Schweden: Eine kompromisslose Denkerin",
+      "url": "https://www.deutschlandfunkkultur.de/koenigin-kristina-von-schweden-eine-kompromisslose-denkerin-100.html",
+      "description": "Roeder, Étienne www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
       "title": "Adorno-Vorlesungen: Melinda Cooper über die Anachronismen in unserer Zeit",
       "url": "https://www.deutschlandfunkkultur.de/adorno-vorlesungen-melinda-cooper-ueber-die-anachronismen-in-unserer-zeit-100.html",
       "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
@@ -216,22 +232,6 @@
       "url": "https://www.deutschlandfunkkultur.de/proteste-in-frankreich-dynamit-im-system-100.html",
       "description": "Roedig,, Andrea www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 25 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Menschsein im AI-Zeitalter: Was eine KI niemals könnte",
-      "url": "https://www.deutschlandfunkkultur.de/menschsein-im-ai-zeitalter-was-eine-ki-niemals-koennte-100.html",
-      "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 18 Oct 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

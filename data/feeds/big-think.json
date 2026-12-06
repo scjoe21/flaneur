@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-06T04:18:31.903562+00:00",
+  "fetchedAt": "2026-12-06T23:18:03.791444+00:00",
   "items": [
     {
       "title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 35
+      }
+    },
+    {
+      "title": "How to be happy twice",
+      "url": "https://bigthink.com/mini-philosophy/how-to-be-happy-twice/",
+      "description": "I’m going to admit something that makes me pretty uncool: I will often reread my messages. Not all messages, of course, and not from all people, but I reread messages that give me joy. I’ve found that if I’m a little down in the dumps, or even just bored, I can pick up my phone and take my mind on a walk down Happy Memory Lane. I have one group chat in particular that makes me cackle with laughter — good-natured, witty, and very silly. My wife will often look over at me on the sofa with a smile ",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/TSE-3_lead.png?quality=80&w=640",
+      "videoId": "",
+      "priority": 29,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 29
       }
     },
     {
@@ -121,22 +137,6 @@
       "description": "Magnify a single atom until it fills the observable universe, and a string would grow to roughly the size of a tree. That’s the scale where string theory claims to settle physics’ deepest conflict, between Einstein’s gravity and quantum mechanics. Physicist Brian Greene, author of The Elegant Universe, has spent four decades on the theory, and he says he would drop it the moment it failed. \n This video  Brian Greene: String theory critics are right about one thing  is featured on  Big Think .",
       "date": "Wed, 02 Dec 2026",
       "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/A1-Web-Greene-2.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "What “cosmic map” would successfully lead aliens to us?",
-      "url": "https://bigthink.com/starts-with-a-bang/cosmic-map-lead-aliens-to-us/",
-      "description": "One of the greatest challenges in making any kind of cosmic map is that the Universe, and everything in it, is in a constant state of evolution. The night sky we see today is dramatically different than Earth’s night sky even a few thousand years ago. Stars are born, live, and die in rapid succession, and every individual object in the Universe has its position and motion evolve relative to us. Gravitational interactions frequently occur as well, meaning that simple, elliptical orbits as describ",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2022/05/opo1701a-1-e1720379382184.jpg?quality=85&w=640",
       "videoId": "",
       "priority": 10,
       "scoreDetail": {

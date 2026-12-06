@@ -1,8 +1,24 @@
 {
   "sourceId": "leparoleelecose",
   "sourceName": "Le parole e le cose",
-  "fetchedAt": "2026-12-06T04:18:24.457633+00:00",
+  "fetchedAt": "2026-12-06T23:17:56.658135+00:00",
   "items": [
+    {
+      "title": "Sospetti",
+      "url": "https://www.leparoleelecose.it/sospetti/",
+      "description": "Ha cominciato ad osservarlo con attenzione e con qualche apprensione. Lo spia di fatto da parecchi mesi. Da lontano, perché da vicino, da quando non escono più insieme, è impossibile. Gli apre persino i cassetti quando il figlio Gigi (Gigetto quand’era un bambino affettuoso) sta fuori casa. Ma, come ripete ogni tanto alla moglie a […. \n Source",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
     {
       "title": "“Diventa un rizoma”. “Sì, ma come pago l’affitto?”. Sopravvivere a Deleuze",
       "url": "https://www.leparoleelecose.it/sopravvivere-a-deleuze/",
@@ -14,22 +30,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "La lotta è la realtà dell’amore. Note sull’avvenire della filosofia in accademia a partire da un testo di Bertrando Spaventa",
-      "url": "https://www.leparoleelecose.it/la-lotta-e-la-realta-dellamore/",
-      "description": "Il testo che Bertrando Spaventa scrisse nel 1855 dal suo esilio torinese sulla rivista Il cimento – poi confluito nei suoi Saggi di critica filosofica, politica e religiosa del 1867 – contro Terenzio Mamiani e la sua appena fondata “Accademia di filosofia italica” parla a noi più di quanto il …  read more  \"La lotta è la realtà dell’amore. Note sull’avvenire della filosofia in accademia a partire da un testo di Bertrando Spaventa\" \n Source",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -65,6 +65,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Tanz",
+      "url": "https://www.leparoleelecose.it/tanz/",
+      "description": "E' uscito da poco Mariagiorgia Ulbar per Zacinto Edizioni Tanz, un manufatto poetico di Mariagiorgia Ulbar. Ne proponiamo alcuni testi. Oh meraviglia di terrazzi tramontati e nascosti. Salgo con due dita e gocciola a terra la tua moltitudine e concentrazione si mutò in mania. Siamo ormai in questa perdita, disgrazia di gioia. - Gioia scoppiata […]\n Source",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -136,22 +152,6 @@
       "url": "https://www.leparoleelecose.it/francesco-guccini-lultimo-crepuscolare/",
       "description": "È appena uscito il numero 70 di «Gradiva. International Journal of Italian Poetry». Pubblichiamo l’editoriale di Alessandro Carrera, dedicato a Francesco Guccini. Più di dieci anni fa ho insegnato, nella mia università, un corso sulle vite parallele della poesia e della canzone italiana dagli anni Cinquanta ad oggi. Per ragioni …  read more  \"Francesco Guccini, l’ultimo crepuscolare\" \n Source",
       "date": "Sat, 28 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Parole lucenti. In memoria di Péter Nádas (1942-2026)",
-      "url": "https://www.leparoleelecose.it/parole-lucenti-in-memoria-di-peter-nadas-1942-2026/",
-      "description": "Il critico, traduttore, saggista e teorico László F. Földényi (nato nel 1952 a Debrecen) è tra gli autori ungheresi contemporanei più prolifici e interessanti. Nella sua opera, tradotta in inglese, tedesco, spagnolo, francese e altre lingue ancora, Földényi dispiega uno sguardo di ampiezza non comune, che …  read more  \"Parole lucenti. In memoria di Péter Nádas (1942-2026)\" \n Source",
-      "date": "Fri, 27 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

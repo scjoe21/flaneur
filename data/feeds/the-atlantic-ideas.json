@@ -1,8 +1,24 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-06T04:18:32.282946+00:00",
+  "fetchedAt": "2026-12-06T23:18:04.269874+00:00",
   "items": [
+    {
+      "title": "Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train",
+      "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-06",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "Congress Is Suddenly Remembering How to Do Its Job",
       "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/?utm_source=feed",
@@ -214,22 +230,6 @@
     {
       "title": "Stop Whining, Emo Nazi",
       "url": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-01",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Congress Is Trying to Turn America Into Texas",
-      "url": "https://www.theatlantic.com/ideas/2026/12/baaja-permitting-reform-bureaucracy/689609/?utm_source=feed",
       "description": "",
       "date": "2026-12-01",
       "thumbnail": "",

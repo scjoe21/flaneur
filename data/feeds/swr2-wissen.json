@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-06T04:18:38.816914+00:00",
+  "fetchedAt": "2026-12-06T23:18:12.834203+00:00",
   "items": [
     {
       "title": "Wirecard und Cum-Ex – Warum Wirtschaftsbetrug so einfach ist",
@@ -97,6 +97,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 20
+      }
+    },
+    {
+      "title": "Was KI und Roboter mit uns machen – Die psychologische Seite der Technik",
+      "url": "https://www.swr.de/swrkultur/wissen/was-ki-und-roboter-mit-uns-machen-die-psychologische-seite-der-technik-100.html",
+      "description": "Ist es gut oder eher kontraproduktiv, wenn Roboter menschenähnlich designt sind? Wohin führt es, wenn mich die KI lobt und bestätigt? Und verlieren wir durch KI eigene Fähigkeiten?",
+      "date": "Sun, 6 Dec 2026 ",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://www.swr.de/swrkultur/wissen/femizide-verhindern-maennergewalt-fruehzeitig-erkennen-und-stoppen-100.html",
       "description": "Der Mord an einer Frau, die nicht den Vorstellungen des Täters von \"Frau sein\" entspricht, kündigt sich häufig an. Prävention ist möglich.",
       "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
-      }
-    },
-    {
-      "title": "Bevölkerungsschutz (3/3) – Was wir von anderen Ländern lernen können",
-      "url": "https://www.swr.de/swrkultur/wissen/bevoelkerungsschutz-was-wir-von-anderen-laendern-lernen-koennen-100.html",
-      "description": "In Polen und Schweden bereiten sich die Menschen intensiv auf Krisen vor. In Frankreich greift ein nationaler Hitzeschutz-Plan. Es gibt vieles, das wir uns abschauen können.",
-      "date": "Tue, 17 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 4,

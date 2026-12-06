@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-06T04:18:18.497101+00:00",
+  "fetchedAt": "2026-12-06T23:17:47.920155+00:00",
   "items": [
     {
       "title": "Das Spielen lässt sich nicht abschalten",
@@ -17,38 +17,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
-      }
-    },
-    {
-      "title": "Ist da noch jemand wach?",
-      "url": "https://www.philomag.de/artikel/ist-da-noch-jemand-wach",
-      "description": "Die Analytische Philosophie erscheint als öffentlichkeitsscheu und weltfremd. Dennoch beherrscht sie die deutschen Universitäten. Welche Freiheit des Denkens wird sich aber eröffnen, wenn KI ihr das Feld streitig macht? Ein Plädoyer für eine neue Aufklärung von Wolfram Eilenberger.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Die Weltuntergangsuhr tickt",
-      "url": "https://www.philomag.de/artikel/die-weltuntergangsuhr-tickt",
-      "description": "Dieter Martin Gruen half, die Atombombe zu bauen. Heute meint der Chemiker, eine nukleare Eskalation sei näher als zu Zeiten der Kubakrise. Die Menschheit taumelt in immer größere Gefahren, sagen die Macher der „Weltuntergangsuhr“. Wie brenzlig ist es?",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 24
       }
     },
     {
@@ -68,16 +36,16 @@
       }
     },
     {
-      "title": "Mit Habermas das Klima retten",
-      "url": "https://www.philomag.de/artikel/mit-habermas-das-klima-retten",
-      "description": "Unser demokratisches System ist oft träge und schwerfällig. Hat es ausgedient, wenn es darum geht, effektiv gegen die Klimakrise vorzugehen? Keineswegs, argumentiert Friederike Otto. Demokratie ist nicht das Hindernis, sondern die Lösung des Problems.",
+      "title": "KI-gemanagte Arbeit",
+      "url": "https://www.philomag.de/artikel/ki-gemanagte-arbeit",
+      "description": "Der Einsatz von künstlicher Intelligenz in der Arbeitswelt hat drastische Folgen. Er wirkt sich auf soziale Praktiken, die kollektive Identität unter den Beschäftigten und ihr politisches Engagement aus. Ist das Ergebnis ein entpolitisiertes, isoliertes und algorithmengesteuertes Berufsleben? Eine kritische Analyse.",
       "date": "Fri, 27 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
+        "daily": 20,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
@@ -209,6 +177,38 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "Kuscheln statt KI",
+      "url": "https://www.philomag.de/artikel/kuscheln-statt-ki",
+      "description": "Ausgelagerte Entscheidungen, Chatbots als Freunde, die Natur als Nebensache: Das Silicon Valley beschert uns eine Existenz ohne Verbundenheit. Doch es gibt einen Ausweg – zu erkennen, was das Leben lebenswert macht.",
+      "date": "Fri, 27 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "Alain Badiou über die Liebe",
+      "url": "https://www.philomag.de/artikel/alain-badiou-ueber-die-liebe",
+      "description": "",
+      "date": "Sun, 06 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
