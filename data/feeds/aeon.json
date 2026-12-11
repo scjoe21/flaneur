@@ -1,7 +1,7 @@
 {
   "sourceId": "aeon",
   "sourceName": "Aeon Magazine",
-  "fetchedAt": "2026-12-06T23:17:59.885623+00:00",
+  "fetchedAt": "2026-12-11T20:22:01.041574+00:00",
   "items": [
     {
       "title": "The energy of thought",
@@ -20,19 +20,35 @@
       }
     },
     {
-      "title": "The wind and the song: the treachery of AI",
-      "url": "https://aeon.co/videos/what-does-it-mean-when-humans-and-technology-become-indistinguishable",
-      "description": "As AI learns to look, talk and think ever more like us, this short film asks how we can stay fully human alongside it - by Aeon Video Watch on Aeon",
-      "date": "Mon, 23 Nov 2026",
+      "title": "The mystery of ‘Green Arabia’",
+      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+      "description": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
         "daily": 15,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
+      }
+    },
+    {
+      "title": "Permission to belong",
+      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+      "description": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {
@@ -68,38 +84,6 @@
       }
     },
     {
-      "title": "The pretendian wars",
-      "url": "https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft",
-      "description": "To falsely claim Indigenous identity is not a frivolous mistake. It’s a grave theft, and the stakes are getting higher - by Dina Gilio-Whitaker Read on Aeon",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "The passing",
-      "url": "https://aeon.co/videos/a-veterinarian-helps-cindy-say-goodbye-to-fiona-her-17-year-old-dog",
-      "description": "With compassion and care, a veterinarian helps Cindy say a tender final goodbye to her beloved elderly dog, Fiona - by Aeon Video Watch on Aeon",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
       "title": "Cricket, grasshopper and beetle jumps",
       "url": "https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty",
       "description": "Slowed down and zoomed in, the dazzling legwork of grasshoppers and crickets makes for a beautifully efficient exit - by Aeon Video Watch on Aeon",
@@ -113,6 +97,38 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Ani",
+      "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+      "description": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "The roots weaver",
+      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
+      "description": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -132,67 +148,51 @@
       }
     },
     {
-      "title": "Lina Ghotmeh: archaeology of the future",
-      "url": "https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal",
-      "description": "In the work of the Lebanese architect Lina Ghotmeh, the scars of the past inform resilient buildings for the future - by Aeon Video Watch on Aeon",
-      "date": "Thu, 26 Nov 2026",
+      "title": "The vindication of Ernst Mach?",
+      "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "description": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 4,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 5
+        "total": 4
       }
     },
     {
-      "title": "Is mental illness universal?",
-      "url": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
-      "description": "Do all cultures experience the same mental disorders? Or are our experiences of mental distress culturally specific? - by Alexander Pereira Read on Aeon",
-      "date": "Tue, 24 Nov 2026",
+      "title": "Our vital systems",
+      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+      "description": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
-      "title": "A colossal oscillation",
-      "url": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
-      "description": "El Niño has upended global weather, shaping the fate of societies, for millennia. Is this past a clue to a turbulent future? - by Dagomar Degroot Read on Aeon",
-      "date": "Mon, 23 Nov 2026",
+      "title": "The whole of capitalism",
+      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "description": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "My grandmother was a seal",
-      "url": "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family",
-      "description": "Many Irish families believed they descended from selkies. Their stories reveal the violence and grief in our kinship with nature - by Jordan Lee Borgman Read on Aeon",
-      "date": "Fri, 20 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {

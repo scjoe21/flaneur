@@ -1,125 +1,125 @@
 {
   "sourceId": "philosophy-now",
   "sourceName": "Philosophy Now",
-  "fetchedAt": "2026-12-06T23:17:59.523175+00:00",
+  "fetchedAt": "2026-12-11T20:22:00.012483+00:00",
   "items": [
     {
-      "title": "To Philosophize is to Learn How to Say Goodbye",
-      "url": "https://philosophynow.org/issues/176/To_Philosophize_is_to_Learn_How_to_Say_Goodbye",
-      "description": "Scott F. Parker reflects on philosophy as a preparation for death.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Thomas Nagel",
+      "url": "https://philosophynow.org/issues/177/Thomas_Nagel",
+      "description": "Thomas Nagel is one of the best-known and most interesting of contemporary philosophers. In November it was announced that he has been awarded the prestigious 2026 Berggruen Prize for Philosophy & Culture. He answered a few questions from Rick Lewis of Philosophy Now about his current ideas on consciousness, ethics and the universe.",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 29,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 10,
-        "flaneur": 0,
+        "daily": 5,
+        "phil": 20,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 30
+        "total": 29
       }
     },
     {
-      "title": "When Truth Loses its Witnesses",
-      "url": "https://philosophynow.org/issues/176/When_Truth_Loses_its_Witnesses",
-      "description": "Mohsen Askari on why not all political narratives should be treated as equal.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "AI Art Has A Problem, But It’s Not What You Think",
+      "url": "https://philosophynow.org/issues/177/AI_Art_Has_A_Problem_But_Its_Not_What_You_Think",
+      "description": "Elliot Dickman discusses creativity, aesthetics, ethics, and uneasy emotions.",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 20,
       "scoreDetail": {
-        "daily": 25,
+        "daily": 5,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "AI, Hyperreality & the Value of Creativity",
+      "url": "https://philosophynow.org/issues/177/AI_Hyperreality_and_the_Value_of_Creativity",
+      "description": "Tony Shenton asks whether AI brings about a need to resurrect the author.",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 30
+        "total": 10
       }
     },
     {
-      "title": "Günther Anders (1902-1992)",
-      "url": "https://philosophynow.org/issues/176/Gunther_Anders_1902-1992",
-      "description": "Clive Webb on how Anders warned humanity about the moral costs of technological progress.",
-      "date": "Tue, 13 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 30
-      }
-    },
-    {
-      "title": "‘Why is there something rather than nothing?’",
-      "url": "https://philosophynow.org/issues/176/Why_is_there_something_rather_than_nothing",
-      "description": "Andrew Brenner tries to make sense of the question.",
-      "date": "Tue, 13 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "News: October/November 2026",
-      "url": "https://philosophynow.org/issues/176/News_October_November_2026",
-      "description": "Nussbaum wins Kluge Prize • Edgar Morin dead at 104 • Dundee Philosophy fights back • AI’s plan to enslave humanity continues — News reports by Anja Steinbauer",
-      "date": "Tue, 13 Oct 2026",
+      "title": "News: December 2026 / January 2027",
+      "url": "https://philosophynow.org/issues/177/News_December_2026_January_2027",
+      "description": "Jeremy Bentham given CT scan • Aristotle’s school excavated • Human family tree a “chaotic, tangled bush” — News reports by Anja Steinbauer",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
       }
     },
     {
-      "title": "Causation: A History",
-      "url": "https://philosophynow.org/issues/176/Causation_A_History",
-      "description": "Peter Keeble causes us to think about causation.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "The Illusion of Cognitive Decline",
+      "url": "https://philosophynow.org/issues/177/The_Illusion_of_Cognitive_Decline",
+      "description": "Theaspidorus Kardiokrators says people are wrong about AI’s threat to thought.",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
       }
     },
     {
-      "title": "Fraudulent Hope?",
-      "url": "https://philosophynow.org/issues/176/Fraudulent_Hope",
-      "description": "Alice Figes agrees with Ernst Bloch that hope can build worlds or destroy them, and philosophy’s task is to tell the difference.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Not Postmodern, but Distinctively 21st Century",
+      "url": "https://philosophynow.org/issues/177/Not_Postmodern_but_Distinctively_21st_Century",
+      "description": "Ernesto Baltar charts the rise of the algorithmic man out of postmodernity.",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
       }
     },
     {
-      "title": "Let’s Get Metaphysical",
-      "url": "https://philosophynow.org/issues/176/Lets_Get_Metaphysical",
+      "title": "Existential Comics",
+      "url": "https://philosophynow.org/issues/177/Existential_Comics",
+      "description": "A strip by Corey Mohler about an unexpected Socratic dialogue.",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "The Cuddly, Scary Robot Cat",
+      "url": "https://philosophynow.org/issues/177/The_Cuddly_Scary_Robot_Cat",
       "description": "by Rick Lewis",
-      "date": "Tue, 13 Oct 2026",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +132,10 @@
       }
     },
     {
-      "title": "Philosophers on AI",
-      "url": "https://philosophynow.org/issues/176/Philosophers_on_AI",
+      "title": "Philosophers on Illness",
+      "url": "https://philosophynow.org/issues/177/Philosophers_on_Illness",
       "description": "by Matt Qvortrup",
-      "date": "Tue, 13 Oct 2026",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +148,10 @@
       }
     },
     {
-      "title": "Classical Indian & Modern Scientific Metaphysics",
-      "url": "https://philosophynow.org/issues/176/Classical_Indian_and_Modern_Scientific_Metaphysics",
-      "description": "Mansi Tripathi hosts a trialogue.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Paul Wood’s Cartoon",
+      "url": "https://philosophynow.org/issues/177/Paul_Woods_Cartoon",
+      "description": "by Paul Wood",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +164,10 @@
       }
     },
     {
-      "title": "The Nature of Reality",
-      "url": "https://philosophynow.org/issues/176/The_Nature_of_Reality",
-      "description": "Simon Everson says Immanuel Kant can help with quantum mechanics.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Phil Witte’s Cartoon",
+      "url": "https://philosophynow.org/issues/177/Phil_Wittes_Cartoon",
+      "description": "by Phil Witte",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,10 +180,10 @@
       }
     },
     {
-      "title": "What is Metaphysics?",
-      "url": "https://philosophynow.org/issues/176/What_is_Metaphysics",
-      "description": "Sajid Bijapure asks what it does, and what it might do in the future.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "To the Student Who Uses ChatGPT To Write Their Essay",
+      "url": "https://philosophynow.org/issues/177/To_the_Student_Who_Uses_ChatGPT_To_Write_Their_Essay",
+      "description": "Julian Koplin & Craig Stanbury write a heartfelt letter, without the help of AI.",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -196,10 +196,10 @@
       }
     },
     {
-      "title": "Chair Ontology",
-      "url": "https://philosophynow.org/issues/176/Chair_Ontology",
-      "description": "by Dylan Skurka",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Simon & Finn",
+      "url": "https://philosophynow.org/issues/177/Simon_and_Finn",
+      "description": "by Melissa Felder",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -212,10 +212,10 @@
       }
     },
     {
-      "title": "Does Feminism Need More Than Liberalism?",
-      "url": "https://philosophynow.org/issues/176/Does_Feminism_Need_More_Than_Liberalism",
-      "description": "Vanessa Yeung considers feminist responses to Rawlsian liberalism.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Long Live Captain Ludd!",
+      "url": "https://philosophynow.org/issues/177/Long_Live_Captain_Ludd",
+      "description": "by Petter Attila Naessan",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -228,10 +228,10 @@
       }
     },
     {
-      "title": "In Defence of Hope",
-      "url": "https://philosophynow.org/issues/176/In_Defence_of_Hope",
-      "description": "Sam Nuttall hopes to defend it with the help of Gabriel Marcel and Ernst Bloch.",
-      "date": "Tue, 13 Oct 2026",
+      "title": "Claude Henri de Rouvroy de Saint-Simon (1760-1825)",
+      "url": "https://philosophynow.org/issues/177/Claude_Henri_de_Rouvroy_de_Saint-Simon_1760-1825",
+      "description": "by Terence Green",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

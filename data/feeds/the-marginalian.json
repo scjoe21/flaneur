@@ -1,8 +1,24 @@
 {
   "sourceId": "the-marginalian",
   "sourceName": "The Marginalian",
-  "fetchedAt": "2026-12-06T23:18:04.951592+00:00",
+  "fetchedAt": "2026-12-11T20:22:05.997432+00:00",
   "items": [
+    {
+      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+      "description": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly greater odds otherwise, exist. And yet to the unnerving question pulsating beneath everything — Why you? — the only answer is your life, lived. Emily Ogden hones the blade of that",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 45,
+      "scoreDetail": {
+        "daily": 35,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 45
+      }
+    },
     {
       "title": "What It’s Like to Be an Owl",
       "url": "https://www.themarginalian.org/2026/12/03/owls-auditory-map/",
@@ -36,6 +52,38 @@
       }
     },
     {
+      "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
+      "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+      "description": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\"",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 10,
+        "total": 30
+      }
+    },
+    {
+      "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+      "url": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+      "description": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
+      }
+    },
+    {
       "title": "How Blue Is Blue: The Color of Wonder and the Chemical Code of Creation",
       "url": "https://www.themarginalian.org/2026/12/01/traversal-blue/",
       "description": "This essay is adapted from Traversal. We look at a thing — a bird, a ball, a planet — and perceive it to be a certain color. But what we are really seeing is the color that does not inhere in it—the portion of the spectrum it shirks, the wavelength of light it reflects back unabsorbed. Our world appears a swirling miracle of blue, but its blueness is only a perceptual phenomenon arising from how our particular atmosphere, with its particular chemistry and its insentient stubbornness toward a par",
@@ -52,64 +100,48 @@
       }
     },
     {
-      "title": "Sleep and the Meaning of Life: Fernando Pessoa on the Existential Dimension of the Horizontal Hours",
-      "url": "https://www.themarginalian.org/2026/11/30/fernando-pessoa-sleep/",
-      "description": "One of the most important things I have learned about living is that, in any life of purpose and creative vitality, you must be as religious and disciplined about your sleep as about your work. And yet one of the great self-betrayals of our culture is the way it wears the lack of sleep as a badge of honor on the lapel of the ego of achievement — the cult of productivity gone past the sacrifice of presence, sacrificing even that precious nightly absence of conscious thought and metabolic urgency ",
-      "date": "Mon, 30 Nov 2026",
+      "title": "How Not to Waste Your Life",
+      "url": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+      "description": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours. Most of us will not leave behind a re",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "How to Love the World More: Artist and Poet Rachel Hébert’s Breathtaking Catalogue of Gratitudes",
-      "url": "https://www.themarginalian.org/2026/11/25/rachel-hebert-thanks/",
-      "description": "Here we are, living these lives bright and perishable as a poppy, hard and shimmering as obsidian. We know that they are entirely improbable, that we bless that bright improbability with each flash of gratitude for it all, that if we pay attention closely and generously enough we are always repaid in gladness, that it is the handle of the door to the world. And yet over and over we choose to live in the cage of complaint, too preoccupied with how the will of life betrayed our wishes, the wanting",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
+      "priority": 29,
       "scoreDetail": {
         "daily": 25,
         "phil": 0,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 25
+        "total": 29
       }
     },
     {
-      "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
-      "url": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
-      "description": "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the merchants of approval and acclaim. What keeps the body running is glycogen — the essential fuel of muscles. What keeps the soul running is a substance we must each synthesize out of the mystery we are. There are two kinds of running the soul does: running away from — our fears, our past, our mistakes — and running t",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+      "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+      "description": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world. This is especially true of history books: The history of anything, rigorously told, is the history of everything, because history is the collective selective memory by which we look back on the facts and events of our l",
+      "date": "Sun, 06 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 24,
+      "priority": 29,
       "scoreDetail": {
-        "daily": 15,
+        "daily": 20,
         "phil": 5,
         "flaneur": 4,
         "novelty": 0,
-        "total": 24
+        "total": 29
       }
     },
     {
-      "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
-      "url": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
-      "description": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken, sophisticated, and self-possessed, so tall Margaret had to lift her grey-blue eyes to meet the black of Michael’s, her tall frame clad in masculine clothing she herself had designed to cling to her curves, with a musical voice unspooling from he",
-      "date": "Sat, 28 Nov 2026",
+      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+      "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+      "description": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times, to praise is an act of courage and resistance. To insist on what is beautiful without turning away from the broken. To bless what is simply for being, knowing that none of it had to be. My recent love affair with artist and poet Rachel Hébe",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 19,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
+        "daily": 15,
+        "phil": 0,
         "flaneur": 4,
         "novelty": 0,
         "total": 19
@@ -164,51 +196,35 @@
       }
     },
     {
-      "title": "Silence and Love",
-      "url": "https://www.themarginalian.org/2026/11/24/silence-and-love/",
-      "description": "Music is the hand of silence cupped to hold the feeling of being alive, lifted to the lips and tasted. What differentiates music from noise is the touch of silence — the deliberate interstices between the tones, the still points in the rush of sound. As in music, so in life: “Listen to the silence inside the illusion of the world,” Jack Kerouac wrote to his first wife turned lifelong friend in reckoning with the meaning of life, “and you will remember the lesson you forgot.” Silence is the liste",
-      "date": "Tue, 24 Nov 2026",
+      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+      "description": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 14,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
+        "daily": 10,
+        "phil": 0,
         "flaneur": 4,
         "novelty": 0,
         "total": 14
       }
     },
     {
-      "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-      "url": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
-      "description": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code. Getting poetry itself wrong was the interesting question, the question that gets at the ",
-      "date": "Fri, 27 Nov 2026",
+      "title": "The Myth of Closure",
+      "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+      "description": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.\"",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
+        "daily": 0,
+        "phil": 0,
         "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Vladimir Nabokov on What Makes a Good Reader",
-      "url": "https://www.themarginalian.org/2026/11/26/nabokov-on-what-makes-a-good-reader/",
-      "description": "\"A good reader, a major reader, an active and creative reader is a rereader.\"",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
+        "novelty": 5,
+        "total": 5
       }
     },
     {
@@ -224,22 +240,6 @@
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "The Paradox of “Finding Yourself”",
-      "url": "https://www.themarginalian.org/2026/11/25/robert-penn-warren-democracy-poetry-finding-yourself/",
-      "description": "\"The self is a style of being, continually expanding in a vital process of definition, affirmation, revision, and growth...\"",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 5
       }
     }

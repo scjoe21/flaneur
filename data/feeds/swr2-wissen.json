@@ -1,24 +1,8 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-06T23:18:12.834203+00:00",
+  "fetchedAt": "2026-12-11T20:22:12.058517+00:00",
   "items": [
-    {
-      "title": "Wirecard und Cum-Ex – Warum Wirtschaftsbetrug so einfach ist",
-      "url": "https://www.swr.de/swrkultur/wissen/wirecard-und-cum-ex-warum-wirtschaftsbetrug-so-einfach-ist-102.html",
-      "description": "Ein System, das man überlisten kann. Dann geht der Betrug in kleinen Schritten weiter. Erfolg muss her, egal wie. Das zu durchschauen, dafür fehlt Ermittlern oft das Spezialwissen.",
-      "date": "Mon, 23 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 33,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 33
-      }
-    },
     {
       "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
       "url": "https://www.swr.de/swrkultur/wissen/mitgefuehl-warum-wir-auch-mit-uns-selbst-milde-sein-sollten-100.html",
@@ -52,19 +36,67 @@
       }
     },
     {
-      "title": "Neue Prüfungskultur – Wie Schule Leistung zeitgemäß bewerten kann",
-      "url": "https://www.swr.de/swrkultur/wissen/neue-pruefungskultur-wie-schule-leistung-zeitgemaess-bewerten-kann-100.html",
-      "description": "Erste Schulen setzen auf eine neue Prüfungskultur, z.B. mit Lerntagebüchern statt Klassenarbeiten. Bei Abschlussprüfungen aber gibt es kaum Spielraum.",
-      "date": "Sat, 21 Nov 2026",
+      "title": "Kinderdörfer – Vom Familienmodell zur Wohngruppe",
+      "url": "https://www.swr.de/swrkultur/wissen/kinderdoerfer-vom-familienmodell-zur-wohngruppe-100.html",
+      "description": "Das erste Kinderdorf entstand 1946, um Kriegswaisen an Familien zu vermitteln. Später haben Fachkräfte und Wohngruppen das Modell abgelöst. Wie funktionieren Kinderdörfer heute?",
+      "date": "Mon, 7 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
-      "priority": 29,
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
+      }
+    },
+    {
+      "title": "Die Chemie des Kochens – Warum wir Speisen dünsten, braten, grillen",
+      "url": "https://www.swr.de/swrkultur/wissen/die-chemie-des-kochens-warum-wir-speisen-duensten-braten-grillen-100.html",
+      "description": "Hinter dem Kochen stecken chemische Prozesse. Wer sie kennt, bereitet Speisen nicht nur aromatischer zu, sondern auch gesünder und bekömmlicher – und tut etwas für die Psyche.",
+      "date": "Fri, 11 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
       "scoreDetail": {
         "daily": 20,
-        "phil": 5,
-        "flaneur": 4,
+        "phil": 0,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 29
+        "total": 20
+      }
+    },
+    {
+      "title": "Style, Status, Selbstbild – Wie Kleidung unsere Identität prägt",
+      "url": "https://www.swr.de/swrkultur/wissen/style-status-selbstbild-wie-kleidung-unsere-identitaet-praegt-100.html",
+      "description": "In Kostüm oder Anzug kompetent, in der Lederjacke rebellisch? Unser Kleidungsstil sendet Botschaften, die wir beeinflussen können.",
+      "date": "Wed, 9 Dec 2026 ",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Wie Zugvögel ihre Routen anpassen – Langzeitstudien in der Ostsee",
+      "url": "https://www.swr.de/swrkultur/wissen/wie-zugvoegel-ihre-routen-anpassen-langzeitstudien-in-der-ostsee-100.html",
+      "description": "Über eine Milliarde Zugvögel queren jedes Jahr die Ostsee. Mit dem Klimawandel ändern sie ihre Zugzeiten und Routen. Das wird auf der Greifswalder Oie erforscht.",
+      "date": "Tue, 8 Dec 2026 ",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -148,19 +180,19 @@
       }
     },
     {
-      "title": "Recycling kritischer Rohstoffe – Wie Europa unabhängiger werden will",
-      "url": "https://www.swr.de/swrkultur/wissen/recycling-kritischer-rohstoffe-wie-europa-unabhaengiger-werden-will-100.html",
-      "description": "Seltene Erden und andere Rohstoffe für die Hightech-Industrie müssen bisher meist aus China importiert werden. Bis 2030 will die EU 25 Prozent aus dem Recycling zurückgewinnen.",
-      "date": "Tue, 24 Nov 2026",
+      "title": "Obdachlosigkeit – Was Städte dagegen tun können",
+      "url": "https://www.swr.de/swrkultur/wissen/obdachlosigkeit-was-staedte-dagegen-tun-koennen-100.html",
+      "description": "Die beste Strategie gegen Obdachlosigkeit: sie zu verhindern. Kommunen können Menschen helfen, wenn der Verlust der Wohnung droht. Neben Wohnraum brauchen Obdachlose Sinn im Leben.",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 9,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 15
+        "total": 9
       }
     },
     {
@@ -209,38 +241,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
-      }
-    },
-    {
-      "title": "Kinder als Zeugen – Richtig fragen, ohne zu manipulieren",
-      "url": "https://www.swr.de/swrkultur/wissen/kinder-als-zeugen-richtig-fragen-ohne-zu-manipulieren-104.html",
-      "description": "In Fällen von Missbrauch sind die betroffenen Kinder oft die einzigen Zeugen. Es ist einiges zu beachten, damit ihre Aussagen verlässlich sind. Sie müssen altersgemäß befragt werden.",
-      "date": "Sun, 22 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Femizide verhindern ‒ Männergewalt frühzeitig erkennen und stoppen",
-      "url": "https://www.swr.de/swrkultur/wissen/femizide-verhindern-maennergewalt-fruehzeitig-erkennen-und-stoppen-100.html",
-      "description": "Der Mord an einer Frau, die nicht den Vorstellungen des Täters von \"Frau sein\" entspricht, kündigt sich häufig an. Prävention ist möglich.",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
       }
     }
   ]

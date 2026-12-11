@@ -1,7 +1,7 @@
 {
   "sourceId": "keisobiblio",
   "sourceName": "Keiso Bibliophile (Keiso Shobo)",
-  "fetchedAt": "2026-12-06T23:18:20.959212+00:00",
+  "fetchedAt": "2026-12-11T20:22:21.414047+00:00",
   "items": [
     {
       "title": "コヨーテ歩き撮り#261",
@@ -17,22 +17,6 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 24
-      }
-    },
-    {
-      "title": "あとがきたちよみ『自由エネルギー原理を哲学する――身体・意識・AIをつなぐ「大統一理論」の射程』",
-      "url": "https://keisobiblio.com/2026/11/02/atogakitachiyomi_jiyuenergygenri/",
-      "description": "「はじめに」を公開しました。",
-      "date": "Mon, 02 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
       }
     },
     {
@@ -65,6 +49,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "コヨーテ歩き撮り#263",
+      "url": "https://keisobiblio.com/2026/12/07/coyote263/",
+      "description": "むかし図書館があった。付近のどこかにハクビシンが住んでいた。２頭いたが、撮影できたのは１頭だけ。これは８年前の写真。いまはどうしてるんだろう。\n\nThere once was a library. Masked palm civets lived somewhere nearby. There were two of them, but I could capture only one. This was taken eight years ago and the library is gone. I wonder where the animals are now.",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

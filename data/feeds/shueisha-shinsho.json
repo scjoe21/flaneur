@@ -1,7 +1,7 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-12-06T23:18:19.607612+00:00",
+  "fetchedAt": "2026-12-11T20:22:19.447445+00:00",
   "items": [
     {
       "title": "日常の一部になる",
@@ -20,51 +20,19 @@
       }
     },
     {
-      "title": "まじめに働いているのに、なぜ職場で疲弊するのか",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/ebina_kimura/37689",
-      "description": "木村　『病まないための職場サバイバル戦略』を拝読して、会社で追い込まれたときの対処について大事なことが書かれていると感じました。私は「社内政治」というものを研究しているのですが、共通するのは、物事の意味や解釈をどう変える […]",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "生きがい",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/nahanni_mogiken/37845",
-      "description": "「生きがい」（IKIGAI）とは、他人からの評価や、社会の中での報酬とは関係のない、自分自身の人生の中での小さなよろこびのことである。私自身が書いた英語の本も一つのきっかけとなって、今、日本発のこの生命哲学の考え方が、 […]",
-      "date": "Tue, 24 Nov 2026",
+      "title": "日本と文字への問い—地域神話から「神代文字」へ",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38024",
+      "description": "死後世界を明らかにした主著『霊能真柱たまのみはしら』を上梓して、国学者としての最初の理論的仕事をこなした篤胤は、一八一六年（文化一三年）と、三年後の一八一九年（文政二年）の二度にわたって、常陸ひたち・下総しもうさ・上総 […]",
+      "date": "Mon, 07 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
+        "daily": 5,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
-      }
-    },
-    {
-      "title": "「富裕層」と「浮遊層」の街へ　シブヤは絶賛・魔改造中【後編】",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/makaizou_tokyo/37828",
-      "description": "「しぶしょく」でハンバーグ定食やグラタンに心を奪われていた子ども時代の後、1970年代後半から私が目撃、体験した渋谷は、西武百貨店とPARCOを中心に、都市のサブカルチャーがまばゆく花開いた街だった。　東京の活気は、バブ […]",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 8,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 8
       }
     },
     {
@@ -81,6 +49,86 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "今度の旅はどこにする？【前編】",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/alex_kiyono_oosima/38036",
+      "description": "取材/集英社新書編集部　写真/大島淳之、アレックス・カー 清野由美（以下、清野）：アレックスさんの集英社新書ヴィジュアル版は『ニッポン景観論』（2014年）、『ニッポン巡礼』（20年）に続き、26年刊行の『ディープ・ニッ […]",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "第3回　松岡正剛をどう反復するか",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/38001",
+      "description": "大澤　小さなことというか、小さくはないけれど重要だと思うことがあります。それは、松岡さんの著作には英語の翻訳も若干あると思いますが、松岡さんのやり方がいかに魅力的なものであるかを、外に向けても表現していく。そうすると、僕 […]",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "第2回　ＡＩ、資本主義、対米従属をどう編集するか",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/37999",
+      "description": "大澤　この本（『松岡正剛論』）にも生成ＡＩの話は何度も出てきますが、人によって評価が違いますね。著者の一人である宇川直宏さん（現“在”美術家、DOMMUNE主宰）が圧倒的にＡＩ推しで、同じく共著者の今福龍太さん（文化人類 […]",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "第1回　松岡正剛の「編集」とは何だったのか",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/37997",
+      "description": "田中　このたび『松岡正剛論　共鳴する９人との対話』という新書が出ました。題名のとおり、編者である吉村堅樹さん（編集工学研究所主任研究員、イシス編集学校林頭）が９人と対話し、合わせて10人が松岡正剛を語っている本です。最初 […]",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "人類の未来",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/nahanni_mogiken/37977",
+      "description": "旅の終わりはいつもさびしい。 　カナダのノースウエスト準州にある世界自然遺産、ナハニ国立公園を訪れて、５泊６日の川下りの旅をした。カナダ観光局にお世話になった。 　たくさんの驚くべき景色を見て、いろいろな心や身体の […]",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -104,54 +152,6 @@
       "url": "https://shinsho-plus.shueisha.co.jp/column/cthulhu_mythos_maker/37801",
       "description": "「The Colour out of Space」と「The Shadow out of Time」は、どちらも題名をどう訳すべきか迷う作品だ。 　既訳の題名を見ると、前者に「異次元の色彩」（荒俣宏訳、山中清子訳）、「 […]",
       "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "シンガポール驚異的な経済発展の裏にあった「緑化戦略」",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/sekai_no_toshi/37920",
-      "description": "2026年10月末、私はチャンギ国際空港に降り立った。シンガポールは空港のなかを移動しているだけで、この国が緑化にただならない力を入れていることがわかる。それは、空港の中に木が植えられている・・・・・・・・・・・・・・ […]",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "テクノロジーの時代こそ、人生の最終章のシナリオを自分で書く",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/tutumi_manda/37705",
-      "description": "堤　「死」とは不思議なものですね。いつか来るものだと分かっていても、自分や大切な人のことは、想像したくない。日本では死について語ると「縁起でもない」と嗜めるでしょう？特に親の死は、その日が来ることが怖くて、ずっと避けてい […]",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "周縁から世界を捉えた、ほんものの知識人",
-      "url": "https://shinsho-plus.shueisha.co.jp/review/37866",
-      "description": "松岡正剛は、日本の知的世界のメインストリームで活躍する能力も機会も十分に持ちながら、あえて周縁にとどまった知識人である。中心から遠ざけられたのではない。中心が見落としているものを捉えるために、自ら立つ場所を選んだのだ。 […]",
-      "date": "Wed, 25 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

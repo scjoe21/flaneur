@@ -1,8 +1,56 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-06T23:17:47.920155+00:00",
+  "fetchedAt": "2026-12-11T20:21:51.189583+00:00",
   "items": [
+    {
+      "title": "Vincent Valentin: „Für David Lisnard ist Freiheit die Lösung aller Probleme“",
+      "url": "https://www.philomag.de/artikel/vincent-valentin-fuer-david-lisnard-ist-freiheit-die-loesung-aller-probleme",
+      "description": "Im kommenden April finden in Frankreich Präsidentschaftswahlen statt. Seit mehreren Wochen klettert David Lisnard, ein offen liberaler Präsidentschaftskandidat, in den Umfragen unaufhörlich nach oben. Aber auf welchen Liberalismus kann er sich wirklich berufen? Ein Gespräch mit dem Politikwissenschaftler Vincent Valentin.",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 20,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
+      }
+    },
+    {
+      "title": "Feier der Deutschheit – Die AfD und das Ende der politischen Bildung",
+      "url": "https://www.philomag.de/artikel/feier-der-deutschheit-die-afd-und-das-ende-der-politischen-bildung",
+      "description": "Die AfD plant in Sachsen-Anhalt einen umfassenden Umbau des Schulsystems und eine totale Revision der Erinnerungskultur. Auch wenn es mit der politischen Bildung und dem Gedenken in Deutschland nie so weit her war, wie häufig behauptet, müssen diese gegen den autoritären Umbau verteidigt werden. Sonst wird das kritische Bewusstsein über den Nationalsozialismus womöglich nur ein Wimpernschlag gewesen sein – in Jahrhunderten ansonsten ungebrochener, erfolgreicher dumpfdeutscher Selbstherrlichkeit.",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
+      }
+    },
+    {
+      "title": "Irene Selle: „Lesbische Aktivistinnen unter dem Dach der Kirche waren die Avantgarde“",
+      "url": "https://www.philomag.de/artikel/irene-selle-lesbische-aktivistinnen-unter-dem-dach-der-kirche-waren-die-avantgarde",
+      "description": "Wie war es eigentlich, in der DDR Beauvoir zu lesen? Die Literaturwissenschaftlerin Irene Selle über philosophische Vorbehalte, feministische Kirchengruppen und einen Brief, den Beauvoir ihr schrieb.",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
+      }
+    },
     {
       "title": "Das Spielen lässt sich nicht abschalten",
       "url": "https://www.philomag.de/artikel/das-spielen-laesst-sich-nicht-abschalten",
@@ -20,35 +68,67 @@
       }
     },
     {
-      "title": "Francis Fukuyama: „Es gibt eine große Sehnsucht nach Freiheit“",
-      "url": "https://www.philomag.de/artikel/francis-fukuyama-es-gibt-eine-grosse-sehnsucht-nach-freiheit",
-      "description": "Der Politikwissenschaftler Francis Fukuyama wurde mit der These vom Ende der Geschichte berühmt. Nun stellt er in einem neuen Buch seine Prognose auf den Prüfstand. Ein Gespräch über die gegenwärtige Rolle der USA und die Chancen von Demokratie gegen autoritäre Tendenzen.",
-      "date": "Mon, 30 Nov 2026",
+      "title": "Die Weltuntergangsuhr tickt",
+      "url": "https://www.philomag.de/artikel/die-weltuntergangsuhr-tickt",
+      "description": "Dieter Martin Gruen half, die Atombombe zu bauen. Heute meint der Chemiker, eine nukleare Eskalation sei näher als zu Zeiten der Kubakrise. Die Menschheit taumelt in immer größere Gefahren, sagen die Macher der „Weltuntergangsuhr“. Wie brenzlig ist es?",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 24,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 24
+      }
+    },
+    {
+      "title": "Den Tag meistern",
+      "url": "https://www.philomag.de/artikel/den-tag-meistern",
+      "description": "Die meisten Philosophinnen und Philosophen sind keine Stimmungskanonen. Und dennoch haben einige von ihnen Mittel gefunden, um guten Mutes durch schwierige Tage zu kommen. Seneca, Nietzsche und Germaine de Staël begleiten Sie vom Aufstehen bis zum Einschlafen.",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
+        "daily": 15,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
       }
     },
     {
-      "title": "KI-gemanagte Arbeit",
-      "url": "https://www.philomag.de/artikel/ki-gemanagte-arbeit",
-      "description": "Der Einsatz von künstlicher Intelligenz in der Arbeitswelt hat drastische Folgen. Er wirkt sich auf soziale Praktiken, die kollektive Identität unter den Beschäftigten und ihr politisches Engagement aus. Ist das Ergebnis ein entpolitisiertes, isoliertes und algorithmengesteuertes Berufsleben? Eine kritische Analyse.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Streitet euch!",
+      "url": "https://www.philomag.de/artikel/streitet-euch",
+      "description": "Nach der Wahl Ulrich Siegmunds zum ersten AfD-Ministerpräsidenten stellt sich die Frage: Wie verhindern, dass sich der Trend fortsetzt? Nur eine Demokratie, die die hohe Kunst des Streits kultiviert, ist gewappnet.",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 15,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
+      }
+    },
+    {
+      "title": "Die undeutsche Partei",
+      "url": "https://www.philomag.de/artikel/die-undeutsche-partei",
+      "description": "Die AfD gibt sich gern superdeutsch – verkennt aber, dass echte Superdeutsche wie Goethe, Nietzsche und Adorno mit dem Deutschen fremdelten.",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {
@@ -84,22 +164,6 @@
       }
     },
     {
-      "title": "Die neue Edition ist da!",
-      "url": "https://www.philomag.de/artikel/die-neue-edition-ist-da-2",
-      "description": "Klimawandel, KI und ein zerbröselnder Liberalismus zeichnen sich als Konturen des 21. Jahrhunderts ab. Die Rolle des Menschen darin ist indes noch weitgehend unbestimmt. Die Essays und Interviews in diesem Heft versuchen, sich einen Reim auf den Umbruch zu machen, unterbreiten Deutungs-, Handlungs- und Haltungsvorschläge. Hier geht's zur  umfangreichen Heftvorschau !",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "„You Can See Everything“ und der Wunsch nach Transparenz",
       "url": "https://www.philomag.de/artikel/you-can-see-everything-und-der-wunsch-nach-transparenz",
       "description": "In ihrem neuen Dokumentarfilm versuchen Nathan Fielder und Lance Oppenheim in die verurteilte Betrügerin Elizabeth Holmes hineinzuschauen. Doch während ihre Versuche, sie zu verstehen, wieder und wieder ins Leere laufen, verstrickt sich Fielder zunehmend selbst in die Angelegenheit. Was  You Can See Everything  über unsere Schaulust verrät.",
@@ -116,83 +180,51 @@
       }
     },
     {
-      "title": "Sie lebten glücklich… und beschlossen dann, zu heiraten",
-      "url": "https://www.philomag.de/artikel/sie-lebten-gluecklich-und-beschlossen-dann-zu-heiraten",
-      "description": "Im Umfeld unseres Autors heiraten immer mehr Paare erst nach vielen Jahren Beziehung. Er fragt sich: Ist das Ritual womöglich dabei, seine Funktion zu ändern?",
-      "date": "Wed, 02 Dec 2026",
+      "title": "Wir wissen, was du dir wünschst",
+      "url": "https://www.philomag.de/artikel/wir-wissen-was-du-dir-wuenschst",
+      "description": "Wenn es dunkel wird: Die Redaktion empfiehlt acht Bücher zu Weihnachten, die erhellen, zu denken geben, trösten oder wachrütteln.",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Der schmutzige Körper der KI",
-      "url": "https://www.philomag.de/artikel/der-schmutzige-koerper-der-ki",
-      "description": "Rechenzentren sind ökologisch verheerend und ökonomisch fragwürdig. Dennoch werden sie gerade überall gebaut. Steckt dahinter die Sehnsucht nach dem großen Anderen, der uns beherrscht und umfängt? Zeit für eine Entzauberung.",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Der Befehl zum Deutschsein",
-      "url": "https://www.philomag.de/artikel/der-befehl-zum-deutschsein",
-      "description": "Der AfD-Politiker Hans-Thomas Tillschneider bezieht sich positiv auf Martin Heideggers Rektoratsrede von 1933 – erntet scharfe Kritik und rechtfertigt sich wenig überzeugend. Ihm geht es um simple Verdrehungen: Mit Heidegger soll Kultur als völkisch und die Unterwerfung von Wissenschaft und Kunst als Befreiung erscheinen.",
-      "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Kwame Anthony Appiah: „Die Welt braucht Grenzen“",
-      "url": "https://www.philomag.de/artikel/kwame-anthony-appiah-die-welt-braucht-grenzen",
-      "description": "Dem einen gelten sie als Schutzwall gegen ein bedrohliches Außen, dem anderen als Hindernis auf dem Weg zur Weltgemeinschaft: Grenzen. Im Gespräch stellt der New Yorker Philosoph Kwame Anthony Appiah ihre schöpferische Funktion heraus. Inwiefern ermöglichen Grenzen kulturelle Vielfalt, kollektive Identität und dezentrale Handlungsmacht?",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Kuscheln statt KI",
-      "url": "https://www.philomag.de/artikel/kuscheln-statt-ki",
-      "description": "Ausgelagerte Entscheidungen, Chatbots als Freunde, die Natur als Nebensache: Das Silicon Valley beschert uns eine Existenz ohne Verbundenheit. Doch es gibt einen Ausweg – zu erkennen, was das Leben lebenswert macht.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
         "daily": 0,
-        "phil": 10,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
+      }
+    },
+    {
+      "title": "Was heißt „deutsch denken“?",
+      "url": "https://www.philomag.de/artikel/was-heisst-deutsch-denken",
+      "description": "Die AfD will in Sachsen-Anhalt das „deutsche Denken“ fördern. Ein Ausdruck, der allerlei Unklarheiten mit sich bringt und doch viel über die Partei verrät, die nun mit Ulrich Siegmund den Ministerpräsidenten stellt.",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "Was heißt es, die Demokratie zu verteidigen?",
+      "url": "https://www.philomag.de/artikel/was-heisst-es-die-demokratie-zu-verteidigen",
+      "description": "In den USA, Serbien, Israel oder auch in Brasilien scheinen Demokratien den Angriffen aus dem illiberalen Lager standzuhalten. Woraus speist sich diese „demokratische Resilienz“? Ein Blick auf fünf Konzepte, die auch in Deutschland an Gewicht gewinnen.",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -206,38 +238,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Was will der grüne Hadrian?",
-      "url": "https://www.philomag.de/artikel/was-will-der-gruene-hadrian",
-      "description": "Am Rande der Klimakonferenz COP31 in Antalya hissten Greenpeace-Aktivisten ein Banner, auf dem stand: „History is watching“. Was könnten sie damit gemeint haben? Drei Deutungen.",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Michel de Montaigne über das sinnvolle Leben",
-      "url": "https://www.philomag.de/artikel/michel-de-montaigne-ueber-das-sinnvolle-leben",
-      "description": "",
-      "date": "Sun, 29 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

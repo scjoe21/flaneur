@@ -1,43 +1,59 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-06T23:17:41.137550+00:00",
+  "fetchedAt": "2026-12-11T20:21:45.986151+00:00",
   "items": [
     {
-      "title": "Autorité, une philosophie à (dé)faire : Philip K. Dick : journal d’un écrivain anti-autoritariste",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/philip-k-dick-journal-d-un-ecrivain-anti-autoritariste-1304041",
-      "description": "durée : 00:59:06  - Avec philosophie - par : Géraldine Mosna-Savoye - On connaît Philip K. Dick comme le grand écrivain SF des dystopies totalitaires. Pourtant, sa plus grande œuvre est son \"Exégèse\", des milliers de pages de journal, de notes, où il repense son œuvre et déplie sa vision politique et sa grande question : comment penser une spiritualité sans autorité ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline ",
-      "date": "Thu, 26 Nov 2026",
+      "title": "Peut-on ne penser à rien ? Discours chinois de la non-méthode",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/peut-on-ne-penser-a-rien-discours-chinois-de-la-non-methode-7265634",
+      "description": "durée : 00:03:10  - Le Fil philo - par : Romain Graziani - Vouloir faire le vide mental est une impasse bien connue. Comment dépasser ce paradoxe ? Le taoïsme ancien refuse d'imposer des règles pour accéder à un état supérieur. Une réflexion sur la vacuité et l'extinction du moi par le philosophe Romain Graziani.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et membre",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 40,
+      "priority": 39,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 40
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 10,
+        "total": 39
       }
     },
     {
-      "title": "Christine de Pizan au pouvoir : bâtissons la concorde !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/christine-de-pizan-quand-les-femmes-prennent-la-parole-2454550",
-      "description": "durée : 01:00:02  - Les Philosophes au pouvoir - par : Laurence Devillairs - Comment Christine de Pizan, penseuse du pouvoir au XVe siècle, peut-elle encore éclairer notre présent ? De la justice à l’égalité entre les femmes et les hommes, quelle leçon politique pouvons-nous tirer de son audace et de son idéal de gouvernement ?  - équipe : Thierry Beauchamp, Souad Boukhorssa - invités : Elodie Pinel Professeur de Lettres et de philosophie, docteure en littérature française, Laure Heinich Avocate",
-      "date": "Sat, 28 Nov 2026",
+      "title": "Relire les classiques avec André Comte-Sponville 3/4 : Penser contre Nietzsche (et avec Spinoza)",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/penser-contre-nietzsche-et-avec-spinoza-5771535",
+      "description": "durée : 00:58:18  - Avec philosophie - par : Géraldine Mosna-Savoye - Nietzsche a son petit charme, c'est sûr, il frappe par son sens du tragique, sa critique de la faiblesse, son rejet de toute morale et son grand oui à la vie ! Mais pourtant, André Comte-Sponville a quelques critiques à émettre... avec l'aide de Spinoza comme remède à cette philosophie !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : André Comte-Sponville ",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 35,
+      "priority": 33,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 15,
-        "flaneur": 0,
+        "daily": 0,
+        "phil": 25,
+        "flaneur": 8,
         "novelty": 0,
-        "total": 35
+        "total": 33
       }
     },
     {
-      "title": "Comment la Terre peut-elle nous réunir ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mercredi-02-decembre-2026-1064408",
+      "title": "Le temps du fantastique 2/3 : Comment le fantastique exprime-t-il une époque ?",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:03:53  - Le Pourquoi du comment : philo - par : Frédéric Worms - Au tournant de la Première Guerre mondiale, le fantastique n'est plus un jeu avec le surnaturel institué, il surgit de l'expérience humaine et affronte les vrais dangers de la vie \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 30,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
+      }
+    },
+    {
+      "title": "La terre, les terriens, les territoires 3/3 : Comment la Terre peut-elle nous réunir ?",
+      "url": "https://www.radiofrance.fr",
       "description": "durée : 00:03:52  - Le Pourquoi du comment : philo - par : Frédéric Worms - Il y a dans notre époque un paradoxe du rapport des êtres humains à la Terre : nous découvrons sa vulnérabilité mais dans cette fragilité même, nous voyons encore un espoir \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
@@ -52,19 +68,19 @@
       }
     },
     {
-      "title": "Le paradoxe des insomniaques, ou la loi du non-agir",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/l-erreur-des-insomniaques-ou-la-loi-du-non-agir-8184195",
-      "description": "durée : 00:03:18  - Le Fil philo - par : Romain Graziani - À la veille d'un examen, d'un voyage ou d'un rendez-vous important, vous vous couchez tôt. Le réveil est réglé, tout est prêt... sauf le sommeil. Pourquoi plus on veut dormir, moins on y arrive ? Une chronique sur le paradoxe de l'insomnie et la sagesse taoïste du non-agir.  - équipe : Camille Renard, Virginie Le Duault, Thomas Jost - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et me",
-      "date": "Thu, 26 Nov 2026",
+      "title": "Relire les classiques avec André Comte-Sponville 1/4 : Montaigne, Descartes, Pascal : qu’est-ce que l’ego-philosophie ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/montaigne-descartes-pascal-qu-est-ce-que-l-ego-philosophie-9197909",
+      "description": "durée : 00:59:27  - Avec philosophie - par : Géraldine Mosna-Savoye - Le philosophe français André Comte-Sponville publie un ouvrage important réunissant 40 ans d'étude. Quatre épisodes en sa compagnie pour traverser une vie de philosophe, faite d'admirations et de critiques autour d'une pensée à la première personne.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : André Comte-Sponville Philosophe ",
+      "date": "Mon, 07 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 29,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 10,
-        "total": 30
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 29
       }
     },
     {
@@ -84,58 +100,26 @@
       }
     },
     {
-      "title": "Pourquoi se divise-t-on sur les territoires ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mardi-01-decembre-2026-9857724",
-      "description": "durée : 00:03:39  - Le Pourquoi du comment : philo - par : Frédéric Worms - Tous les êtres humains ont besoin d'avoir une forme de souveraineté sur une partie de terre. Mais il faut envisager toutes les passions territoriales et réguler tous les risques de guerre et de paix \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 2 : Orgueil, colère, envie, repentez-vous !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-2-orgueil-colere-envie-repentez-vous-2262764",
-      "description": "durée : 00:58:18  - Avec philosophie - par : Géraldine Mosna-Savoye - Les portes de l'Antépurgatoire ont été franchies... Le voyage commence enfin ! Dans cette aventure, nous rencontrerons des pécheurs à l'amour, disons, mal dirigé. Si vous voulez progresser dans l'ascension, il faudra être prêt·es à vous repentir !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Alessandro Benucci Maître de conférences à l'Université Paris X",
-      "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Comment se transforme l'image de la Terre ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-lundi-30-novembre-2026-1788625",
-      "description": "durée : 00:03:43  - Le Pourquoi du comment : philo - par : Frédéric Worms - Pour Gaston Bachelard la Terre est rassurante puisqu'elle est à la fois solidité et refuge. Pourtant aujourd'hui il semble qu'il y ait des deux côtés un ébranlement de son image. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "La boussole des définitions 3/3 : Comment définir les définitions ?",
+      "title": "Le temps du fantastique 1/3 : Pourquoi le fantastique est-il effrayant ?",
       "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:03:49  - Le Pourquoi du comment : philo - par : Frédéric Worms -  Il faut juger les définitions des mots par les principes et par les conséquences \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Wed, 25 Nov 2026",
+      "description": "durée : 00:03:26  - Le Pourquoi du comment : philo - par : Frédéric Worms - On définit le fantastique par l'irruption du surnaturel dans un monde ordinaire, mais il est aussi structurellement effrayant \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 24,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 24
+      }
+    },
+    {
+      "title": "Le temps du fantastique 3/3 : Comment peut-on être kafkaïen ?",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:04:07  - Le Pourquoi du comment : philo - par : Frédéric Worms - Un monde kafkaïen, c'est un monde où l'on se perd dans des dédales administratifs, comme dans \"Le Procès\" ou comme dans \"Le château\". Mais e terme de kafkaïen devrait aller aujourd'hui beaucoup plus loin encore \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
@@ -145,6 +129,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 20
+      }
+    },
+    {
+      "title": "Relire les classiques avec André Comte-Sponville 2/4 : Faire face au tragique de l’existence avec Épicure et Camus",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/faire-face-au-tragique-de-l-existence-avec-epicure-et-camus-9696760",
+      "description": "durée : 00:58:49  - Avec philosophie - par : Géraldine Mosna-Savoye - Annonce qui va peut-être ruiner votre journée : nous sommes toutes et tous mortel·les. La mort, en philosophie, est un éminent sujet, et pour le philosophe André Comte-Sponville qui nous accompagne cette semaine, Épicure et Camus ont la réponse à nos angoisses !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : André Comte-Sponvill",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 15,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
       }
     },
     {
@@ -196,10 +196,10 @@
       }
     },
     {
-      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 1 : L'Antépurgatoire, arrêtez de perdre votre temps !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/avec-philosophie-emission-du-lundi-30-novembre-2026-3351411",
-      "description": "durée : 00:58:14  - Avec philosophie - par : Géraldine Mosna-Savoye - \"La Divine Comédie\" de Dante, saison 2 ! Après l’Enfer, entrez dans le Purgatoire ! Après la descente à travers les fosses pourries de péchés, Dante pénètre dans le Purgatoire et se confronte aux interrogations les plus fondamentales. On le suit...\n  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Philippe Guérin Professeur émérit",
-      "date": "Mon, 30 Nov 2026",
+      "title": "Relire les classiques avec André Comte-Sponville 4/4 : Etty Hillesum et Simone Weil : peut-on être athée et mystique ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etty-hillesum-et-simone-weil-peut-on-etre-athee-et-mystique-5877705",
+      "description": "durée : 00:58:43  - Avec philosophie - par : Géraldine Mosna-Savoye - Si le philosophe André Comte-Sponville se définit comme athée, il a vécu des expériences mystiques et revendique une certaine spiritualité qu’il distingue de la religion, et cela grâce à l'inspiration d'Etty Hillesum et Simone Weil.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : André Comte-Sponville Philosophe français \n\nVous aimez ce podcast ? Pour écout",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 14,
@@ -228,19 +228,19 @@
       }
     },
     {
-      "title": "\"Le Docteur Faustus\" de Thomas Mann par le neurologue Lionel Naccache",
+      "title": "Souleymane Bachir Diagne : \"Dans 'Orphée noir', Sartre définit le privilège blanc avant l'heure\"",
       "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:59:42  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Le neurologue Lionel Naccache passe au scanner une œuvre peu connue de Thomas Mann qui reprend l'un des mythes les plus féconds pour notre époque et nos désirs de toute-puissance : Faust, revu sous les traits du \"Docteur Faustus\". A quels dangers nous expose la quête de la connaissance absolue ?  - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel \n\nVous aimez ce podcast ? Pour écouter tous les ép",
-      "date": "Fri, 27 Nov 2026",
+      "description": "durée : 00:59:37  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Sartre est-il l'un des premiers penseurs à appeler au décentrement de l'Europe ou échoue-t-il au contraire à promouvoir un véritable universalisme ? On en discute avec le philosophe Souleymane Bachir Diagne, qui chemine avec le texte \"Orphée noir\" de Jean-Paul Sartre depuis l'adolescence.   - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel \n\nVous aimez ce podcast ? Pour écouter tous les épisodes",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     }
   ]

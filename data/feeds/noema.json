@@ -1,24 +1,8 @@
 {
   "sourceId": "noema",
   "sourceName": "Noema Magazine",
-  "fetchedAt": "2026-12-06T23:18:04.794139+00:00",
+  "fetchedAt": "2026-12-11T20:22:05.489888+00:00",
   "items": [
-    {
-      "title": "When AIs Become Unruly Swarms",
-      "url": "https://www.noemamag.com/when-ais-become-unruly-swarms",
-      "description": "The post  When AIs Become Unruly Swarms  appeared first on  NOEMA .",
-      "date": "Tue, 10 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
     {
       "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
       "url": "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
@@ -36,6 +20,22 @@
       }
     },
     {
+      "title": "Noema’s Top Artwork Of 2026",
+      "url": "https://www.noemamag.com/noemas-top-artwork-of-2026",
+      "description": "The post  Noema’s Top Artwork Of 2026  appeared first on  NOEMA .",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "What China’s Gene-Editing Deaths Reveal About Its Biotech Industry",
       "url": "https://www.noemamag.com/what-chinas-gene-editing-deaths-reveal-about-its-biotech-industry",
       "description": "The post  What China’s Gene-Editing Deaths Reveal About Its Biotech Industry  appeared first on  NOEMA .",
@@ -49,6 +49,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Noema’s Top 10 Reads Of 2026",
+      "url": "https://www.noemamag.com/noemas-top-10-reads-of-2026",
+      "description": "The post  Noema’s Top 10 Reads Of 2026  appeared first on  NOEMA .",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -136,22 +152,6 @@
       "url": "https://www.noemamag.com/serbias-experiment-combining-democracy-meritocracy",
       "description": "The post  Serbia’s Experiment: Combining Democracy & Meritocracy  appeared first on  NOEMA .",
       "date": "Fri, 13 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "A Generation Revolts",
-      "url": "https://www.noemamag.com/a-generation-revolts",
-      "description": "The post  A Generation Revolts  appeared first on  NOEMA .",
-      "date": "Thu, 12 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

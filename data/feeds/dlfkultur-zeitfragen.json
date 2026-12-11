@@ -1,40 +1,8 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-06T23:18:10.000402+00:00",
+  "fetchedAt": "2026-12-11T20:22:10.101567+00:00",
   "items": [
-    {
-      "title": "Comedians auf Tour: Wo im Lande wird wie gelacht?",
-      "url": "https://www.deutschlandfunkkultur.de/comedians-auf-tour-eine-etwas-andere-rundreise-durch-deutschland-100.html",
-      "description": "Gibt es so etwas wie eine Landkarte des Lachens? Orte, an denen Comedians besonders gern auftreten und solche, die sie lieber meiden? Was erfahren Comedians auf Tour über Deutschland und das Lachen? Eine Reise in die Backstages von Comedyshows. Wenzel, Ingrid www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Wed, 11 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 40,
-      "scoreDetail": {
-        "daily": 35,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 40
-      }
-    },
-    {
-      "title": "Freiheit: Ein Grundrecht als politischer Kampfbegriff",
-      "url": "https://www.deutschlandfunkkultur.de/wem-gehoert-die-freiheit-ein-grundrecht-als-politischer-kampfbegriff-100.html",
-      "description": "Kaum ein Begriff ist in westlichen Gesellschaften so positiv besetzt wie Freiheit. Was damit gemeint ist, bleibt aber oft unklar. Auch Populisten reklamieren die Freiheit für sich, verstehen darunter aber etwas ganz anderes. Köppchen, Ulrike www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 09 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 40,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 40
-      }
-    },
     {
       "title": "Analoge Schule in digitalen Zeiten",
       "url": "https://www.deutschlandfunkkultur.de/schule-ki-digitalisierung-100.html",
@@ -68,6 +36,22 @@
       }
     },
     {
+      "title": "Crack - Eine Droge überschwemmt Deutschland",
+      "url": "https://www.deutschlandfunkkultur.de/crack-eine-droge-ueberschwemmt-deutschland-100.html",
+      "description": "Wer Crack erliegt, findet die Droge wichtiger als Essen, Schlafen und Körperhygiene. Cracksüchtige haben das Stadtbild verändert. Suchthilfezentren versuchen, Betroffenen zu helfen. Doch die Droge stellt sie dabei immer wieder vor Herausforderungen. (Erstsendung am 16.02.2026) Drescher, Frank www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 34,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 34
+      }
+    },
+    {
       "title": "Wissenschaftsdiplomatie: Forschung soll vermitteln, wo Politik scheitert",
       "url": "https://www.deutschlandfunkkultur.de/wissenschaftsdiplomatie-soll-forschung-vermitteln-wo-politik-scheitert-100.html",
       "description": "Was haben ein Weltraumbahnhof, Forschungsschiffe und internationale Konferenzen gemeinsam? Bei ihnen sind Erkenntnis, wirtschaftliche Interessen und geopolitische Macht miteinander verflochten. Doch können sie auch Frieden stiften? (Erstsendung am 30.7.26) Heller, Lydia www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -97,6 +81,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 29
+      }
+    },
+    {
+      "title": "Jenseits der Futternäpfe: Stolz und Scheitern des Privatgelehrten",
+      "url": "https://www.deutschlandfunkkultur.de/jenseits-der-futternaepfe-stolz-und-scheitern-des-privatgelehrten-100.html",
+      "description": "Privatgelehrte leisteten im 19. und 20. Jahrhundert in Botanik, Geologie, lokaler Geschichtsforschung und anderen Gebieten wissenschaftliche Kärrnerarbeit. Der Philosoph Arthur Schopenhauer war einer der prominentesten. Heute leben sie oft prekär. Weyh, Florian Felix www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {
@@ -148,6 +148,22 @@
       }
     },
     {
+      "title": "Ackerbau im Klimawandel - In Brandenburg werden Felder zum Labor der Zukunft",
+      "url": "https://www.deutschlandfunkkultur.de/boden-gut-machen-brandenburg-als-experimentierfeld-fuer-die-landwirtschaft-100.html",
+      "description": "Brandenburgs Böden sind die sandigsten und trockensten in Deutschland. Das zwingt die Landwirtschaft zum Umdenken: Betriebe und Forschung testen neue Sorten, Wasser- und Bodenstrategien - auch als Blaupause für klimaresiliente Agrarsysteme. Goretzki, Anna Marie www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 24,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 24
+      }
+    },
+    {
       "title": "Mondragón-Genossenschaften - ein Modell für alternatives Wirtschaften",
       "url": "https://www.deutschlandfunkkultur.de/70-jahre-mondrag-n-genossenschaften-ein-modell-fuer-alternatives-wirtschaften-102.html",
       "description": "Vor 70 Jahren gründete ein junger Priester in der baskischen Kleinstadt Mondragón eine Genossenschaft. Heute ist sie die größte Industriegenossenschaft der Welt. Ihre Eigentümer sind allein die Beschäftigten. Das Modell trotzt der Wirtschaftskrise. Groß, Martina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -168,22 +184,6 @@
       "url": "https://www.deutschlandfunkkultur.de/nachhaltige-transformation-der-steinige-weg-zur-klimafreundlichen-industrie-100.html",
       "description": "Die Industrie muss sich verändern, um klimaneutral zu werden. Für Unternehmen ist das ein schwieriger Wandel, der hohe Investitionen erfordert. Doch ausgerechnet die politischen Rahmenbedingungen sind oft unzureichend. (Erstsendung am 2.2.2026) Nordwig,Hellmuth www.deutschlandfunkkultur.de, Zeitfragen. Feature",
       "date": "Mon, 16 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Bauen in Deutschland - Verloren zwischen Normen und Richtlinien",
-      "url": "https://www.deutschlandfunkkultur.de/mehr-teurer-komplizierter-normen-und-richtlinien-am-bau-100.html",
-      "description": "Bauen in Deutschland ist teuer und kompliziert. Das liegt an gestiegenen Preisen für Material und Dienstleistungen – und an immer höheren Standards: An knapp 4.000 DIN-Normen und Richtlinien müssen sich Architekten und Ingenieure halten. (Erstsendung 23.3.26) Schwarz, Marietta www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Tue, 10 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,

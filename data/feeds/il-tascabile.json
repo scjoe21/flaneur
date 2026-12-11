@@ -1,7 +1,7 @@
 {
   "sourceId": "il-tascabile",
   "sourceName": "Il Tascabile",
-  "fetchedAt": "2026-12-06T23:17:53.518975+00:00",
+  "fetchedAt": "2026-12-11T20:21:54.993221+00:00",
   "items": [
     {
       "title": "La libertà del cane",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "Il toyotismo: agli albori del semiocapitale",
+      "url": "https://www.iltascabile.com/societa/toyotismo-albori-semiocapitale/",
+      "description": "Come la rivoluzione introdotta dall’ingegner Ohno alla Toyota ha messo al lavoro le facoltà linguistico-relazionali dei lavoratori e li ha resi “cittadini di fabbrica”. \n L'articolo  Il toyotismo: agli albori del semiocapitale  proviene da  Il Tascabile .",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -36,6 +52,22 @@
       }
     },
     {
+      "title": "L’occhio e il rasoio. Il mondo come interfaccia di Ingrid Guardiola",
+      "url": "https://www.iltascabile.com/recensioni/occhio-rasoio-mondo-interfaccia-ingrid-guardiola/",
+      "description": "L'articolo  L’occhio e il rasoio. Il mondo come interfaccia di Ingrid Guardiola  proviene da  Il Tascabile .",
+      "date": "Fri, 11 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Brutti, sporchi e cattivi",
       "url": "https://www.iltascabile.com/linguaggi/brutti-sporchi-cattivi/",
       "description": "Dai  libelles  a  Chapo Trap House : perché la sinistra ha bisogno di ritrovare la volgarità. \n L'articolo  Brutti, sporchi e cattivi  proviene da  Il Tascabile .",
@@ -52,67 +84,51 @@
       }
     },
     {
-      "title": "Scegliere cosa salvare",
-      "url": "https://www.iltascabile.com/scienze/scegliere-cosa-salvare/",
-      "description": "Il cambiamento climatico rende la perdita in parte inevitabile e mette in crisi l’idea che tutto possa essere mantenuto com’è. L’Italia ha sviluppato una soluzione d’avanguardia già cinquant’anni fa, ma l’ha messa in un cassetto. \n L'articolo  Scegliere cosa salvare  proviene da  Il Tascabile .",
-      "date": "Mon, 23 Nov 2026",
+      "title": "Felicity conditions: il cinema e le regole del processo",
+      "url": "https://www.iltascabile.com/linguaggi/felicity-conditions-cinema-regole-processo/",
+      "description": "Oggetti, testimoni e documenti sullo schermo. \n L'articolo  <i>Felicity conditions</i>: il cinema e le regole del processo  proviene da  Il Tascabile .",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 9,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
+      }
+    },
+    {
+      "title": "Il matematico riluttante",
+      "url": "https://www.iltascabile.com/scienze/matematico-riluttante/",
+      "description": "A vent’anni dal rifiuto della Medaglia Fields, la vicenda di Grigorij Perel´man torna d’attualità con l’IA e le equazioni di Navier-Stokes. Il suo silenzio, più che una protesta, sembra una scelta di coerenza. \n L'articolo  Il matematico riluttante  proviene da  Il Tascabile .",
+      "date": "Mon, 07 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "La prossimità di questi pericoli",
+      "url": "https://www.iltascabile.com/letterature/prossimita-questi-pericoli/",
+      "description": "Ritratto di Alessandra Saugo. \n L'articolo  La prossimità di questi pericoli  proviene da  Il Tascabile .",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Il nuovo fascismo di Naomi Klein e Astra Taylor",
-      "url": "https://www.iltascabile.com/recensioni/nuovo-fascismo-naomi-klein-astra-taylor/",
-      "description": "L'articolo  Il nuovo fascismo di Naomi Klein e Astra Taylor  proviene da  Il Tascabile .",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
-      }
-    },
-    {
-      "title": "Non si muore per sé",
-      "url": "https://www.iltascabile.com/letterature/non-si-muore-se/",
-      "description": "L’ultima fase del pensiero di Giorgio Agamben, tra autobiografia, quaderni e riflessione sulla fine. \n L'articolo  Non si muore per sé  proviene da  Il Tascabile .",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
-      }
-    },
-    {
-      "title": "Ecoturismo a Puerto Nariño",
-      "url": "https://www.iltascabile.com/societa/ecoturismo-puerto-narino/",
-      "description": "Nell’Amazzonia colombiana, una cittadina raggiungibile solo dal fiume prova a costruire un turismo compatibile con i limiti della foresta. Intorno, però, miniere illegali, narcotraffico e deforestazione mostrano la scala delle economie che consumano il territorio. \n L'articolo  Ecoturismo a Puerto Nariño  proviene da  Il Tascabile .",
-      "date": "Tue, 24 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
+        "total": 0
       }
     },
     {
@@ -136,22 +152,6 @@
       "url": "https://www.iltascabile.com/letterature/dei-mostri/",
       "description": "Su Massimo Soumaré, Il fantasy nella letteratura giapponese. \n L'articolo  Di dei e mostri  proviene da  Il Tascabile .",
       "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Essere donna nell’industria delle canzonette",
-      "url": "https://www.iltascabile.com/linguaggi/essere-donna-industria-canzonette/",
-      "description": "Un’intervista a Roberta D’Angelo su cantautorato, punk e reinvenzioni social. \n L'articolo  Essere donna nell’industria delle canzonette  proviene da  Il Tascabile .",
-      "date": "Thu, 26 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

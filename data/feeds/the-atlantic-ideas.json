@@ -1,8 +1,24 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-06T23:18:04.269874+00:00",
+  "fetchedAt": "2026-12-11T20:22:05.051580+00:00",
   "items": [
+    {
+      "title": "Why New York Sacrificed Its Safe Subways",
+      "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-10",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train",
       "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
@@ -36,54 +52,6 @@
       }
     },
     {
-      "title": "Kushner and Witkoff Don’t Understand the Ukraine War—But Putin Does",
-      "url": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-03",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "You, Too, Can Invest Like Warren Buffett",
-      "url": "https://www.theatlantic.com/ideas/2026/12/investing-warren-buffett-berkshire-hathaway/689647/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-03",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "The Problem Netanyahu’s Departure Won’t Solve",
-      "url": "https://www.theatlantic.com/ideas/2026/12/israel-government-eisenkot-netanyahu/689615/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-01",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
       "title": "Brasília, Where City Planning Went Too Far",
       "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
       "description": "",
@@ -113,6 +81,102 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "The ‘Banal Horror’ of Third-Country Removals",
+      "url": "https://www.theatlantic.com/ideas/2026/12/supreme-court-trump-dvd-dhs/689753/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-11",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Americans Are Stuck Riding the Same Subway Car Together",
+      "url": "https://www.theatlantic.com/ideas/2026/12/liang-new-york-subway-murder-reactions/689725/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-10",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Fed Stands Alone",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-09",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Texans Who See Sharia Law Around Every Corner",
+      "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-08",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Saving the Worst Highway in America",
+      "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-07",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Everyone Needs a Wife",
+      "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-07",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -168,70 +232,6 @@
       "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
       "description": "",
       "date": "2026-12-04",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "So Long to the Last Quiet Billionaire",
-      "url": "https://www.theatlantic.com/ideas/2026/12/warren-buffet-othmer-reflection/689649/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-03",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Humanity Has Reached Its Upper Bound in Math",
-      "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-03",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Drowning in Pantone’s Color of the Year",
-      "url": "https://www.theatlantic.com/ideas/2026/12/aqua-splash-2026-color/689616/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-02",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Stop Whining, Emo Nazi",
-      "url": "https://www.theatlantic.com/ideas/2026/12/emo-nazi-fuentes-incel/689610/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-01",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

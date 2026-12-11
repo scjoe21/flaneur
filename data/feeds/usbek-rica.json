@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-06T23:17:42.421746+00:00",
+  "fetchedAt": "2026-12-11T20:21:47.120307+00:00",
   "items": [
     {
       "title": "« Pour peser sur le long terme, il faut faire des compromis »",
@@ -17,22 +17,6 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 40
-      }
-    },
-    {
-      "title": "En Inde, les « cafards » rebattent les cartes de la contestation numérique",
-      "url": "https://usbeketrica.com/fr/article/en-inde-les-cafards-rebattent-les-cartes-de-la-contestation-numerique",
-      "description": "Quinze ans après les printemps arabes, la Gen Z est descendue dans les rues de New Delhi et de plusieurs grandes villes du pays pour dénoncer la précarité de la jeunesse indienne. Née en ligne, cette fronde inédite par son ampleur montre que les réseaux sociaux peuvent encore constituer un puissant contre-pouvoir. Mais comment manifester à l’ère des drones et des lunettes connectées ? Un reportage à retrouver dans le nouveau numéro de FUTUR, le magazine d'Usbek & Rica.",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 28,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 28
       }
     },
     {
@@ -52,35 +36,67 @@
       }
     },
     {
-      "title": "« nous, enfants du 21e siècle », une expo pour rendre à l’enfance son épaisseur politique",
-      "url": "https://usbeketrica.com/fr/article/nous-enfants-du-21e-siecle-une-expo-pour-rendre-a-l-enfance-son-epaisseur-politique",
-      "description": "À travers des archives historiques et des œuvres contemporaines, l’exposition nous, enfants du 21e siècle entremêle les enjeux de justice climatique et le mouvement des droits de l’enfant. Un dispositif emballant, à découvrir jusqu’au 14 mars 2027 au Centre d'art contemporain de Malakoff, dans les Hauts-de-Seine.",
-      "date": "Thu, 26 Nov 2026",
+      "title": "Décarboner sans désindustrialiser : un éloge du pragmatisme",
+      "url": "https://usbeketrica.com/fr/article/decarboner-sans-desindustrialiser-un-eloge-du-pragmatisme",
+      "description": "Dans un contexte de fortes tensions géopolitiques, comment conjuguer décarbonation, souveraineté énergétique et compétitivité industrielle ? Le 17 novembre dernier, les premières « Rencontres des gaz pour la décarbonation industrielle », organisées par Aromates en partenariat avec France Industrie et NaTran, ont réuni industriels, énergéticiens, chercheurs et décideurs publics pour dessiner les contours d’un mix énergétique robuste, compétitif et décarboné.",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 24,
+      "priority": 20,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 4,
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 24
+        "total": 20
       }
     },
     {
-      "title": "« La culpabilité est immédiate » : les artistes face au coût social et écologique de l’IA",
-      "url": "https://usbeketrica.com/fr/article/la-culpabilite-est-immediate-les-artistes-face-au-cout-social-et-ecologique-de-l-ia",
-      "description": "Par curiosité ou souci d’efficacité, les artistes utilisent de plus en plus des outils d’IA générative, tout en ayant conscience de leur impact sur l’environnement et sur le marché du travail. Témoignages croisés, du petit dilemme à la honte envahissante.",
-      "date": "Tue, 24 Nov 2026",
+      "title": "Pourquoi l’Arabie saoudite veut devenir l’épicentre mondial du quantique",
+      "url": "https://usbeketrica.com/fr/article/pourquoi-l-arabie-saoudite-veut-devenir-l-epicentre-mondial-du-quantique",
+      "description": "ARCHIVE // Le pays qui parviendra à maîtriser l’informatique quantique pourra casser tous les systèmes de chiffrement numérique, et ainsi lire dans les secrets de ses adversaires. De quoi redessiner les équilibres géopolitiques futurs. Avec ses puits de pétrole et son prince héritier qui rêve de marquer l’Histoire, Riyad a décidé de se jeter dans la course, comme nous vous le racontions l’été dernier dans les pages de notre magazine FUTUR.",
+      "date": "Mon, 07 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 23,
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Comment New York fait appel à l’IA pour identifier ses réglementations obsolètes",
+      "url": "https://usbeketrica.com/fr/article/comment-new-york-fait-appel-a-l-ia-pour-identifier-ses-reglementations-obsoletes",
+      "description": "Exit les lois redondantes et autres réglementations surannées. La gouverneure Kathy Hochul a soumis l'ensemble du corpus réglementaire qui régit l'État de New York à des outils d'intelligence artificielle pour identifier les textes devenus obsolètes. On vous explique.",
+      "date": "Fri, 11 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
+      "title": "Les réseaux sociaux bientôt interdits aux adolescents britanniques ?",
+      "url": "https://usbeketrica.com/fr/article/les-reseaux-sociaux-bientot-interdits-aux-adolescents-britanniques",
+      "description": "Le premier ministre britannique Andy Burnham a déposé ce mardi 8 décembre un projet de loi à la Chambre des Communes pour rendre inaccessibles aux adolescents de moins de 16 ans près de 200 sites internet et réseaux sociaux.",
+      "date": "Thu, 10 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 8,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 23
+        "total": 15
       }
     },
     {
@@ -132,38 +148,6 @@
       }
     },
     {
-      "title": "La réglementation climatique peut devenir la meilleure des politiques industrielles pour la France",
-      "url": "https://usbeketrica.com/fr/article/la-reglementation-climatique-peut-devenir-la-meilleure-des-politiques-industrielles-pour-la-france",
-      "description": "TRIBUNE // Fondateur de Team for the Planet, un réseau d’investisseurs citoyens pour le climat, Mehdi Coly avance dans cet article que la réglementation climatique, souvent présentée comme une source de contraintes et un frein à la compétitivité pour les entreprises françaises, peut au contraire devenir un facteur d’émancipation économique.",
-      "date": "Fri, 27 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "« La COP31 a été prise en otage par des régimes financés par la rente pétrolière »",
-      "url": "https://usbeketrica.com/fr/article/la-cop31-a-ete-prise-en-otage-par-des-regimes-finances-par-la-rente-petroliere",
-      "description": "La COP31 s’est achevée sans accord sur la déclaration finale ce samedi 20 novembre à Antalya, en Turquie. On fait le bilan avec Géraldine Pflieger, auteure principale du GIEC et professeure en sciences politiques à l'université de Genève. Présente sur place ces deux dernières semaines, elle vient également de faire paraître Négocier le climat. Géopolitique des COP aux éditions Armand Colin.",
-      "date": "Mon, 23 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "7 fausses croyances qui nous empêchent de passer à la semaine de 4 jours",
       "url": "https://usbeketrica.com/fr/article/fausses-croyances-qui-nous-empechent-de-passer-a-la-semaine-de-4-jours",
       "description": "À chaque campagne présidentielle, la France se promet de travailler plus. Elle pourrait aussi apprendre à travailler mieux, d'après Philippe du Payrat, fondateur de 4jours.work et professeur vacataire à emlyon business school, qui accompagne des entreprises qui ont repensé leur semaine. Dans cette chronique, il confronte aux faits sept croyances qui nous retiennent encore.",
@@ -177,6 +161,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "« La science-fiction est un excellent moyen de bien se marrer »",
+      "url": "https://usbeketrica.com/fr/article/la-science-fiction-est-un-excellent-moyen-de-bien-se-marrer",
+      "description": "La science-fiction peut-elle être à la fois drôle et lucide sur l’état du monde ? Entretien avec Guillaume Chamanadjian, auteur de fantasy et de science-fiction, autour de son roman Heureux comme jamais (éditions Aux Forges de Vulcain, 2026).",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

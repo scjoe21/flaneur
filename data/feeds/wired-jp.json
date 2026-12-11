@@ -1,61 +1,29 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-06T23:18:21.273272+00:00",
+  "fetchedAt": "2026-12-11T20:22:24.892039+00:00",
   "items": [
     {
-      "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
-      "url": "https://wired.jp/article/sz-future-of-work-pay-transparency/",
-      "description": "職場で給与の額が開示されると困るのは、果たして労働者側なのか、あるいは雇用主なのか──。その数字が本当に意味するものを、歴史的・社会的力学からひもとく。",
-      "date": "Thu, 03 Dec 2026",
+      "title": "次なるイノベーションを生む“出会い”の価値：「WIRED Innovation Awards 2026」授賞式レポート",
+      "url": "https://wired.jp/article/wired-innovation-awards-2026-ceremony-report/",
+      "description": "計20名をイノベーターに選出した「WIRED Innovation Awards 2026」の授賞式が、12月7日に東京都内で開かれた。受賞者たちが未来を問うセッションから交流の場まで、満員の会場には領域を越えた言葉が行き交っていた。",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 25,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
+        "daily": 5,
+        "phil": 5,
         "flaneur": 0,
-        "novelty": 5,
-        "total": 25
-      }
-    },
-    {
-      "title": "1月16日開幕！冬の札幌が「雪の惑星」になる、札幌国際芸術祭2027",
-      "url": "https://wired.jp/article/siaf2027-planetsnow-opening/",
-      "description": "巨大な顔のロボットが人類の過去を語り、アンドロイドが博物館に現れ、雪の広場では光る岩のあいだを歩く──。札幌国際芸術祭2027（SIAF2027）は、札幌を「雪の惑星（PLANET SNOW）」に見立て、街や暮らしを新たな視点で捉え直す。",
-      "date": "Sat, 05 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 18,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 8,
         "novelty": 0,
-        "total": 18
+        "total": 10
       }
     },
     {
-      "title": "「世界の黒人化」とAIの恐怖──アシル・ンベンベと、死すべき星｜テクノロジーの哲学マップから考える〈技術哲学入門〉",
-      "url": "https://wired.jp/article/series-philosophy-of-technology-19/",
-      "description": "AIをめぐる激しい対立は、実は一元論同士の内輪もめだった──抜け出す道は多元論にあるのか、それとも、多元論は理想に過ぎないのか。アフリカの哲学者アシル・ンベンベを手がかりに、多元論に現実を動かす力を探る。",
-      "date": "Sat, 05 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 15
-      }
-    },
-    {
-      "title": "“光”で計算する新世代チップ、AIのエネルギー問題に挑む",
-      "url": "https://wired.jp/article/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "description": "ドイツのQ.ANTは、光の波としての性質を利用する「フォトニックプロセッサー」で、AIのエネルギー消費削減を目指す。光演算技術の研究開発は、日本のNTTなど、世界各国の企業や研究機関で進められている。",
-      "date": "Sat, 05 Dec 2026",
+      "title": "ブータンでひそかに進められていた長寿プロジェクトは、なぜ実現しなかったのか",
+      "url": "https://wired.jp/article/bhutan-secret-longevity-project-fell-apart/",
+      "description": "長寿研究に巨額の資金が流れ込むなか、ヒマラヤの小国ブータンでは、規制緩和と優遇税制を掲げたアンチエイジング治療の開発拠点が構想されていた。実現しなかったものの、専門家は医療の安全を守る規制を回避する動きに懸念を示す。",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -68,10 +36,10 @@
       }
     },
     {
-      "title": "AI映画は芸術として認められるか？ ドバイの賞金100万ドルの映画賞",
-      "url": "https://wired.jp/article/can-dubais-dollar1-million-ai-film-award-help-ai-cinema-be-taken-seriously/",
-      "description": "2027年1月、ドバイで賞金100万ドルの第2回「AI Film Award」が開催される。映画制作の門戸を広げると期待されるAIだが、AIを用いて制作された映画は芸術として評価されるのだろうか。",
-      "date": "Thu, 03 Dec 2026",
+      "title": "AIと労働市場が若者に与える影響：5つの予測",
+      "url": "https://wired.jp/article/sz-how-the-job-market-will-shape-the-next-generation/",
+      "description": "いまや若者の不満は膨らむ一方だ。その状況は、当分改善しそうにない。",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -84,26 +52,58 @@
       }
     },
     {
-      "title": "『ブレードランナー 2099』の未来世界は人間の手でつくられた",
-      "url": "https://wired.jp/article/blade-runner-2099-behind-the-scenes/",
-      "description": "新作ドラマ『ブレードランナー 2099』では、熱気と色彩にあふれる未来都市が描かれる。過去作の美学を受け継ぎながら、生成AIを使わず独自の世界をつくり上げた制作陣に、その舞台裏を訊いた。",
-      "date": "Sat, 05 Dec 2026",
+      "title": "AIに取り憑かれたアメリカで始まる〈ポスト・トランプ〉の狂騒劇──「アメリカン・ドッペルゲンガー」by 池田純一#22",
+      "url": "https://wired.jp/article/american-doppelganger-22/",
+      "description": "不倫スキャンダルでCEOが辞任する。普通の会社ならそれで一件落着だ。しかしNVIDIAは普通の会社ではなかった。大統領は「なぜ」、そして「誰から」彼を守ったのか。答えを探ると、ポスト・トランプを睨む閣僚たちの暗闘が見えてくる。",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 0,
+        "daily": 5,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 5
       }
     },
     {
-      "title": "ニューラリンク、脳インプラントの商用化に向けて前進。米国の開発競争でリード広げる",
-      "url": "https://wired.jp/article/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-      "description": "イーロン・マスク率いるニューラリンクが、埋め込み型ブレイン・コンピューター・インターフェイス（BCI）では米国初となる検証的臨床試験の実施許可を得たと発表した。商用化に向けた重要な節目となる。",
-      "date": "Sun, 06 Dec 2026",
+      "title": "ジェンスン・ファンの騒動と社会へのインパクト：2026年11月に最も読まれた10本のストーリー",
+      "url": "https://wired.jp/article/10-most-read-stories-november-2026/",
+      "description": "2026年11月に「WIRED.jp」で公開した記事のなかから、最も読まれた10本を紹介する。",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "グループチャットという、かけがえのない居場所",
+      "url": "https://wired.jp/article/sz-in-praise-of-my-group-chats/",
+      "description": "古くからの友人たちは、いまでは離れ離れに暮らしている。でも、ぼくたちはスマートフォンの吹き出しのなかに、自分たちだけの小さなコミュニティをつくりあげた。",
+      "date": "Tue, 08 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "DJI Osmo 360 IIレビュー：2代目ならではの進化",
+      "url": "https://wired.jp/article/dji-osmo-360-ii-review/",
+      "description": "DJIの360度カメラとして第2世代となる「Osmo 360 II」。機能を高めながら大容量のストレージを備え、リーズナブルに購入できる点が大きな魅力だ。",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +116,10 @@
       }
     },
     {
-      "title": "ヤンマーがノルウェーの養殖設備大手を約1,000億円で買収。その技術は日本の水産業をどう変える？",
-      "url": "https://wired.jp/article/yanmar-acquires-akva-group-norwegian-aquaculture-technology/",
-      "description": "農業機械大手のヤンマーが、ノルウェーの養殖設備大手のAKVA groupを約1,000億円で傘下に収めた。いけすを海中に沈める養殖手法やAIによる給餌支援などの技術によって、日本の水産業にどんなインパクトをもたらすのか。",
-      "date": "Sun, 06 Dec 2026",
+      "title": "AIの自律的な進化を阻む“怠け癖”、新たなベンチマークで明らかに",
+      "url": "https://wired.jp/article/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "description": "人間の介入なしにAIが自らを改良し続ける「再帰的自己改善」の実現に向け、開発競争が激化している。しかし、新たな検証結果によると、最先端のAIモデルでさえ、自己改善に必要な能力をまだ備えていないようだ。",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +132,10 @@
       }
     },
     {
-      "title": "NVIDIAのジェンスン・フアン、米議会での証言から見えた5つのこと",
-      "url": "https://wired.jp/article/jensen-huangs-story-keeps-changing/",
-      "description": "NVIDIAのジェンスン・フアンCEOが米上院の公聴会に出席した。半導体の中国への不正流出疑惑や取引先の元幹部との私的な関係、国家安全保障におけるNVIDIAの責任など、浮かび上がったポイントを整理する。",
-      "date": "Sun, 06 Dec 2026",
+      "title": "宇宙ニュートリノはどこから来るのか。アイスキューブの研究者に訊く天文学の未来",
+      "url": "https://wired.jp/article/nobel-prize-was-just-the-beginning-origin-of-99-percent-of-cosmic-neutrinos-remains-unknown/",
+      "description": "宇宙ニュートリノの大半はいまだ発生源が不明だ。南極の氷床から太平洋の海底へと広がるニュートリノ観測の最前線と今後の展望を、アイスキューブの国際共同研究チームの代表を務めた物理学者イグナシオ・タボアダに聞いた。",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +148,10 @@
       }
     },
     {
-      "title": "すべての男性に「低テストステロン」検査を──遠隔医療大手Himsの挑戦",
-      "url": "https://wired.jp/article/telehealth-giant-hims-testosterone-therapy/",
-      "description": "米国で規制薬物テストステロンの補充療法提供を開始したHims。ただしそれはアンチエイジングや男らしさを取り戻すためのものではない。",
-      "date": "Sun, 06 Dec 2026",
+      "title": "OpenAIの温室効果ガス排出を巡り、2つの団体が国連に人権侵害を申し立て",
+      "url": "https://wired.jp/article/new-human-rights-complaint-targets-openais-emissions/",
+      "description": "英国とオランダの団体による申し立てには、OpenAIの事業に伴う2030年までの累積排出量がノルウェーとアイルランドの年間排出量の合計を上回るとの試算が盛り込まれている。この試算は控えめなものである可能性がある。",
+      "date": "Thu, 10 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +164,10 @@
       }
     },
     {
-      "title": "閉園した水族館に取り残された2頭のシャチは、いまも救出を待っている",
-      "url": "https://wired.jp/article/frances-last-orcas-are-still-waiting-to-be-rescued/",
-      "description": "フランスで閉園した水族館には、いまも2頭のシャチが取り残されている。移送計画が難航し、施設の老朽化が進むなか、ドローンの操縦者たちが上空から親子の姿を記録し続けている。",
-      "date": "Sat, 05 Dec 2026",
+      "title": "ナンシー・グレース・ローマン宇宙望遠鏡の画像が初公開、広大な宇宙を鮮明かつ高速で捉える実力が見えた",
+      "url": "https://wired.jp/article/nasa-roman-space-telescope-first-images/",
+      "description": "ナンシー・グレース・ローマン宇宙望遠鏡が撮影した7点の画像を、米航空宇宙局（NASA）が初公開した。広視野と高解像度を兼ね備えた実力は、さまざまな天体の姿をかつてないほど鮮明に写し出している。",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,10 +180,10 @@
       }
     },
     {
-      "title": "観想的AIとは何か？ 仏教の智慧でAIに「思いやり」を実装する",
-      "url": "https://wired.jp/article/contemplative-ai-super-alignment/",
-      "description": "仏教の瞑想を手本に、善く振る舞う理由をAIの内側に組み込もうとする「観想的AI（Contemplative AI）」。はたしてそれはスピリチュアルな夢想なのか？ あるいは究極のアライメントなのか？",
-      "date": "Fri, 04 Dec 2026",
+      "title": "曲がって、光って、音を奏でる、イケアの新型スピーカー",
+      "url": "https://wired.jp/article/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "description": "縦にも横にも置ける。そして、光る。イケアの新型Bluetoothスピーカー「KULTURELL」は、20Wの出力と調光可能な小型ライトを備え、思わず見入ってしまうようなデザインに仕上がっている。",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -196,10 +196,10 @@
       }
     },
     {
-      "title": "“世界”を動かした「GTA6」、初日売上37.9億ドルを生んだ熱狂の実像",
-      "url": "https://wired.jp/article/gta6-day-one-sales-economic-impact/",
-      "description": "「グランド・セフト・オート」シリーズとして13年ぶりとなる新作「GTA6」の初日小売売上が、推計で37.9億ドルに達した。ゲーム機の販売数から通信量の記録更新、特別休暇を設ける企業の登場まで、熱狂の経済的な実像を読み解く。",
-      "date": "Fri, 04 Dec 2026",
+      "title": "AIが生成した数学の証明を、AIで人間にも理解しやすくする試み",
+      "url": "https://wired.jp/article/ai-generated-math-problems-humans-fix-it/",
+      "description": "AIが生成した数学論文と、その証明を検証するためのコードとの間に不整合が相次いで見つかっている。こうしたなか、研究者たちは証明を人間にも理解しやすくするためのAIシステム「HumanLean」を開発した。",
+      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -212,10 +212,10 @@
       }
     },
     {
-      "title": "小型スマートフォンは復活する？ 「Enough Phone」の挑戦",
-      "url": "https://wired.jp/article/big-tech-abandoned-the-small-phone-the-enough-phone-wants-to-save-it/",
-      "description": "大手メーカーが小型端末から撤退するなか、5.3インチのスマートフォン「Enough Phone」が発表された。標準のAndroid 17と、スマートフォンの使いすぎを防ぐ独自OSから選べる点が特徴だ。",
-      "date": "Fri, 04 Dec 2026",
+      "title": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ",
+      "url": "https://wired.jp/review/apple-homeview-review/",
+      "description": "アップルは「Apple HomeView」でようやくスマートディスプレイ市場に参入した。スマートホーム機器の操作や通話には便利だが、後発の製品だけに、Siriの性能や対応機器の少なさには物足りなさを感じる。",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -228,10 +228,10 @@
       }
     },
     {
-      "title": "アマゾンの新AIモデル「Ergo」、オープンウェイトで中国勢に挑む",
-      "url": "https://wired.jp/article/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "description": "アマゾンが、高いコーディング能力と低い利用コストを強みとするオープンウェイトAIモデル「Ergo」を公開した。中国勢に匹敵する性能を備えるといい、OpenAIやAnthropicのクローズドモデルに代わる選択肢となる。",
-      "date": "Fri, 04 Dec 2026",
+      "title": "藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-1",
+      "url": "https://wired.jp/article/taiyo-fujii-okubo-seven-9/",
+      "description": "自宅にダンプを突っ込まれたセブンは、黒幕・三ツ環を追って美海とバンコクへ飛ぶ。初の海外で通信すらままならないふたりを迎えたのは、アニメ仕込みの日本語を操る韓国人ウンと、大熊の旧友・丸野。近未来クライム小説、新章開幕！",
+      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

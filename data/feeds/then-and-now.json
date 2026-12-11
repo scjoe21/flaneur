@@ -1,8 +1,24 @@
 {
   "sourceId": "then-and-now",
   "sourceName": "Then & Now",
-  "fetchedAt": "2026-12-06T23:18:01.424028+00:00",
+  "fetchedAt": "2026-12-11T20:22:02.037233+00:00",
   "items": [
+    {
+      "title": "Why Nietzsche matters...",
+      "url": "https://www.youtube.com/watch?v=e48Os-5Gd68",
+      "description": "Watch Nietzsche: A Complete Guide to Greatness, ad-free and early, on Patreon now! Along with some bonus videos on Schopenhauer and Nietzsche, and MORE:\nhttps://www.patreon.com/thenandnow/posts/nietzsche-guide-177024504",
+      "date": "2026-12-09",
+      "thumbnail": "https://i2.ytimg.com/vi/e48Os-5Gd68/hqdefault.jpg",
+      "videoId": "e48Os-5Gd68",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
     {
       "title": "Why Fascism Self-Destructs",
       "url": "https://www.youtube.com/watch?v=vOlBOP5kUOw",
@@ -74,22 +90,6 @@
       "date": "2026-10-12",
       "thumbnail": "https://i2.ytimg.com/vi/ad4YVtZP7dc/hqdefault.jpg",
       "videoId": "ad4YVtZP7dc",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "The New Age of Remote War",
-      "url": "https://www.youtube.com/watch?v=4fs9deveV1g",
-      "description": "",
-      "date": "2026-04-06",
-      "thumbnail": "https://i1.ytimg.com/vi/4fs9deveV1g/hqdefault.jpg",
-      "videoId": "4fs9deveV1g",
       "priority": 10,
       "scoreDetail": {
         "daily": 10,

@@ -1,7 +1,7 @@
 {
   "sourceId": "hedgehog-review",
   "sourceName": "The Hedgehog Review",
-  "fetchedAt": "2026-12-06T23:18:16.479423+00:00",
+  "fetchedAt": "2026-12-11T20:22:14.943441+00:00",
   "items": [
     {
       "title": "The Digital Hive and the End of a Common World",
@@ -36,6 +36,22 @@
       }
     },
     {
+      "title": "Captain Picard Versus the Roddenberry Creed",
+      "url": "https://hedgehogreview.com/web-features/thr/posts/captain-picard-versus-the-roddenberry-creed",
+      "description": "The Roddenberry Doctrine of Human Improvement was a constant thorn in the flesh of producers until his death in 1991.",
+      "date": "Wed, 09 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "A Frog, Water, and Refracted Light",
       "url": "https://hedgehogreview.com/web-features/thr/posts/a-frog-water-and-refracted-light",
       "description": "We invent Kermit the moment “he” doubts his own possible existence.",
@@ -56,22 +72,6 @@
       "url": "https://hedgehogreview.com/web-features/thr/posts/alignment-problems",
       "description": "What does one do at a Pro-Human Assembly?",
       "date": "Wed, 14 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Do Insects Matter More than People?",
-      "url": "https://hedgehogreview.com/web-features/thr/posts/do-insects-matter-more-than-people",
-      "description": "On insects and philosophy.",
-      "date": "Thu, 01 Oct 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
