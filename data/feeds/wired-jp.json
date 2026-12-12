@@ -1,21 +1,21 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-11T20:22:24.892039+00:00",
+  "fetchedAt": "2026-12-12T07:37:43.210592+00:00",
   "items": [
     {
-      "title": "次なるイノベーションを生む“出会い”の価値：「WIRED Innovation Awards 2026」授賞式レポート",
-      "url": "https://wired.jp/article/wired-innovation-awards-2026-ceremony-report/",
-      "description": "計20名をイノベーターに選出した「WIRED Innovation Awards 2026」の授賞式が、12月7日に東京都内で開かれた。受賞者たちが未来を問うセッションから交流の場まで、満員の会場には領域を越えた言葉が行き交っていた。",
-      "date": "Tue, 08 Dec 2026",
+      "title": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい",
+      "url": "https://wired.jp/article/sz-i-gave-an-ai-death-clock-my-blood/",
+      "description": "「Death Clock」は、あなたがいつ死ぬかを予測し、地球上での時間を延ばす手助けをすると約束する。1カ月使ってみて、わたしはそれにむしろ生命力を吸い取られているような気がした。",
+      "date": "Fri, 11 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,
       "scoreDetail": {
         "daily": 5,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
-        "novelty": 0,
+        "novelty": 5,
         "total": 10
       }
     },
@@ -97,6 +97,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "宇宙最古の「リトル・レッド・ドット」候補が見つかる。その正体はいまだ謎",
+      "url": "https://wired.jp/article/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+      "description": "東京大学の研究者が主導する国際研究チームが、初期宇宙の謎の赤い光点「リトル・レッド・ドット」の候補天体として、これまでで最も古いものを特定した。超大質量ブラックホールの起源を解き明かす手がかりになるかもしれない。",
+      "date": "Sat, 12 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -215,22 +231,6 @@
       "title": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ",
       "url": "https://wired.jp/review/apple-homeview-review/",
       "description": "アップルは「Apple HomeView」でようやくスマートディスプレイ市場に参入した。スマートホーム機器の操作や通話には便利だが、後発の製品だけに、Siriの性能や対応機器の少なさには物足りなさを感じる。",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-1",
-      "url": "https://wired.jp/article/taiyo-fujii-okubo-seven-9/",
-      "description": "自宅にダンプを突っ込まれたセブンは、黒幕・三ツ環を追って美海とバンコクへ飛ぶ。初の海外で通信すらままならないふたりを迎えたのは、アニメ仕込みの日本語を操る韓国人ウンと、大熊の旧友・丸野。近未来クライム小説、新章開幕！",
       "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",

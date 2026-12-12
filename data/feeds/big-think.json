@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-11T20:22:04.639319+00:00",
+  "fetchedAt": "2026-12-12T07:37:14.198486+00:00",
   "items": [
     {
       "title": "99% of your mind is busy – let the sublime break it open",
@@ -84,22 +84,6 @@
       }
     },
     {
-      "title": "Treating rare diseases is a funding problem, not a science problem",
-      "url": "https://bigthink.com/sponsored/treating-rare-diseases-is-a-funding-problem-not-a-science-problem/",
-      "description": "Scientists now find disease-causing genes almost daily, and new tools like gene therapy can target many rare diseases at their source. Yet the number of new drugs approved each year has barely changed. Neil Kumar, founder and CEO of BridgeBio, says the main reason is funding. \n Pharma’s business model rewards billion-dollar drugs, so treatments for smaller patient populations often never get made. Kumar built BridgeBio to change that. Each drug program runs as its own focused company, supported ",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/Bio-Bridge-Marquee-2-Web.png?quality=80&w=640",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 24
-      }
-    },
-    {
       "title": "What the great age of storytelling teaches us about reading for pleasure",
       "url": "https://bigthink.com/books/the-great-age-of-storytelling/",
       "description": "England’s Victorian era gave birth to some of the most famous novels ever written, from Charles Dickens’  Great Expectations  (1861) to Emily Brontë’s  Wuthering Heights  (1847). It was an exciting time for readers, but the poet and literary critic Andrew Lang did not share in that excitement. As  Michael Dirda  writes in his new book  The Great Age of Storytelling , Lang thought the fiction of his day had become oversaturated with “stories centered on ‘shabby love, and cheap remorses, and commo",
@@ -145,6 +129,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Listen — Direct detection dark matter searches",
+      "url": "https://bigthink.com/starts-with-a-bang/listen-direct-detection-dark-matter-searches/",
+      "description": "Astrophysically, the evidence in support of dark matter in our Universe is overwhelming, coming from an extraordinary suite of independent lines of evidence. But as far as the nature of dark matter goes, we have only a whole smorgasbord of theories, plus indirect observational evidence, to guide us. The true dream, when it comes to uncovering the nature of dark matter, is to find a way to detect at least one of the potential particles that make up this unseen source of mass in our Universe. For ",
+      "date": "Sat, 12 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/LZ-inner-photomultiplier.jpg?quality=85&w=640",
+      "videoId": "",
+      "priority": 9,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
       }
     },
     {

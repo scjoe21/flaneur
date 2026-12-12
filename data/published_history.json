@@ -1,284 +1,6 @@
 {
   "weeks": [
     {
-      "week": "2026-W25",
-      "tags": [
-        "과잉관광",
-        "나쁜믿음",
-        "사르트르",
-        "정상성",
-        "의료화",
-        "캉길렘",
-        "놀이철학",
-        "게임화",
-        "호모루덴스",
-        "분노의시대",
-        "튀모스",
-        "슬로터다이크",
-        "위험사회",
-        "울리히베크",
-        "귄터안더스",
-        "투사와자기인식",
-        "포이어바흐",
-        "세속화의철학",
-        "희생의철학",
-        "바타유",
-        "삶의강도",
-        "액체근대",
-        "바우만",
-        "불확실성",
-        "자기인식",
-        "마음의깊이",
-        "소크라테스",
-        "촉각의금기",
-        "예술제도",
-        "참여미학",
-        "가정철학",
-        "오이코스",
-        "돌봄과공동체",
-        "숭고",
-        "등반철학",
-        "한계의경험",
-        "돌봄의불확실성",
-        "위니콧",
-        "국가와가족",
-        "소유와존재",
-        "프롬",
-        "패션정체성",
-        "측정의윤리",
-        "정의론",
-        "교육불평등"
-      ],
-      "articles": [
-        {
-          "title": "우리는 모두 과잉관광객이다",
-          "summary": "여행지에서 나는 구경꾼인가, 아니면 그 장소를 소비하는 포식자인가?",
-          "philosopher": "사르트르 (Jean-Paul Sartre)",
-          "philosophers": [
-            "사르트르 (Jean-Paul Sartre)"
-          ],
-          "tags": [
-            "과잉관광",
-            "나쁜믿음",
-            "사르트르"
-          ],
-          "sourceUrl": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/on-est-tous-des-surtouristes-voyager-autrement-grace-a-sartre-9602729",
-          "originalTitle": "On est tous des surtouristes : voyager autrement grâce à Sartre"
-        },
-        {
-          "title": "정상과 비정상은 누가 정하는가",
-          "summary": "진단서 한 장이 삶을 '환자'로 만드는 순간, 그 경계는 어디서 오는가?",
-          "philosopher": "캉길렘 (Georges Canguilhem)",
-          "philosophers": [
-            "캉길렘 (Georges Canguilhem)"
-          ],
-          "tags": [
-            "정상성",
-            "의료화",
-            "캉길렘"
-          ],
-          "sourceUrl": "https://www.radiofrance.fr",
-          "originalTitle": "\"Le Normal et le Pathologique\" de Georges Canguilhem par le philosophe Thierry Hoquet"
-        },
-        {
-          "title": "우리는 왜 점점 더 많이 노는가",
-          "summary": "놀이가 의무가 된 시대, 즐거움을 강요받는 역설을 철학은 어떻게 보는가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "놀이철학",
-            "게임화",
-            "호모루덴스"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/pourquoi-jouons-nous-et-de-plus-en-plus",
-          "originalTitle": "Pourquoi jouons-nous (et de plus en plus) ?"
-        },
-        {
-          "title": "우리는 왜 점점 더 화가 나는가",
-          "summary": "지하철에서, 도로 위에서, 댓글창에서—분노의 역치는 왜 이토록 낮아졌을까",
-          "philosopher": "슬로터다이크 (Peter Sloterdijk)",
-          "philosophers": [
-            "슬로터다이크 (Peter Sloterdijk)"
-          ],
-          "tags": [
-            "분노의시대",
-            "튀모스",
-            "슬로터다이크"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=LgEIam0yiy0",
-          "originalTitle": "Warum wir immer wütender werden I NANO"
-        },
-        {
-          "title": "잊은 위험은 사라지지 않는다",
-          "summary": "체르노빌에서 40년, 보이지 않는 위험과 함께 사는 법",
-          "philosopher": "귄터 안더스 (Gunther Anders)",
-          "philosophers": [
-            "귄터 안더스 (Gunther Anders)"
-          ],
-          "tags": [
-            "위험사회",
-            "울리히베크",
-            "귄터안더스"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=Q5_fiUuo_mQ",
-          "originalTitle": "40 Jahre nach dem GAU: Warum Tschernobyl wieder zur Gefahr wird | NANO"
-        },
-        {
-          "title": "신을 지운 자리: 포이어바흐의 인간학",
-          "summary": "신을 부정한 것이 아니라, 신 안에서 인간 자신을 발견한 철학자의 급진적 전환",
-          "philosopher": "헤겔 (Hegel)",
-          "philosophers": [
-            "헤겔 (Hegel)",
-            "마르크스 (Karl Marx)"
-          ],
-          "tags": [
-            "투사와자기인식",
-            "포이어바흐",
-            "세속화의철학"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/philosophische-orte-wie-ludwig-feuerbach-auf-einem-schloss-gott-abschaffte-100.html",
-          "originalTitle": "Philosophische Orte: Wie Ludwig Feuerbach auf einem Schloss Gott abschaffte"
-        },
-        {
-          "title": "희생 없이 행복이 가능한가",
-          "summary": "오래 살려는 집착이 오히려 진짜 삶을 망치고 있다면?",
-          "philosopher": "헤겔 (Hegel)",
-          "philosophers": [
-            "헤겔 (Hegel)"
-          ],
-          "tags": [
-            "희생의철학",
-            "바타유",
-            "삶의강도"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=B5NLdmSiI0Y",
-          "originalTitle": "L'Ossessione di NON MORIRE ti sta Distruggendo la Vita: il valore del Sacrificio"
-        },
-        {
-          "title": "영원할 줄 알았던 세계가 흔들릴 때",
-          "summary": "평화와 풍요가 당연하다는 믿음이 무너지면 우리는 어떻게 살아가는가",
-          "philosopher": "지그문트 바우만 (Zygmunt Bauman)",
-          "philosophers": [
-            "지그문트 바우만 (Zygmunt Bauman)"
-          ],
-          "tags": [
-            "액체근대",
-            "바우만",
-            "불확실성"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=Ppm1LchvyBw",
-          "originalTitle": "La fine dell'illusione europea: come funziona davvero il mondo | Cogitata con Federico Rampini"
-        },
-        {
-          "title": "나는 정말 나를 알고 있을까",
-          "summary": "왜 그랬는지 나도 모르는 순간들—마음은 늘 나보다 깊다",
-          "philosopher": "소크라테스 (Socrates)",
-          "philosophers": [
-            "소크라테스 (Socrates)"
-          ],
-          "tags": [
-            "자기인식",
-            "마음의깊이",
-            "소크라테스"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=003nJAKJwIg",
-          "originalTitle": "Dal Pantha Rei all'Intelligenza Artificiale: come la Filosofia ha scoperto l'Inconscio 3000 anni fa"
-        },
-        {
-          "title": "미술관에서 그림을 밟아도 될까",
-          "summary": "예술 작품 앞에서 우리가 느끼는 금기는 어디서 오는 걸까?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "촉각의금기",
-            "예술제도",
-            "참여미학"
-          ],
-          "sourceUrl": "https://aeon.co/videos/when-artworks-dare-audiences-to-break-a-cardinal-museum-rule",
-          "originalTitle": "Don’t touch the art"
-        },
-        {
-          "title": "집은 철학의 대상이 될 수 있는가",
-          "summary": "가정이라는 공간을 단순한 사생활로 보는 시선, 과연 정당한가?",
-          "philosopher": "플라톤 (Plato)",
-          "philosophers": [
-            "플라톤 (Plato)",
-            "아리스토텔레스 (Aristotle)"
-          ],
-          "tags": [
-            "가정철학",
-            "오이코스",
-            "돌봄과공동체"
-          ],
-          "sourceUrl": "https://aeon.co/essays/what-ancient-philosophy-really-thought-about-domestic-life",
-          "originalTitle": "A philosophy of home"
-        },
-        {
-          "title": "왜 어떤 사람들은 산을 오르는가",
-          "summary": "정상에 아무것도 없다는 걸 알면서도 오르는 사람들의 철학",
-          "philosopher": "칸트 (Immanuel Kant)",
-          "philosophers": [
-            "칸트 (Immanuel Kant)"
-          ],
-          "tags": [
-            "숭고",
-            "등반철학",
-            "한계의경험"
-          ],
-          "sourceUrl": "https://philosophynow.org/issues/174/Whats_the_Value_of_Mountaineering",
-          "originalTitle": "What’s the Value of Mountaineering?"
-        },
-        {
-          "title": "부모는 정말 아이를 위해 최선을 아는가",
-          "summary": "전문가도 국가도 실패한 육아 실험, 그 안에서 드러나는 돌봄의 역설",
-          "philosopher": "루소 (Jean-Jacques Rousseau)",
-          "philosophers": [
-            "루소 (Jean-Jacques Rousseau)"
-          ],
-          "tags": [
-            "돌봄의불확실성",
-            "위니콧",
-            "국가와가족"
-          ],
-          "sourceUrl": "https://bigthink.com/mini-philosophy/experiments-in-parenting/",
-          "originalTitle": "Do parents know best? 3 experiments that tried to replace moms and dads"
-        },
-        {
-          "title": "옷을 소유하지 않는 여성들",
-          "summary": "옷장을 비우는 사람들이 발견한 것, 소유와 자아의 오래된 등식이 흔들린다",
-          "philosopher": "에리히 프롬 (Erich Fromm)",
-          "philosophers": [
-            "에리히 프롬 (Erich Fromm)",
-            "짐멜 (Georg Simmel)"
-          ],
-          "tags": [
-            "소유와존재",
-            "프롬",
-            "패션정체성"
-          ],
-          "sourceUrl": "https://www.theatlantic.com/ideas/2026/06/clothing-rental-sustainability-nuuly-shopping/687526/?utm_source=feed",
-          "originalTitle": "The Women Who Don’t Own Clothes"
-        },
-        {
-          "title": "표준화 시험은 왜 다시 돌아오는가",
-          "summary": "공정함을 폐기했더니 더 불공정해진 역설, 측정의 윤리를 다시 묻다",
-          "philosopher": "플라톤 (Plato)",
-          "philosophers": [
-            "플라톤 (Plato)",
-            "이반 일리치 (Ivan Illich)",
-            "존 롤스 (John Rawls)"
-          ],
-          "tags": [
-            "측정의윤리",
-            "정의론",
-            "교육불평등"
-          ],
-          "sourceUrl": "https://www.theatlantic.com/ideas/2026/06/standardized-testing-math-gaps/687481/?utm_source=feed",
-          "originalTitle": "Actually, the SAT Was Necessary After All"
-        }
-      ]
-    },
-    {
       "week": "2026-W26",
       "tags": [
         "우울증",
@@ -7283,6 +7005,281 @@
           ],
           "sourceUrl": "https://keisobiblio.com/2026/12/02/hasebeyasuo51/",
           "originalTitle": "憲法学の散歩道第51回　暴力は司法を支え、梯子を外す"
+        }
+      ]
+    },
+    {
+      "week": "2026-W51",
+      "tags": [
+        "소비주의",
+        "행복의 역설",
+        "존재방식",
+        "미완성",
+        "완성의 강박",
+        "삶의 태도",
+        "비움",
+        "도가철학",
+        "명상의역설",
+        "제도 밖 지식",
+        "독립 학자",
+        "사유의 조건",
+        "디지털 인권",
+        "감시 기술",
+        "정신적 자기결정",
+        "착의 인지",
+        "신체와 정체성",
+        "복장의 사회학",
+        "노동",
+        "비물질노동",
+        "자본주의",
+        "지식",
+        "돌봄",
+        "저항",
+        "인정",
+        "제도",
+        "수학적 진리",
+        "앎의 한계",
+        "의존",
+        "인정 욕구",
+        "의미",
+        "자아",
+        "무아",
+        "도덕적 책임",
+        "불교 철학",
+        "유토피아",
+        "복수성",
+        "인간조건",
+        "반대 의견",
+        "도덕적 용기",
+        "침묵과 공모",
+        "지적부채",
+        "AI와사유",
+        "복잡성",
+        "공동체",
+        "디지털 관계",
+        "감정의 구조",
+        "고독",
+        "근대성",
+        "죽음",
+        "디지털 건강",
+        "유한성"
+      ],
+      "articles": [
+        {
+          "title": "휘게는 왜 상품이 되었는가",
+          "summary": "덴마크의 소박한 행복 철학이 세계적 마케팅 언어로 탈바꿈할 때 무엇이 사라지는가",
+          "philosopher": "앙드레 콩트스퐁빌 (André Comte-Sponville)",
+          "tags": [
+            "소비주의",
+            "행복의 역설",
+            "존재방식"
+          ],
+          "sourceUrl": "https://theconversation.com/le-hygge-danois-dune-conception-de-la-vie-bonne-a-un-marketing-du-bonheur-mondialise-296721",
+          "originalTitle": "Le « hygge » danois, d’une conception de la vie bonne à un marketing du bonheur mondialisé"
+        },
+        {
+          "title": "끝내지 않을 용기",
+          "summary": "완성이라는 강박을 내려놓을 때, 우리는 비로소 삶과 일에 다가설 수 있다",
+          "philosopher": "",
+          "tags": [
+            "미완성",
+            "완성의 강박",
+            "삶의 태도"
+          ],
+          "sourceUrl": "https://usbeketrica.com/fr/article/il-faut-accepter-que-rien-ne-soit-jamais-tout-a-fait-termine",
+          "originalTitle": "« Il faut accepter que rien ne soit jamais tout à fait terminé »"
+        },
+        {
+          "title": "아무 생각도 하지 않는다는 것의 역설",
+          "summary": "머릿속을 비우려 할수록 더 복잡해지는 이유, 도가 철학이 말하는 '비움'의 진짜 의미",
+          "philosopher": "로맹 그라지아니 (Romain Graziani)",
+          "tags": [
+            "비움",
+            "도가철학",
+            "명상의역설"
+          ],
+          "sourceUrl": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/peut-on-ne-penser-a-rien-discours-chinois-de-la-non-methode-7265634",
+          "originalTitle": "Peut-on ne penser à rien ? Discours chinois de la non-méthode"
+        },
+        {
+          "title": "아마추어 학자의 시대는 끝났는가",
+          "summary": "제도 밖에서 홀로 지식을 쌓은 사람들, 그 고독한 사유의 가치는 사라진 것일까",
+          "philosopher": "아르투르 쇼펜하우어 (Arthur Schopenhauer)",
+          "tags": [
+            "제도 밖 지식",
+            "독립 학자",
+            "사유의 조건"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/jenseits-der-futternaepfe-stolz-und-scheitern-des-privatgelehrten-100.html",
+          "originalTitle": "Jenseits der Futternäpfe: Stolz und Scheitern des Privatgelehrten"
+        },
+        {
+          "title": "인권은 어떻게 새로 태어나는가",
+          "summary": "감시 소프트웨어와 실명제—예전엔 없던 권리가 왜 지금 가장 뜨거운 문제가 됐는가",
+          "philosopher": "토마스 메칭거 (Thomas Metzinger)",
+          "tags": [
+            "디지털 인권",
+            "감시 기술",
+            "정신적 자기결정"
+          ],
+          "sourceUrl": "https://www.swr.de/swrkultur/wissen/wie-sich-menschenrechte-veraendern-100.html",
+          "originalTitle": "Wie sich Menschenrechte verändern"
+        },
+        {
+          "title": "옷은 왜 나를 다르게 만드는가",
+          "summary": "정장을 입으면 유능해지고 가죽 재킷을 입으면 반항적이 된다—옷은 정말 나를 바꾸는가?",
+          "philosopher": "에르빈 슈트라우스 (Erwin Straus)",
+          "tags": [
+            "착의 인지",
+            "신체와 정체성",
+            "복장의 사회학"
+          ],
+          "sourceUrl": "https://www.swr.de/swrkultur/wissen/style-status-selbstbild-wie-kleidung-unsere-identitaet-praegt-100.html",
+          "originalTitle": "Style, Status, Selbstbild – Wie Kleidung unsere Identität prägt"
+        },
+        {
+          "title": "도요타가 바꾼 것: 말하는 노동자의 탄생",
+          "summary": "공장 노동자에게 '의견을 내라'고 했을 때, 자본주의는 무엇을 얻었는가",
+          "philosopher": "마우리치오 라자라토 (Maurizio Lazzarato)",
+          "tags": [
+            "노동",
+            "비물질노동",
+            "자본주의"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/societa/toyotismo-albori-semiocapitale/",
+          "originalTitle": "Il toyotismo: agli albori del semiocapitale"
+        },
+        {
+          "title": "로자 룩셈부르크의 식물 채집과 앎의 방식",
+          "summary": "감옥에서 꽃을 모은 혁명가—그 행위가 말하는 지식과 돌봄의 다른 언어",
+          "philosopher": "로자 룩셈부르크 (Rosa Luxemburg)",
+          "tags": [
+            "지식",
+            "돌봄",
+            "저항"
+          ],
+          "sourceUrl": "https://www.leparoleelecose.it/lerbario-ritrovato-di-rosa-luxemburg/",
+          "originalTitle": "L’erbario ritrovato di Rosa Luxemburg"
+        },
+        {
+          "title": "수학의 순수성을 거부한 천재",
+          "summary": "필즈상을 거부한 수학자의 침묵은 무엇을 말하는가?",
+          "philosopher": "그리고리 페렐만 (Grigori Perelman)",
+          "tags": [
+            "인정",
+            "제도",
+            "수학적 진리"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/scienze/matematico-riluttante/",
+          "originalTitle": "Il matematico riluttante"
+        },
+        {
+          "title": "돌봄의 역설: 모른다는 것을 아는 법",
+          "summary": "돌볼수록 더 모르게 되는 역설, 그 안에 진짜 돌봄의 비밀이 있다",
+          "philosopher": "",
+          "tags": [
+            "돌봄",
+            "앎의 한계",
+            "의존"
+          ],
+          "sourceUrl": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+          "originalTitle": "What an ancient Chinese parable tells us about caring well"
+        },
+        {
+          "title": "중요한 존재가 되고 싶다는 욕망",
+          "summary": "우리가 인정받고 싶어 하는 이유, 그것은 허영인가 존재의 조건인가",
+          "philosopher": "레베카 뉴버거 골드스타인 (Rebecca Newberger Goldstein)",
+          "tags": [
+            "인정 욕구",
+            "의미",
+            "자아"
+          ],
+          "sourceUrl": "https://philosophybites.libsyn.com/rebecca-newberger-goldstein-on-mattering",
+          "originalTitle": "Rebecca Newberger Goldstein on Mattering"
+        },
+        {
+          "title": "자아 없이 책임질 수 있는가",
+          "summary": "불교 철학은 '나'가 없다고 말한다—그렇다면 도덕적 책임은 누가 지는가?",
+          "philosopher": "모니마 차드하 (Monima Chadha)",
+          "tags": [
+            "무아",
+            "도덕적 책임",
+            "불교 철학"
+          ],
+          "sourceUrl": "https://philosophybites.libsyn.com/monima-chadha-on-responsibility-without-selves",
+          "originalTitle": "Monima Chadha on Responsibility Without Selves"
+        },
+        {
+          "title": "유토피아가 인간을 지루하게 만들 때",
+          "summary": "완벽한 미래를 꿈꾸다 결함 있는 인간을 잃어버린 SF의 역설",
+          "philosopher": "한나 아렌트 (Hannah Arendt)",
+          "tags": [
+            "유토피아",
+            "복수성",
+            "인간조건"
+          ],
+          "sourceUrl": "https://hedgehogreview.com/web-features/thr/posts/captain-picard-versus-the-roddenberry-creed",
+          "originalTitle": "Captain Picard Versus the Roddenberry Creed"
+        },
+        {
+          "title": "반대자와 순교자 사이, 어디에 설 것인가",
+          "summary": "침묵하지 않을 때 치러야 할 대가—반대 의견은 왜 용기의 문제인가?",
+          "philosopher": "블라디미르 얀켈레비치 (Vladimir Jankélévitch)",
+          "tags": [
+            "반대 의견",
+            "도덕적 용기",
+            "침묵과 공모"
+          ],
+          "sourceUrl": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+          "originalTitle": "On Dissenters and Martyrs"
+        },
+        {
+          "title": "AI에게 생각을 맡길 때 우리는 무엇을 잃는가",
+          "summary": "AI가 답을 내놓을수록 우리의 사유 근육은 조용히 퇴화하고 있다",
+          "philosopher": "에드가 모랭 (Edgar Morin)",
+          "tags": [
+            "지적부채",
+            "AI와사유",
+            "복잡성"
+          ],
+          "sourceUrl": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+          "originalTitle": "Intellectual Debt After Generative AI"
+        },
+        {
+          "title": "그룹 채팅이라는 작은 세계",
+          "summary": "흩어진 친구들이 스마트폰 말풍선 안에 만든 공동체, 그것은 무엇을 대신하는가?",
+          "philosopher": "레이먼드 윌리엄스 (Raymond Williams)",
+          "tags": [
+            "공동체",
+            "디지털 관계",
+            "감정의 구조"
+          ],
+          "sourceUrl": "https://wired.jp/article/sz-in-praise-of-my-group-chats/",
+          "originalTitle": "グループチャットという、かけがえのない居場所"
+        },
+        {
+          "title": "커뮤니티는 우리를 행복하게 하는가",
+          "summary": "자유로워졌는데 왜 더 외로운가—공동체의 역설을 다시 묻다",
+          "philosopher": "페르디난트 퇴니에스 (Ferdinand Tönnies)",
+          "tags": [
+            "공동체",
+            "고독",
+            "근대성"
+          ],
+          "sourceUrl": "https://www.webchikuma.com/n/nf4c81c117222",
+          "originalTitle": "コミュニティで人は幸せになれるのか"
+        },
+        {
+          "title": "AI가 내 죽음을 예측한다면",
+          "summary": "앱이 알려준 사망일 앞에서, 우리는 어떻게 살아야 하는가?",
+          "philosopher": "블레즈 파스칼 (Blaise Pascal)",
+          "tags": [
+            "죽음",
+            "디지털 건강",
+            "유한성"
+          ],
+          "sourceUrl": "https://wired.jp/article/sz-i-gave-an-ai-death-clock-my-blood/",
+          "originalTitle": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい"
         }
       ]
     }
