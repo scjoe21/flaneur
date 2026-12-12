@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-12T07:37:43.210592+00:00",
+  "fetchedAt": "2026-12-12T09:54:09.965333+00:00",
   "items": [
     {
       "title": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい",
@@ -84,19 +84,35 @@
       }
     },
     {
-      "title": "グループチャットという、かけがえのない居場所",
-      "url": "https://wired.jp/article/sz-in-praise-of-my-group-chats/",
-      "description": "古くからの友人たちは、いまでは離れ離れに暮らしている。でも、ぼくたちはスマートフォンの吹き出しのなかに、自分たちだけの小さなコミュニティをつくりあげた。",
-      "date": "Tue, 08 Dec 2026",
+      "title": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること",
+      "url": "https://wired.jp/article/pretraining-data-can-shape-ai-misalignment/",
+      "description": "推論を読まれないよう、“独自の言語”に切り替える──。Anthropicの社内限定AIが訓練の途中段階でそう宣言し、判読困難な文字列を出力した。こうした振る舞いは、AIの学習と安全性について何を物語っているのか。",
+      "date": "Sat, 12 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "『デューン 砂の惑星PART3』レビュー：圧倒的な映像美とともにたどり着いた、英雄なき結末",
+      "url": "https://wired.jp/article/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
+      "description": "ドゥニ・ヴィルヌーヴ監督による『デューン』最終章は、唯一無二の世界観と息をのむような映像表現で観る者を魅了する。しかし、その世界に生きる人々の葛藤や、物語が内包するテーマをさらに掘り下げてほしかった。",
+      "date": "Sat, 12 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://wired.jp/article/ai-generated-math-problems-humans-fix-it/",
       "description": "AIが生成した数学論文と、その証明を検証するためのコードとの間に不整合が相次いで見つかっている。こうしたなか、研究者たちは証明を人間にも理解しやすくするためのAIシステム「HumanLean」を開発した。",
       "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ",
-      "url": "https://wired.jp/review/apple-homeview-review/",
-      "description": "アップルは「Apple HomeView」でようやくスマートディスプレイ市場に参入した。スマートホーム機器の操作や通話には便利だが、後発の製品だけに、Siriの性能や対応機器の少なさには物足りなさを感じる。",
-      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
