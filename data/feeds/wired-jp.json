@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-12T09:54:09.965333+00:00",
+  "fetchedAt": "2026-12-13T06:30:11.785002+00:00",
   "items": [
     {
       "title": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 10
+      }
+    },
+    {
+      "title": "AI生成フード画像の独特な醜悪さ",
+      "url": "https://wired.jp/article/sz-the-unique-horrors-of-ai-food-slop/",
+      "description": "飲食店が生成AIを使ってメニューや宣伝素材をつくると、なぜあれほどまでに不気味に感じられるのだろうか？",
+      "date": "Sat, 12 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -81,6 +97,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "クマムシの驚異的な乾燥耐性、その謎の解明に一歩近づいた",
+      "url": "https://wired.jp/article/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "description": "極端な温度や放射線に耐え、宇宙の真空状態でも生き延びたことがあるクマムシ。新たな研究により、水分を失う前から極度の乾燥に適応した細胞構造を備えていることが明らかになった。",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -199,38 +231,6 @@
       "title": "ナンシー・グレース・ローマン宇宙望遠鏡の画像が初公開、広大な宇宙を鮮明かつ高速で捉える実力が見えた",
       "url": "https://wired.jp/article/nasa-roman-space-telescope-first-images/",
       "description": "ナンシー・グレース・ローマン宇宙望遠鏡が撮影した7点の画像を、米航空宇宙局（NASA）が初公開した。広視野と高解像度を兼ね備えた実力は、さまざまな天体の姿をかつてないほど鮮明に写し出している。",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "曲がって、光って、音を奏でる、イケアの新型スピーカー",
-      "url": "https://wired.jp/article/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
-      "description": "縦にも横にも置ける。そして、光る。イケアの新型Bluetoothスピーカー「KULTURELL」は、20Wの出力と調光可能な小型ライトを備え、思わず見入ってしまうようなデザインに仕上がっている。",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AIが生成した数学の証明を、AIで人間にも理解しやすくする試み",
-      "url": "https://wired.jp/article/ai-generated-math-problems-humans-fix-it/",
-      "description": "AIが生成した数学論文と、その証明を検証するためのコードとの間に不整合が相次いで見つかっている。こうしたなか、研究者たちは証明を人間にも理解しやすくするためのAIシステム「HumanLean」を開発した。",
       "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",

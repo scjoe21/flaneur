@@ -1,7 +1,7 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-12T09:53:32.231948+00:00",
+  "fetchedAt": "2026-12-13T06:29:30.582641+00:00",
   "items": [
     {
       "title": "Peut-on ne penser à rien ? Discours chinois de la non-méthode",
@@ -116,6 +116,22 @@
       }
     },
     {
+      "title": "Thoreau au pouvoir : revenons à l'essentiel !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/thoreau-au-pouvoir-peut-on-gouverner-autrement-2184159",
+      "description": "durée : 00:58:40  - Les Philosophes au pouvoir - par : Laurence Devillairs - Thoreau, penseur de la liberté, de la désobéissance civile et d’une vie en harmonie avec la nature, peut-il encore nous aider à repenser le pouvoir, la démocratie et notre manière de vivre ensemble ?  - équipe : Thierry Beauchamp, Souad Boukhorssa \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Sat, 12 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 20
+      }
+    },
+    {
       "title": "Le temps du fantastique 3/3 : Comment peut-on être kafkaïen ?",
       "url": "https://www.radiofrance.fr",
       "description": "durée : 00:04:07  - Le Pourquoi du comment : philo - par : Frédéric Worms - Un monde kafkaïen, c'est un monde où l'on se perd dans des dédales administratifs, comme dans \"Le Procès\" ou comme dans \"Le château\". Mais e terme de kafkaïen devrait aller aujourd'hui beaucoup plus loin encore \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
@@ -174,22 +190,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 3 : Gourmandise, luxure, avarice… Aimez, mais mieux !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-3-gourmandise-luxure-avarice-aimez-mais-mieux-5503427",
-      "description": "durée : 00:58:30  - Avec philosophie - par : Géraldine Mosna-Savoye - La difficile ascension vers le Paradis se poursuit, et en avançant, nous apprenons avec Dante à mieux mener notre vie. Dans cet épisode, nous rencontrons celleux dont l'amour est mal dirigé. L'heure est toujours à la repentance !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Elisa Brilli Professeure en Italian Studies & Center ",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
