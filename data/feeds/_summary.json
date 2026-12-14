@@ -1,19 +1,16 @@
 {
-  "lastRun": "2026-12-14T05:23:28.997199+00:00",
+  "lastRun": "2026-12-14T07:05:15.910167+00:00",
   "ok": [
-    "monsieur-phi",
     "france-culture-philo",
     "philosophie-magazine",
     "philoxime",
     "usbek-rica",
     "implications-philosophiques",
-    "gert-scobel",
     "deutschlandfunk-philosophie",
     "hohe-luft",
     "philomag-de",
-    "merkur",
+    "agora42",
     "sternstunde-philosophie",
-    "rick-dufer",
     "tlon",
     "rai-radio3-filosofia",
     "il-tascabile",
@@ -25,7 +22,6 @@
     "aeon",
     "philosophy-bites",
     "psyche",
-    "then-and-now",
     "daily-stoic",
     "big-think",
     "the-atlantic-ideas",
@@ -39,8 +35,6 @@
     "dlf-essay-diskurs",
     "dlfkultur-zeitfragen",
     "swr2-wissen",
-    "pandora-rivista",
-    "ermanno-ferretti",
     "the-conversation-uk-philosophy",
     "philosophers-magazine",
     "iai-tv",
@@ -54,10 +48,16 @@
     "wired-jp"
   ],
   "fail": [
+    "monsieur-phi",
     "le-precepteur",
-    "agora42",
+    "gert-scobel",
+    "merkur",
+    "rick-dufer",
+    "then-and-now",
+    "pandora-rivista",
+    "ermanno-ferretti",
     "keisobiblio"
   ],
   "total": 54,
-  "fetched": 51
+  "fetched": 45
 }

@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-14T05:21:35.224854+00:00",
+  "fetchedAt": "2026-12-14T07:03:19.755206+00:00",
   "items": [
     {
       "title": "99% of your mind is busy – let the sublime break it open",
@@ -17,22 +17,6 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 34
-      }
-    },
-    {
-      "title": "How music rewires your brain — and potentially helps it heal",
-      "url": "https://bigthink.com/books/how-music-rewires-your-brain/",
-      "description": "It was the middle of the night when Amir’s mother got the call feared by parents everywhere: “Your son is in the emergency room. There has been a car accident. Can you come here right away?” \n As a parent myself, I cannot fathom how I would respond to such a call. As a physician, I know that parents do survive these moments, but they never fully recover. \n Amir, an 18-year-old high school senior and drummer in his school band, was in a coma from a severe traumatic brain injury. He had suffered m",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/brain-at-twilight_excerpt.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 29,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 29
       }
     },
     {
@@ -161,6 +145,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Juno’s new icy insights go deep into Europa and Ganymede",
+      "url": "https://bigthink.com/starts-with-a-bang/juno-icy-insights-europa-ganymede/",
+      "description": "Even  in our Solar System , extraterrestrial life may exist. \n \n \n \n The surfaces of six different worlds in our Solar System, from an asteroid to the Moon to Venus, Mars, Titan, and Earth, showcase a wide diversity of properties and histories. While only Earth is known to contain liquid water rainfall and large cumulations of liquid water on its surface, other worlds have other forms of precipitation and surface liquids, as well as subsurface liquids, both at present and also in the distant pas",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/Juno-Jupiter-Ganymede-Europa-Io-scaled-1.jpg?quality=85&w=640",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     }
   ]
