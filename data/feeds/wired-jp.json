@@ -1,8 +1,40 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-13T06:30:11.785002+00:00",
+  "fetchedAt": "2026-12-14T05:23:28.996567+00:00",
   "items": [
+    {
+      "title": "愛と幻想のソブリンティ｜『WIRED』日本版最新号の刊行に際して、編集長から読者の皆さんへ",
+      "url": "https://wired.jp/article/vol60-editors-letter/",
+      "description": "最新号「ソブリンAI」特集が2026年12月21日に発売となる。その巻頭で、AIの統治をめぐる言説を前に「主権」の意味を改めて問う編集長・松島倫明のエディターズレター。",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "意識をもつと主張するAIモデルたち",
+      "url": "https://wired.jp/article/sz-who-cares-if-ai-is-conscious-its-basically-alive/",
+      "description": "世界の哲学者たちがAIの意識について思いをめぐらせる一方で、AIモデルのほうにも独自の考えがあるようだ。スティーヴン・レヴィの提言。",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
     {
       "title": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい",
       "url": "https://wired.jp/article/sz-i-gave-an-ai-death-clock-my-blood/",
@@ -52,51 +84,67 @@
       }
     },
     {
-      "title": "AIと労働市場が若者に与える影響：5つの予測",
-      "url": "https://wired.jp/article/sz-how-the-job-market-will-shape-the-next-generation/",
-      "description": "いまや若者の不満は膨らむ一方だ。その状況は、当分改善しそうにない。",
-      "date": "Thu, 10 Dec 2026",
+      "title": "AIの安全性評価には何が足りないのか？ Anthropicの元外部研究者が提案する新たな仕組み",
+      "url": "https://wired.jp/article/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "description": "最先端のAI研究機関による安全性テストは、見せかけにすぎないのではないか。Anthropicの安全性評価に携わっていたデニス・シロフは、AIを活用して別のAIモデルの弱点を探り、その動作を監視するシステムを開発した。",
+      "date": "Sun, 13 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "AIに取り憑かれたアメリカで始まる〈ポスト・トランプ〉の狂騒劇──「アメリカン・ドッペルゲンガー」by 池田純一#22",
-      "url": "https://wired.jp/article/american-doppelganger-22/",
-      "description": "不倫スキャンダルでCEOが辞任する。普通の会社ならそれで一件落着だ。しかしNVIDIAは普通の会社ではなかった。大統領は「なぜ」、そして「誰から」彼を守ったのか。答えを探ると、ポスト・トランプを睨む閣僚たちの暗闘が見えてくる。",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "ジェンスン・ファンの騒動と社会へのインパクト：2026年11月に最も読まれた10本のストーリー",
-      "url": "https://wired.jp/article/10-most-read-stories-november-2026/",
-      "description": "2026年11月に「WIRED.jp」で公開した記事のなかから、最も読まれた10本を紹介する。",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "ハトは“視線”で仲間に危険を知らせている可能性：研究結果",
+      "url": "https://wired.jp/article/pigeons-warn-flockmates-of-predators-by-gaze-following/",
+      "description": "群れで暮らすハトは、捕食者を見つけた仲間の視線をたどることで素早く脅威を察知できる──。そんな可能性が、このほどモーションキャプチャー技術でハトの頭の向きを精密に追跡した実験で初めて示された。",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "天の川銀河の史上、最も詳細な3次元地図が公開された",
+      "url": "https://wired.jp/article/the-gaia-mission-keeps-unlocking-secrets-of-the-galaxy/",
+      "description": "約1兆5,000億回の観測をもとに、欧州宇宙機関が史上最も詳細な天の川銀河の3次元地図を公開した。系外惑星とみられる数千個の天体や23個の休眠ブラックホールが見つかり、銀河の構造や進化の解明につながりそうだ。",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "まもなく見ごろ！ 「ふたご座流星群」の観測方法",
+      "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
+      "description": "三大流星群のひとつ「ふたご座流星群」が、12月14日の夜から15日の明け方にかけて見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -184,54 +232,6 @@
       "url": "https://wired.jp/article/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
       "description": "人間の介入なしにAIが自らを改良し続ける「再帰的自己改善」の実現に向け、開発競争が激化している。しかし、新たな検証結果によると、最先端のAIモデルでさえ、自己改善に必要な能力をまだ備えていないようだ。",
       "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "宇宙ニュートリノはどこから来るのか。アイスキューブの研究者に訊く天文学の未来",
-      "url": "https://wired.jp/article/nobel-prize-was-just-the-beginning-origin-of-99-percent-of-cosmic-neutrinos-remains-unknown/",
-      "description": "宇宙ニュートリノの大半はいまだ発生源が不明だ。南極の氷床から太平洋の海底へと広がるニュートリノ観測の最前線と今後の展望を、アイスキューブの国際共同研究チームの代表を務めた物理学者イグナシオ・タボアダに聞いた。",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "OpenAIの温室効果ガス排出を巡り、2つの団体が国連に人権侵害を申し立て",
-      "url": "https://wired.jp/article/new-human-rights-complaint-targets-openais-emissions/",
-      "description": "英国とオランダの団体による申し立てには、OpenAIの事業に伴う2030年までの累積排出量がノルウェーとアイルランドの年間排出量の合計を上回るとの試算が盛り込まれている。この試算は控えめなものである可能性がある。",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "ナンシー・グレース・ローマン宇宙望遠鏡の画像が初公開、広大な宇宙を鮮明かつ高速で捉える実力が見えた",
-      "url": "https://wired.jp/article/nasa-roman-space-telescope-first-images/",
-      "description": "ナンシー・グレース・ローマン宇宙望遠鏡が撮影した7点の画像を、米航空宇宙局（NASA）が初公開した。広視野と高解像度を兼ね備えた実力は、さまざまな天体の姿をかつてないほど鮮明に写し出している。",
-      "date": "Wed, 09 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

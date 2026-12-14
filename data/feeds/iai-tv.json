@@ -1,7 +1,7 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-12-13T06:29:58.491538+00:00",
+  "fetchedAt": "2026-12-14T05:21:48.170704+00:00",
   "items": [
     {
       "title": "Should the state organise your death? | Kathleen Stock",
@@ -49,6 +49,22 @@
         "flaneur": 8,
         "novelty": 0,
         "total": 33
+      }
+    },
+    {
+      "title": "Why AI struggles to break eggs | Michael Wooldridge",
+      "url": "https://www.youtube.com/shorts/4ooQJbQypFk",
+      "description": "With a free trial, you can watch the full talk NOW at \nhttps://iai.tv/video/the-hype-and-limits-of-ai?utm_source=YouTube&utm_medium=description\n\n#philosophy #ai #artificialintelligence #intelligence #consciousness #thought",
+      "date": "2026-12-13",
+      "thumbnail": "https://i1.ytimg.com/vi/4ooQJbQypFk/hqdefault.jpg",
+      "videoId": "4ooQJbQypFk",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -190,22 +206,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Too much focus on Eros | Minna Salami",
-      "url": "https://www.youtube.com/shorts/UBNUW6Hkoko",
-      "description": "With a free trial, you can watch the full debate NOW at https://iai.tv/video/desire-and-danger-in-the-age-of-self-love?utm_source=YouTube&utm_medium=description\n\n#eros #aristotle #intimacy #love #relationship",
-      "date": "2026-11-28",
-      "thumbnail": "https://i2.ytimg.com/vi/UBNUW6Hkoko/hqdefault.jpg",
-      "videoId": "UBNUW6Hkoko",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 15

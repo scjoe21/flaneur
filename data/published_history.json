@@ -1,284 +1,6 @@
 {
   "weeks": [
     {
-      "week": "2026-W26",
-      "tags": [
-        "우울증",
-        "자아",
-        "정체성",
-        "홉스",
-        "사회계약",
-        "국가권력",
-        "저자의 죽음",
-        "독서",
-        "롤랑 바르트",
-        "청소년 보호",
-        "디지털 규제",
-        "자유와 역량",
-        "교차성",
-        "차별과 범주",
-        "젠더와 인종",
-        "진실",
-        "언어와 침묵",
-        "잉게보르크 바흐만",
-        "에픽테토스",
-        "욕망과 대가",
-        "불만족",
-        "자본주의 리얼리즘",
-        "의식",
-        "현실 도피",
-        "판옵티콘",
-        "감시",
-        "자기검열",
-        "지적 유산",
-        "취소 문화",
-        "사상과 인격",
-        "슬픔",
-        "시간",
-        "상실",
-        "신경다양성",
-        "정상성",
-        "감각과 존재",
-        "AI언어",
-        "소크라테스",
-        "대화의철학",
-        "고독",
-        "사회성",
-        "자아와 관계",
-        "복장 규범",
-        "상징 권력",
-        "아비투스"
-      ],
-      "articles": [
-        {
-          "title": "우울할 때 '나'는 어디에 있는가",
-          "summary": "기분이 나를 지배할 때, 나라는 존재는 과연 얼마나 단단한가?",
-          "philosopher": "흄 (David Hume)",
-          "philosophers": [
-            "흄 (David Hume)"
-          ],
-          "tags": [
-            "우울증",
-            "자아",
-            "정체성"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/en-cas-de-besoin-la-depression-la-bipolarite-et-la-nature-fictive-du-moi",
-          "originalTitle": "“En cas de besoin”. La dépression, la bipolarité et la nature (fictive ?) du Moi"
-        },
-        {
-          "title": "우리는 왜 국가에 복종하는가",
-          "summary": "자유를 포기하고 안전을 선택하는 순간, 우리는 무엇에 동의하는 것인가?",
-          "philosopher": "홉스 (Thomas Hobbes)",
-          "philosophers": [
-            "홉스 (Thomas Hobbes)"
-          ],
-          "tags": [
-            "홉스",
-            "사회계약",
-            "국가권력"
-          ],
-          "sourceUrl": "https://www.youtube.com/shorts/yqeG0KQ8U9g",
-          "originalTitle": "L'homme est un loup pour l'homme"
-        },
-        {
-          "title": "저자가 죽으면 텍스트는 누구의 것인가",
-          "summary": "작가의 의도가 정답이라는 믿음, 그것이 우리의 독서를 가로막고 있다",
-          "philosopher": "바르트 (Roland Barthes)",
-          "philosophers": [
-            "바르트 (Roland Barthes)"
-          ],
-          "tags": [
-            "저자의 죽음",
-            "독서",
-            "롤랑 바르트"
-          ],
-          "sourceUrl": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/qu-est-ce-que-la-mort-de-l-auteur-9208518",
-          "originalTitle": "Roland Barthes : les mystères de l'écriture : Qu'est-ce que \"la mort de l'auteur\" ?"
-        },
-        {
-          "title": "소셜미디어 연령 제한, 왜 효과가 없는가",
-          "summary": "아이를 보호하려는 규제가 오히려 더 큰 위험을 만들어내는 역설",
-          "philosopher": "밀 (John Stuart Mill)",
-          "philosophers": [
-            "밀 (John Stuart Mill)",
-            "누스바움 (Martha Nussbaum)"
-          ],
-          "tags": [
-            "청소년 보호",
-            "디지털 규제",
-            "자유와 역량"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=cwou2Gd4VIM",
-          "originalTitle": "Warum Alterssperren & Verbote auf Social Media nichts bringen! | NANO"
-        },
-        {
-          "title": "교차성: 흑인 여성의 차별은 왜 두 배가 아닌가",
-          "summary": "킴벌레 크렌쇼가 발견한 것—억압은 단순히 더해지지 않는다",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "교차성",
-            "차별과 범주",
-            "젠더와 인종"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/kimberle-crenshaw-vordenkerin-der-intersektionalitaet-100.html",
-          "originalTitle": "Intersektionalität - Wie Rassismus und Sexismus zusammenspielen"
-        },
-        {
-          "title": "진실은 감당할 수 있는 것이다",
-          "summary": "우리가 외면하는 것들—그것은 진실이 아프기 때문인가, 우리가 약하기 때문인가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "진실",
-            "언어와 침묵",
-            "잉게보르크 바흐만"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/ingeborg-bachmann-und-die-philosophie-die-wahrheit-ist-zumutbar-100.html",
-          "originalTitle": "Ingeborg Bachmann und die Philosophie: Die Wahrheit ist zumutbar"
-        },
-        {
-          "title": "영광은 원하고 진흙은 거부할 때",
-          "summary": "보상만 원하고 대가는 피하려는 마음, 그 불만족의 뿌리는 어디인가",
-          "philosopher": "스피노자 (Baruch Spinoza)",
-          "philosophers": [
-            "스피노자 (Baruch Spinoza)",
-            "노자 (Laozi)",
-            "에픽테토스 (Epictetus)"
-          ],
-          "tags": [
-            "에픽테토스",
-            "욕망과 대가",
-            "불만족"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=tUcmeVkjGRU",
-          "originalTitle": "Vuoi la GLORIA ma rifiuti il FANGO: la VERA Radice del tuo Disagio"
-        },
-        {
-          "title": "깨어 있다는 환상",
-          "summary": "의식이 흐릿해지는 것이 때로는 저항이 된다—각성과 도피 사이의 철학적 역설",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "자본주의 리얼리즘",
-            "의식",
-            "현실 도피"
-          ],
-          "sourceUrl": "https://www.iltascabile.com/linguaggi/lillusione-essere-svegli/",
-          "originalTitle": "L’illusione di essere svegli"
-        },
-        {
-          "title": "디지털 판옵티콘, 시선이 우리를 훈련시킨다",
-          "summary": "감시받는다는 느낌만으로도 우리는 스스로 행동을 바꾼다—보이지 않는 권력은 어떻게 작동하는가",
-          "philosopher": "푸코 (Michel Foucault)",
-          "philosophers": [
-            "푸코 (Michel Foucault)"
-          ],
-          "tags": [
-            "판옵티콘",
-            "감시",
-            "자기검열"
-          ],
-          "sourceUrl": "https://www.iltascabile.com/societa/panopticon-digitale-sguardo-addestra/",
-          "originalTitle": "Nel panopticon digitale lo sguardo ci addestra"
-        },
-        {
-          "title": "결함 있는 위인을 어떻게 읽을 것인가",
-          "summary": "존경하던 철학자가 나쁜 사람이었다면, 그의 사상도 버려야 하는가",
-          "philosopher": "하이데거 (Martin Heidegger)",
-          "philosophers": [
-            "하이데거 (Martin Heidegger)",
-            "아리스토텔레스 (Aristotle)",
-            "루소 (Jean-Jacques Rousseau)",
-            "칸트 (Immanuel Kant)",
-            "밀 (John Stuart Mill)",
-            "한나 아렌트 (Hannah Arendt)"
-          ],
-          "tags": [
-            "지적 유산",
-            "취소 문화",
-            "사상과 인격"
-          ],
-          "sourceUrl": "https://philosophynow.org/issues/174/Great_Minds_Flawed_Lives",
-          "originalTitle": "Great Minds, Flawed Lives"
-        },
-        {
-          "title": "슬픔은 왜 시간을 다르게 흐르게 하는가",
-          "summary": "누군가를 잃은 뒤, 시간은 왜 우리 편이 되기도 하고 적이 되기도 하는가",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "슬픔",
-            "시간",
-            "상실"
-          ],
-          "sourceUrl": "https://philosophybites.libsyn.com/samuel-scheffler-on-grief-and-time",
-          "originalTitle": "Samuel Scheffler on Grief and Time"
-        },
-        {
-          "title": "자폐의 기쁨: 다른 세계의 철학",
-          "summary": "자폐를 결함으로만 보는 시선, 그 너머에 있는 것은 무엇인가",
-          "philosopher": "한나 아렌트 (Hannah Arendt)",
-          "philosophers": [
-            "한나 아렌트 (Hannah Arendt)",
-            "윌리엄 제임스 (William James)"
-          ],
-          "tags": [
-            "신경다양성",
-            "정상성",
-            "감각과 존재"
-          ],
-          "sourceUrl": "https://aeon.co/essays/why-being-autistic-can-be-a-lot-of-fun",
-          "originalTitle": "The joy of autism"
-        },
-        {
-          "title": "AI는 왜 가르치려 드는가",
-          "summary": "대화할수록 설명이 쏟아지는 AI, 그 뒤에 숨은 철학적 함정은 무엇인가",
-          "philosopher": "소크라테스 (Socrates)",
-          "philosophers": [
-            "소크라테스 (Socrates)"
-          ],
-          "tags": [
-            "AI언어",
-            "소크라테스",
-            "대화의철학"
-          ],
-          "sourceUrl": "https://www.theatlantic.com/ideas/2026/06/ai-writing-style-literature/687536/?utm_source=feed",
-          "originalTitle": "Why AI Is Incorrigibly Didactic"
-        },
-        {
-          "title": "혼자여도 괜찮다는 말의 철학",
-          "summary": "반사회적이 될 권리, 그것은 특권인가 생존인가",
-          "philosopher": "아리스토텔레스 (Aristotle)",
-          "philosophers": [
-            "아리스토텔레스 (Aristotle)"
-          ],
-          "tags": [
-            "고독",
-            "사회성",
-            "자아와 관계"
-          ],
-          "sourceUrl": "https://bigthink.com/mini-philosophy/a-philosophers-5-tips-on-how-to-become-the-most-likeable-person-in-the-room/",
-          "originalTitle": "A philosopher’s 5 tips on how to become the most likeable person in the room"
-        },
-        {
-          "title": "반바지는 왜 사무실에서 금지되는가",
-          "summary": "패션 규칙 하나가 드러내는 권력과 몸의 오래된 정치학",
-          "philosopher": "부르디외 (Pierre Bourdieu)",
-          "philosophers": [
-            "부르디외 (Pierre Bourdieu)"
-          ],
-          "tags": [
-            "복장 규범",
-            "상징 권력",
-            "아비투스"
-          ],
-          "sourceUrl": "https://www.theatlantic.com/ideas/2026/06/office-dress-code-shorts-fashion-rules/687584/?utm_source=feed",
-          "originalTitle": "The Least Logical Fashion Rule"
-        }
-      ]
-    },
-    {
       "week": "2026-W27",
       "tags": [
         "기후 불평등",
@@ -7280,6 +7002,282 @@
           ],
           "sourceUrl": "https://wired.jp/article/sz-i-gave-an-ai-death-clock-my-blood/",
           "originalTitle": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい"
+        }
+      ]
+    },
+    {
+      "week": "2026-W52",
+      "tags": [
+        "미래 상상력",
+        "문화적 반복",
+        "SF와 현실",
+        "아나키즘",
+        "국가와자유",
+        "상호부조",
+        "헤게모니",
+        "문화권력",
+        "동의와지배",
+        "신체 철학",
+        "심신 연결",
+        "피부와 감정",
+        "철학의 역할",
+        "자기계발 비판",
+        "질문하는 능력",
+        "자기 연민",
+        "자기 비판",
+        "심리적 회복력",
+        "자아",
+        "타인의 시선",
+        "정체성",
+        "데이터센터",
+        "기술의 물질성",
+        "장치 패러다임",
+        "부조리",
+        "감정 연기",
+        "사회적 순응",
+        "알고리즘",
+        "욕망",
+        "플랫폼 권력",
+        "가스라이팅",
+        "현실감각",
+        "신경과학",
+        "난민",
+        "환대",
+        "코스모폴리타니즘",
+        "자기인식",
+        "사유와 행동",
+        "이타주의",
+        "공리주의",
+        "도덕철학",
+        "선의의 거짓말",
+        "어머니와 자녀",
+        "환상과 현실",
+        "시선",
+        "소통",
+        "동물행동",
+        "언캐니",
+        "AI이미지",
+        "감각과 진짜",
+        "해리",
+        "자아의 연속성",
+        "의식"
+      ],
+      "articles": [
+        {
+          "title": "블레이드 러너는 왜 미래를 멈추게 했는가",
+          "summary": "1982년에 상상된 미래 도시가 40년이 지난 지금도 우리의 미래상을 지배하는 이유는 무엇인가",
+          "philosopher": "프레드릭 제임슨 (Fredric Jameson)",
+          "tags": [
+            "미래 상상력",
+            "문화적 반복",
+            "SF와 현실"
+          ],
+          "sourceUrl": "https://usbeketrica.com/fr/article/faut-il-debrancher-blade-runner",
+          "originalTitle": "Comment « Blade Runner » a figé nos imaginaires du futur"
+        },
+        {
+          "title": "아나키즘은 왜 여전히 살아있는가",
+          "summary": "국가 없이도 함께 살 수 있다는 오래된 꿈, 그것은 순진한 이상인가 진지한 철학인가",
+          "philosopher": "표트르 크로포트킨 (Pyotr Kropotkin)",
+          "tags": [
+            "아나키즘",
+            "국가와자유",
+            "상호부조"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=rv_HSxiW5xo",
+          "originalTitle": "Et si les anarchistes avaient raison ? - L'anarchisme (TJ 7.1)"
+        },
+        {
+          "title": "감옥에서 쓴 철학, 세상을 바꾸다",
+          "summary": "철창 안에서 쓴 노트가 어떻게 20세기 가장 강력한 사회 비판이 되었는가?",
+          "philosopher": "안토니오 그람시 (Antonio Gramsci)",
+          "tags": [
+            "헤게모니",
+            "문화권력",
+            "동의와지배"
+          ],
+          "sourceUrl": "https://www.nonfiction.fr/article-12911-gramsci-heros-de-bande-dessinee.htm",
+          "originalTitle": "Gramsci, héros de bande dessinée"
+        },
+        {
+          "title": "피부가 마음을 말할 때",
+          "summary": "스트레스받으면 왜 피부가 반응하는가—피부와 뇌의 연결이 묻는 존재의 통합성",
+          "philosopher": "드루 레더 (Drew Leder)",
+          "tags": [
+            "신체 철학",
+            "심신 연결",
+            "피부와 감정"
+          ],
+          "sourceUrl": "https://www.swr.de/swrkultur/wissen/psyche-pickel-perfektion-was-hirn-und-haut-verbindet-100.html",
+          "originalTitle": "Psyche, Pickel, Perfektion – Was Hirn und Haut verbindet"
+        },
+        {
+          "title": "철학은 왜 처세술이 아닌가",
+          "summary": "자기계발서가 넘치는 시대, 철학이 답 대신 불편함을 주는 이유는 무엇인가",
+          "philosopher": "다비트 라우어 (David Lauer)",
+          "tags": [
+            "철학의 역할",
+            "자기계발 비판",
+            "질문하는 능력"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/der-anti-life-hack-warum-philosophie-mehr-ist-als-ratgeberliteratur-102.html",
+          "originalTitle": "Der Anti-Life-Hack: Warum Philosophie mehr ist als Ratgeberliteratur"
+        },
+        {
+          "title": "자신에게 친절하다는 것의 의미",
+          "summary": "실패 앞에서 자기 비판 대신 자기 연민을 선택할 때, 우리는 무엇을 얻는가?",
+          "philosopher": "크리스틴 네프 (Kristin Neff)",
+          "tags": [
+            "자기 연민",
+            "자기 비판",
+            "심리적 회복력"
+          ],
+          "sourceUrl": "https://www.swr.de/swrkultur/wissen/mitgefuehl-warum-wir-auch-mit-uns-selbst-milde-sein-sollten-100.html",
+          "originalTitle": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten"
+        },
+        {
+          "title": "타인의 눈에 비친 나는 누구인가",
+          "summary": "아내가 말한 '코가 삐뚤다'는 한 마디가 한 남자의 자아를 완전히 무너뜨렸다",
+          "philosopher": "루이지 피란델로 (Luigi Pirandello)",
+          "tags": [
+            "자아",
+            "타인의 시선",
+            "정체성"
+          ],
+          "sourceUrl": "https://www.youtube.com/shorts/CS5Y4QinPcY",
+          "originalTitle": "\"Uno, nessuno e centomila\" di Luigi Pirandello [Un libro in un minuto #015]"
+        },
+        {
+          "title": "데이터 신전을 짓는 사람들",
+          "summary": "사막 한가운데 세워진 거대한 서버 건물—우리는 그것을 성지라 부를 수 있는가?",
+          "philosopher": "알베르트 보르그만 (Albert Borgmann)",
+          "tags": [
+            "데이터센터",
+            "기술의 물질성",
+            "장치 패러다임"
+          ],
+          "sourceUrl": "https://not.neroeditions.com/templi-per-il-dio-dei-dati/",
+          "originalTitle": "Templi per il dio dei dati"
+        },
+        {
+          "title": "연기하지 않는 자의 최후",
+          "summary": "어머니 장례식에서 울지 않은 남자, 그것이 왜 사형 선고가 되었는가?",
+          "philosopher": "알베르 카뮈 (Albert Camus)",
+          "tags": [
+            "부조리",
+            "감정 연기",
+            "사회적 순응"
+          ],
+          "sourceUrl": "https://www.youtube.com/shorts/PPvoq3NiVJ8",
+          "originalTitle": "\"Lo straniero\" di Albert Camus [Un libro in un minuto #014]"
+        },
+        {
+          "title": "알고리즘은 어떻게 내 욕망을 만드는가",
+          "summary": "내가 원한다고 생각했던 것, 그것은 처음부터 내 것이 아니었을지 모른다",
+          "philosopher": "야니스 바루파키스 (Yanis Varoufakis)",
+          "tags": [
+            "알고리즘",
+            "욕망",
+            "플랫폼 권력"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=tjHAQEyXVF4",
+          "originalTitle": "How your algorithm rewires your desires | Yanis Varoufakis"
+        },
+        {
+          "title": "가스라이팅은 왜 나를 무너뜨리는가",
+          "summary": "현실을 의심하게 만드는 조작—그것은 감정의 문제가 아니라 뇌의 문제였다",
+          "philosopher": "",
+          "tags": [
+            "가스라이팅",
+            "현실감각",
+            "신경과학"
+          ],
+          "sourceUrl": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind",
+          "originalTitle": "The neuroscience of how gaslighting makes you doubt your own mind"
+        },
+        {
+          "title": "난민을 받아들일 권리는 누구에게 있는가",
+          "summary": "원주민 공동체는 난민을 환영했지만 국가는 억류했다—환대의 주권을 묻다",
+          "philosopher": "콰미 앤서니 아피아 (Kwame Anthony Appiah)",
+          "tags": [
+            "난민",
+            "환대",
+            "코스모폴리타니즘"
+          ],
+          "sourceUrl": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
+          "originalTitle": "Permission to belong"
+        },
+        {
+          "title": "자신을 안다는 것의 조건",
+          "summary": "자기 자신이 되려면 먼저 자신에 대해 생각해야 한다는 역설",
+          "philosopher": "로라 라이딩 (Laura Riding)",
+          "tags": [
+            "자기인식",
+            "정체성",
+            "사유와 행동"
+          ],
+          "sourceUrl": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+          "originalTitle": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl"
+        },
+        {
+          "title": "선한 의도로 세상을 바꿀 수 있는가",
+          "summary": "효율적 이타주의자들의 순수한 열정이 맞닥뜨린 도덕적 현실의 복잡성.",
+          "philosopher": "윌리엄 맥어스킬 (William MacAskill)",
+          "tags": [
+            "이타주의",
+            "공리주의",
+            "도덕철학"
+          ],
+          "sourceUrl": "https://thepointmag.com/examined-life/getting-good-effective-altruism/",
+          "originalTitle": "Getting Good"
+        },
+        {
+          "title": "어머니의 마법과 거짓말의 경계",
+          "summary": "아이를 위한 선의의 속임수, 그것은 사랑인가 조작인가?",
+          "philosopher": "베른하르트 발덴펠스 (Bernhard Waldenfels)",
+          "tags": [
+            "선의의 거짓말",
+            "어머니와 자녀",
+            "환상과 현실"
+          ],
+          "sourceUrl": "https://thepointmag.com/examined-life/mommy-magic-show/",
+          "originalTitle": "Mommy Magic Show"
+        },
+        {
+          "title": "비둘기는 시선으로 위험을 말한다",
+          "summary": "무리 속에서 눈빛 하나가 공포를 전달할 때, 소통의 본질은 무엇인가?",
+          "philosopher": "조지 허버트 미드 (George Herbert Mead)",
+          "tags": [
+            "시선",
+            "소통",
+            "동물행동"
+          ],
+          "sourceUrl": "https://wired.jp/article/pigeons-warn-flockmates-of-predators-by-gaze-following/",
+          "originalTitle": "ハトは“視線”で仲間に危険を知らせている可能性：研究結果"
+        },
+        {
+          "title": "AI 음식 사진은 왜 그토록 불쾌한가",
+          "summary": "AI가 만든 음식 이미지 앞에서 느끼는 그 묘한 거부감, 그 정체는 무엇인가?",
+          "philosopher": "에른스트 옌취 (Ernst Jentsch)",
+          "tags": [
+            "언캐니",
+            "AI이미지",
+            "감각과 진짜"
+          ],
+          "sourceUrl": "https://wired.jp/article/sz-the-unique-horrors-of-ai-food-slop/",
+          "originalTitle": "AI生成フード画像の独特な醜悪さ"
+        },
+        {
+          "title": "오늘 내가 무엇을 했는지 모를 때",
+          "summary": "자신을 둘러싼 현실이 낯설어지는 순간, 우리는 무엇을 잃는 것인가?",
+          "philosopher": "피에르 자네 (Pierre Janet)",
+          "tags": [
+            "해리",
+            "자아의 연속성",
+            "의식"
+          ],
+          "sourceUrl": "https://gendai.media/articles/-/173290",
+          "originalTitle": "「今日なにをしてたんだっけ？」——解離症とは何か。自分を取り巻く空間が「あたりまえ」ではなくなる時"
         }
       ]
     }

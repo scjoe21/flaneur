@@ -1,8 +1,7 @@
 {
-  "lastRun": "2026-12-13T06:30:11.785803+00:00",
+  "lastRun": "2026-12-14T05:23:28.997199+00:00",
   "ok": [
     "monsieur-phi",
-    "le-precepteur",
     "france-culture-philo",
     "philosophie-magazine",
     "philoxime",
@@ -13,7 +12,6 @@
     "hohe-luft",
     "philomag-de",
     "merkur",
-    "agora42",
     "sternstunde-philosophie",
     "rick-dufer",
     "tlon",
@@ -52,11 +50,14 @@
     "kangaeruhito",
     "webchikuma",
     "shueisha-shinsho",
-    "keisobiblio",
     "gendai-media",
     "wired-jp"
   ],
-  "fail": [],
+  "fail": [
+    "le-precepteur",
+    "agora42",
+    "keisobiblio"
+  ],
   "total": 54,
-  "fetched": 54
+  "fetched": 51
 }

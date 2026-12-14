@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-13T06:29:55.890132+00:00",
+  "fetchedAt": "2026-12-14T05:21:44.912704+00:00",
   "items": [
     {
       "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
@@ -33,6 +33,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 30
+      }
+    },
+    {
+      "title": "Psyche, Pickel, Perfektion – Was Hirn und Haut verbindet",
+      "url": "https://www.swr.de/swrkultur/wissen/psyche-pickel-perfektion-was-hirn-und-haut-verbindet-100.html",
+      "description": "Warum reagiert die Haut auf seelische Belastungen mit Juckreiz, Rötungen oder Entzündungen? Und wie kann die Verbindung von Psyche und Haut in der Therapie berücksichtigt werden?",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {
@@ -104,22 +120,6 @@
       "url": "https://www.swr.de/swrkultur/wissen/wie-sich-menschenrechte-veraendern-100.html",
       "description": "Ob wir über die Überwachungssoftware Palantir reden oder über eine Klarnamenpflicht – bei diesen Themen sind Menschenrechte berührt, an die früher niemand dachte.",
       "date": "Sun, 29 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Leihmutterschaft und Eizellspende – Was dafür und was dagegen spricht",
-      "url": "https://www.swr.de/swrkultur/wissen/leihmutterschaft-und-eizellspende-was-dafuer-und-was-dagegen-spricht-100.html",
-      "description": "Jens Spahn ist nicht der Einzige: Weil Eizellspende und Leihmutterschaft in Deutschland verboten sind, weichen viele ins Ausland aus. Wie sehen ethisch vertretbare Lösungen aus?",
-      "date": "Thu, 26 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,

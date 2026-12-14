@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-13T06:29:48.480192+00:00",
+  "fetchedAt": "2026-12-14T05:21:35.224854+00:00",
   "items": [
     {
       "title": "99% of your mind is busy – let the sublime break it open",
@@ -52,6 +52,22 @@
       }
     },
     {
+      "title": "The 2 kinds of pleasure — and how to get more of the one that lasts",
+      "url": "https://bigthink.com/mini-philosophy/a-priest-a-guitarist-and-a-graduate-walk-onto-a-balcony/",
+      "description": "I lived the same night for six months. \n I had just finished four years at university and found myself drunkenly stumbling along a street called “No Idea.” I was 22 years old, living with my dad, and I had no idea what to do with my life. I’d taken a cushy job teaching English to traveling European school groups and was spending my money like a sailor on shore leave. I would go to the same pubs, with the same people, talking about the same things, and wake up with the same hangover. The same nig",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/TSE4_lead.png?quality=80&w=640",
+      "videoId": "",
+      "priority": 24,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 24
+      }
+    },
+    {
       "title": "The big problem of dark energy’s tiny, non-zero value",
       "url": "https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/",
       "description": "One of the most fundamental questions we can ask about our Universe itself is “What makes up the energy within it?” For a long time, the answer seemed obvious: matter and radiation. We observe them in great abundances, everywhere and at all times throughout our cosmic history. For over 100 years, we’ve recognized that — consistent with general relativity — our Universe is expanding, and the way that the Universe expands is determined by the cumulative sum of all the forms of matter and radiation",
@@ -68,19 +84,19 @@
       }
     },
     {
-      "title": "5 books that offer a window into modern China — without the cliches",
-      "url": "https://bigthink.com/books/5-books-on-china/",
-      "description": "Depending on which book, blog post, or news article you read, the China you encounter could be a wildly different place: a techno utopia, a dystopian surveillance state, a geopolitical threat, a tradition-bound culture, or a meme-able TikTok fashion statement. Each may be true in its way, but none individually tells the whole story. China, like any country, is easy to discuss in sound bites and shortcuts but difficult to comprehend without context. \n To help cut through the noise and cliches, we",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/5-books-modern-china.jpg?quality=85&w=640",
+      "title": "Why this exotic parakeet is conquering Europe",
+      "url": "https://bigthink.com/strange-maps/jimi-and-the-parakeets/",
+      "description": "You hear them before you see them. A jagged shriek tears the dusk, then another, then a hundred, until the plane trees along the Rhine at Cologne or the ancient oaks of Richmond Park in London boil with sound. Then come the arrow-shaped bodies, impossibly green against the slate-gray northern sky. What are these rose-ringed parakeets doing  here ? \n Milton’s Capital of Hell \n The old collective noun for parrots is a “pandemonium,” borrowed from “the place of all the demons,” the Capital of Hell ",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/11/Cropped-Parakeet.jpeg?quality=85&w=640",
       "videoId": "",
-      "priority": 24,
+      "priority": 20,
       "scoreDetail": {
         "daily": 20,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 24
+        "total": 20
       }
     },
     {
@@ -145,22 +161,6 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
-      }
-    },
-    {
-      "title": "5 science lessons and future hopes from Roman’s first images",
-      "url": "https://bigthink.com/starts-with-a-bang/5-science-lessons-future-hopes-roman-images/",
-      "description": "Back in 1990, the Hubble Space Telescope launched: the premier flagship mission of NASA, and an observatory that would go on to revolutionize our view of the Universe. In 2021, the JWST launched: a successor observatory that went much farther into the infrared, breaking many of Hubble’s old records and revealing a whole host of surprises. Although it wasn’t hyped up nearly as much as either of those, NASA just launched, back on August 30, 2026, the next flagship mission for astrophysics: the Nan",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/coverroman.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
       }
     }
   ]

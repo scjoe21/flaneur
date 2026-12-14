@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-13T06:29:35.308507+00:00",
+  "fetchedAt": "2026-12-14T05:18:56.081791+00:00",
   "items": [
     {
       "title": "Vincent Valentin: „Für David Lisnard ist Freiheit die Lösung aller Probleme“",
@@ -148,22 +148,6 @@
       }
     },
     {
-      "title": "Haltung als Selbstschutz",
-      "url": "https://www.philomag.de/artikel/haltung-als-selbstschutz",
-      "description": "Gerade in Nahbeziehungen sind Menschen leicht verletzbar. Wie sich schützen, ohne sich zu verpanzern? Unsere Kolumnistin Millay Hyatt plädiert für innere Festigkeit.",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "„You Can See Everything“ und der Wunsch nach Transparenz",
       "url": "https://www.philomag.de/artikel/you-can-see-everything-und-der-wunsch-nach-transparenz",
       "description": "In ihrem neuen Dokumentarfilm versuchen Nathan Fielder und Lance Oppenheim in die verurteilte Betrügerin Elizabeth Holmes hineinzuschauen. Doch während ihre Versuche, sie zu verstehen, wieder und wieder ins Leere laufen, verstrickt sich Fielder zunehmend selbst in die Angelegenheit. Was  You Can See Everything  über unsere Schaulust verrät.",
@@ -241,6 +225,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Simone Weil über die Verwurzelung",
+      "url": "https://www.philomag.de/artikel/simone-weil-ueber-die-verwurzelung",
+      "description": "",
+      "date": "Sun, 13 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     }
   ]
