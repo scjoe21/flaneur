@@ -1,7 +1,7 @@
 {
   "sourceId": "aeon",
   "sourceName": "Aeon Magazine",
-  "fetchedAt": "2026-12-18T10:15:23.257437+00:00",
+  "fetchedAt": "2026-12-18T19:39:30.909253+00:00",
   "items": [
     {
       "title": "Structural limits",
@@ -132,6 +132,22 @@
       }
     },
     {
+      "title": "Doulas at the threshold",
+      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+      "description": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "Ani",
       "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
       "description": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
@@ -216,22 +232,6 @@
       "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
       "description": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
       "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "A people’s history of cement",
-      "url": "https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown",
-      "description": "Magic dust? Cement bones? Archive footage mixes with local legend in this history of the cement boomtown of Davenport, CA - by Aeon Video Watch on Aeon",
-      "date": "Thu, 03 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-18T10:15:03.701128+00:00",
+  "fetchedAt": "2026-12-18T19:39:16.150434+00:00",
   "items": [
     {
       "title": "Sous les machines, la joie :  l’industrie peut-elle fabriquer un avenir radieux ?",
@@ -116,22 +116,6 @@
       }
     },
     {
-      "title": "L'intelligence artificielle, nouvelle fabrique des émotions",
-      "url": "https://usbeketrica.com/fr/article/l-ia-la-nouvelle-fabrique-des-emotions",
-      "description": "TRIBUNE // Nous avons appris à penser la puissance numérique à travers ses infrastructures : semi-conducteurs, câbles, cloud, plateformes, données. Mais il y a désormais un éléphant dans la pièce : les systèmes qui commencent à intervenir dans la manière dont nous nous représentons le monde, explique Sébastien Crozier, président du think tank Géopolitique du numérique.",
-      "date": "Fri, 04 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "À Chaillot, la scène se transforme à l’heure des algorithmes",
       "url": "https://usbeketrica.com/fr/article/a-chaillot-la-scene-se-transforme-a-l-heure-des-algorithmes",
       "description": "Intelligence artificielle, réalité virtuelle… Le numérique transforme les écritures scéniques et dessine de nouveaux territoires de création. À Chaillot - Théâtre national de la Danse, artistes et équipes expérimentent ces formes hybrides tout en interrogeant leur place dans le spectacle vivant.",
@@ -161,6 +145,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Que vaut « Ray Gunn », le nouveau film de SF du réalisateur des « Indestructibles » ?",
+      "url": "https://usbeketrica.com/fr/article/que-vaut-ray-gunn-le-nouveau-film-de-sf-du-realisateur-des-indestructibles",
+      "description": "Dans la ville rétrofuturiste de Metropia, un détective privé et son acolyte extraterrestre enquêtent sur l’infidélité supposée d’une star de musique. Réjouissant malgré quelques limites. Disponible sur Netflix depuis le 18 décembre.",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
       }
     },
     {

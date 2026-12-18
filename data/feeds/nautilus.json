@@ -1,46 +1,30 @@
 {
   "sourceId": "nautilus",
   "sourceName": "Nautilus",
-  "fetchedAt": "2026-12-18T10:15:41.016309+00:00",
+  "fetchedAt": "2026-12-18T19:39:47.073387+00:00",
   "items": [
+    {
+      "title": "Why Baseball Umpires Blow Calls",
+      "url": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
+      "description": "They have beautifully flawed brains, just like us \n The post  Why Baseball Umpires Blow Calls  appeared first on  Nautilus .",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2747202333.jpg?w=564",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "Stone Tools Point to Stalled Human Migration Out of Africa",
       "url": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708/",
       "description": "100,000 years ago an advantageous climate window proved to be too narrow \n The post  Stone Tools Point to Stalled Human Migration Out of Africa  appeared first on  Nautilus .",
       "date": "Thu, 17 Dec 2026",
       "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/stone-tool.jpg?w=564",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Neanderthals Removed the Flesh From Their Dead—But Why?",
-      "url": "https://nautil.us/neanderthals-removed-the-flesh-from-their-dead-but-why-1287677/",
-      "description": "Was it cannibalism or culture? \n The post  Neanderthals Removed the Flesh From Their Dead—But Why?  appeared first on  Nautilus .",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/b-LP-RH-cuts.png?w=564",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Why Do These Lizards Choose Sunny Spots to Poop?",
-      "url": "https://nautil.us/why-do-these-lizards-choose-sunny-spots-to-poop-1287673/",
-      "description": "The secret is in the seeds \n The post  Why Do These Lizards Choose Sunny Spots to Poop?  appeared first on  Nautilus .",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/lizard-pooping-1.png?w=564",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
@@ -100,19 +84,51 @@
       }
     },
     {
-      "title": "“Ghosts Tried to Murder Me”",
-      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
-      "description": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of sleep \n The post  “Ghosts Tried to Murder Me”  appeared first on  Nautilus .",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_1786450808.jpg?w=564",
+      "title": "Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior",
+      "url": "https://nautil.us/rare-ultraviolet-imagery-reveals-a-new-type-of-lightning-behavior-1287734/",
+      "description": "A bolt of lighting, very, very fragmented \n The post  Rare Ultraviolet Imagery Reveals a New Type of Lightning Behavior  appeared first on  Nautilus .",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/02-lightning.jpg?w=564",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "Costa Rica Is Buzzing with 79 New Fly Species",
+      "url": "https://nautil.us/costa-rica-is-buzzing-with-79-new-fly-species-1287726/",
+      "description": "They’re not your friendly neighborhood flies, though \n The post  Costa Rica Is Buzzing with 79 New Fly Species  appeared first on  Nautilus .",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/933524903_1792384799562589_2136368521194989813_n.jpg?w=564",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "What’s the Importance of Panda Pee?",
+      "url": "https://nautil.us/whats-the-importance-of-panda-pee-1287731/",
+      "description": "It’s a window into their rare reproductive cycles \n The post  What’s the Importance of Panda Pee?  appeared first on  Nautilus .",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/shutterstock_2648525767.jpg?w=564",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -137,22 +153,6 @@
       "description": "The robust predator stalked the swamps of Cretaceous Canada \n The post  Meet the “Pit Bull of Raptors”  appeared first on  Nautilus .",
       "date": "Thu, 17 Dec 2026",
       "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/Atrociraptor.jpg?w=564",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
-      "url": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688/",
-      "description": "Stars on stars on stars \n The post  The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way  appeared first on  Nautilus .",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/12/gaia_header.jpeg?w=564",
       "videoId": "",
       "priority": 0,
       "scoreDetail": {

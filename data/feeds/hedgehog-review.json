@@ -1,24 +1,8 @@
 {
   "sourceId": "hedgehog-review",
   "sourceName": "The Hedgehog Review",
-  "fetchedAt": "2026-12-18T10:15:40.818423+00:00",
+  "fetchedAt": "2026-12-18T19:39:46.865816+00:00",
   "items": [
-    {
-      "title": "The Digital Hive and the End of a Common World",
-      "url": "https://hedgehogreview.com/web-features/thr/posts/the-digital-hive-and-the-end-of-a-common-world",
-      "description": "Social media has upended the idea that journalistic sources create and disseminate the news to the audience.",
-      "date": "Wed, 07 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
     {
       "title": "On Dissenters and Martyrs",
       "url": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
@@ -33,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Mystery, Escape, and Hope",
+      "url": "https://hedgehogreview.com/web-features/thr/posts/mystery-escape-and-hope",
+      "description": "The pure may become polluted; the impure may give rise to a new order.",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

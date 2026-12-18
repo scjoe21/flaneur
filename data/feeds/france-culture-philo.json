@@ -1,7 +1,7 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-18T10:15:02.162776+00:00",
+  "fetchedAt": "2026-12-18T19:39:14.498202+00:00",
   "items": [
     {
       "title": "Réinventer l'amitié : L’amitié pour révolutionner la politique !",
@@ -17,22 +17,6 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 50
-      }
-    },
-    {
-      "title": "Peut-on ne penser à rien ? Discours chinois de la non-méthode",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/peut-on-ne-penser-a-rien-discours-chinois-de-la-non-methode-7265634",
-      "description": "durée : 00:03:10  - Le Fil philo - par : Romain Graziani - Vouloir faire le vide mental est une impasse bien connue. Comment dépasser ce paradoxe ? Le taoïsme ancien refuse d'imposer des règles pour accéder à un état supérieur. Une réflexion sur la vacuité et l'extinction du moi par le philosophe Romain Graziani.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et membre",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 39,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 4,
-        "novelty": 10,
-        "total": 39
       }
     },
     {
@@ -196,6 +180,22 @@
       }
     },
     {
+      "title": "Leçon de classe, ou les infortunes de l’imitation servile vues depuis la Chine",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/lecon-de-classe-ou-les-infortunes-de-l-imitation-servile-vues-depuis-la-chine-3895730",
+      "description": "durée : 00:03:22  - Le Fil philo - par : Romain Graziani - Pourquoi, à trop vouloir avoir de la classe, finit-on par en manquer ? Peut-on apprendre à être élégant sans tomber dans le piège de l’imitation ? Avec le philosophe Romain Graziani, la pensée chinoise nous révèle les pièges du paraître et vous offre une leçon hors classe, à méditer !  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Julien Moullé - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normal",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Réinventer l'amitié : Quand l’amitié est-elle devenue une affaire intime ?",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/quand-l-amitie-est-elle-devenue-une-affaire-intime-5571937",
       "description": "durée : 00:31:16  - Avec philosophie - par : Géraldine Mosna-Savoye - Nous poursuivons notre traversée de l'amitié : après l'Antiquité, le christianisme modifie la conception de l'amitié qui devient un fait intime, et se vit comme une projection dans le tournant moderne, avec l'exemple de Montaigne et son célèbre \"Parce que c'était lui, parce que c'était moi\"...  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies ",
@@ -212,6 +212,22 @@
       }
     },
     {
+      "title": "Tiphaine Samoyault, essayiste : \"Pour Elias Canetti, écrire, c'est l'empathie... jusqu'à la métamorphose !\"",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/l-essayiste-tiphaine-samoyault-sur-le-nobel-de-litterature-elias-canetti-8520264",
+      "description": "durée : 00:59:23  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Connaissez-vous l'écrivain Elias Canetti, qui fut prix Nobel de littérature en 1981 ? L'essayiste Tiphaine Samoyault l'a découvert à la fin de l'adolescence, et depuis, il la fascine. Elle vous présente son œuvre, et plus particulièrement \"Les Voix de Marrakech\".  - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel - invités : Typhaine Samoyault Enseignante universitaire, critique littéraire et  r",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "Le tracas du trac et le sermon à Confucius",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/le-tracas-du-trac-et-le-sermon-a-confucius-4489973",
       "description": "durée : 00:03:04  - Le Fil philo - par : Romain Graziani - Avant une prise de parole en public, vos jambes tremblent, vos mains deviennent moites, votre voix s’étrangle. Et si la peur d’avoir le trac était précisément ce qui le déclenche ? Une parabole taoïste vous invite à sortir de ce cercle vicieux.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et membre de l'Insti",
@@ -225,22 +241,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
-      }
-    },
-    {
-      "title": "Souleymane Bachir Diagne : \"Dans 'Orphée noir', Sartre définit le privilège blanc avant l'heure\"",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:59:37  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Sartre est-il l'un des premiers penseurs à appeler au décentrement de l'Europe ou échoue-t-il au contraire à promouvoir un véritable universalisme ? On en discute avec le philosophe Souleymane Bachir Diagne, qui chemine avec le texte \"Orphée noir\" de Jean-Paul Sartre depuis l'adolescence.   - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel \n\nVous aimez ce podcast ? Pour écouter tous les épisodes",
-      "date": "Fri, 11 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
       }
     }
   ]
