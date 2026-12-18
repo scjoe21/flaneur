@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-14T07:03:27.877689+00:00",
+  "fetchedAt": "2026-12-18T10:15:35.594331+00:00",
   "items": [
     {
       "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
@@ -20,19 +20,35 @@
       }
     },
     {
-      "title": "Was von digitalen Daten bleibt – Archivieren und Vergessen im Netz",
-      "url": "https://www.swr.de/swrkultur/wissen/was-von-digitalen-daten-bleibt-archivieren-und-vergessen-im-netz-100.html",
-      "description": "Viele Webseiten sind schon heute für immer verloren, ein Festplattenabsturz kann unser persönliches Archiv vernichten. Wie können wir digitale Daten sinnvoll und sicher erhalten?",
-      "date": "Tue, 1 Dec 2026 ",
+      "title": "Perfektionismus überwinden – Warum gut gut genug ist",
+      "url": "https://www.swr.de/swrkultur/wissen/perfektionismus-ueberwinden-warum-gut-gut-genug-ist-100.html",
+      "description": "Perfektionismus gilt oft als “positive Schwäche”, mit der manche sogar kokettieren. Dabei kann Perfektionismus belasten. Doch wir können lernen, \"gut genug\" zu sein.",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 25,
       "scoreDetail": {
-        "daily": 25,
+        "daily": 20,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 30
+        "total": 25
+      }
+    },
+    {
+      "title": "Kirche zu verkaufen – Wie leere Gotteshäuser umgenutzt werden",
+      "url": "https://www.swr.de/swrkultur/wissen/kirche-zu-verkaufen-wie-leere-gotteshaeuser-umgenutzt-werden-100.html",
+      "description": "Perfektionismus gilt oft als “positive Schwäche”, mit der manche sogar kokettieren. Dabei kann Perfektionismus belasten. Doch wir können lernen, \"gut genug\" zu sein.",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {
@@ -65,6 +81,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "Verfassungskrise in Polen – Wie der Streit um die Justiz das Land lähmt",
+      "url": "https://www.swr.de/swrkultur/wissen/verfassungskrise-in-polen-wie-der-streit-um-die-justiz-das-land-laehmt-100.html",
+      "description": "Ende Oktober 2026 kam es in Warschau vor dem Verfassungsgericht zu Protesten und Tumulten. Die politischen Parteien sind über Gericht und Richter tief zerstritten und eine Lösung nicht in Sicht.",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -116,22 +148,6 @@
       }
     },
     {
-      "title": "Wie sich Menschenrechte verändern",
-      "url": "https://www.swr.de/swrkultur/wissen/wie-sich-menschenrechte-veraendern-100.html",
-      "description": "Ob wir über die Überwachungssoftware Palantir reden oder über eine Klarnamenpflicht – bei diesen Themen sind Menschenrechte berührt, an die früher niemand dachte.",
-      "date": "Sun, 29 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
       "title": "Was KI und Roboter mit uns machen – Die psychologische Seite der Technik",
       "url": "https://www.swr.de/swrkultur/wissen/was-ki-und-roboter-mit-uns-machen-die-psychologische-seite-der-technik-100.html",
       "description": "Ist es gut oder eher kontraproduktiv, wenn Roboter menschenähnlich designt sind? Wohin führt es, wenn mich die KI lobt und bestätigt? Und verlieren wir durch KI eigene Fähigkeiten?",
@@ -164,19 +180,19 @@
       }
     },
     {
-      "title": "Bestattungskultur – Neue Rituale im Umgang mit dem Tod",
-      "url": "https://www.swr.de/swrkultur/wissen/bestattungskultur-neue-rituale-im-umgang-mit-dem-tod-100.html",
-      "description": "Die Hälfte der Deutschen möchte keine klassische Bestattung mehr. Neue Formen wie die Re-Erdigung oder Asche, die in die Erde eines Baumes gegeben wird, werden nun nachgefragt.",
-      "date": "Fri, 27 Nov 2026",
+      "title": "Deutsche Migrantinnen in Island – Die unbekannte Geschichte der Esja-Frauen nach 1949",
+      "url": "https://www.swr.de/swrkultur/wissen/deutsche-migrantinnen-in-island-die-unbekannte-geschichte-der-esja-frauen-nach-1949-100.html",
+      "description": "Per Anzeige suchte Island 1949 Frauen aus Deutschland, damit sie in der Landwirtschaft helfen und möglichst einen Isländer heiraten und bleiben. Was wurde aus den \"Esja-Frauen\"?",
+      "date": "Fri, 18 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 15,
+        "daily": 5,
         "phil": 0,
         "flaneur": 0,
-        "novelty": 0,
-        "total": 15
+        "novelty": 5,
+        "total": 10
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://www.swr.de/swrkultur/wissen/gertrude-bell-die-britische-archaeologin-die-den-irak-erfand-100.html",
       "description": "Der Irak besteht aus den drei Provinzen Mossul, Bagdad und Basra. Die Idee zu seiner Gründung hatte Gertrude Bell 1919. Die Orientforscherin war Beraterin der britischen Regierung.",
       "date": "Wed, 2 Dec 2026 ",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Zunderschwamm und Schwarzschimmel – Pilze für Industrie und Medizin",
-      "url": "https://www.swr.de/swrkultur/wissen/zunderschwamm-und-schwarzschimmel-pilze-fuer-industrie-und-medizin-100.html",
-      "description": "Pilze produzieren Antibiotika, sind Aromen für die Lebensmittelindustrie oder Baustoffe der Zukunft. Vielfalt und Potenzial der Pilze werden in der Forschung gerade richtig entdeckt.",
-      "date": "Mon, 30 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,

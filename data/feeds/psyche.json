@@ -1,7 +1,7 @@
 {
   "sourceId": "psyche",
   "sourceName": "Psyche",
-  "fetchedAt": "2026-12-14T07:03:14.927472+00:00",
+  "fetchedAt": "2026-12-18T10:15:24.479041+00:00",
   "items": [
     {
       "title": "The ride of his life",
@@ -36,6 +36,38 @@
       }
     },
     {
+      "title": "Why catharsis isn’t the answer to anger",
+      "url": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+      "description": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "How to become dirtbag rich",
+      "url": "https://psyche.co/guides/how-to-become-dirtbag-rich",
+      "description": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
       "title": "How the ‘surreal’ was drained of its radical potential",
       "url": "https://psyche.co/ideas/how-the-surreal-was-drained-of-its-radical-potential",
       "description": "A century after Surrealism’s revolutionary origins, the word has come to mean nearly the opposite of what it used to - by Brittany Rosemary Jones Read on Psyche",
@@ -52,19 +84,35 @@
       }
     },
     {
-      "title": "In praise of online gossip",
-      "url": "https://psyche.co/notes-to-self/how-celebrity-gossip-and-literary-scandal-eased-my-stress",
-      "description": "I used to judge online gossip. Then a move abroad showed me how celebrity rumours and literary scandals can ease stress - by Anandi Mishra Read on Psyche",
-      "date": "Wed, 02 Dec 2026",
+      "title": "I think about birds",
+      "url": "https://psyche.co/videos/what-do-the-manosphere-and-birds-say-about-the-nature-of-love",
+      "description": "A filmmaker falls down YouTube rabbit holes of toxic dating coaches, courting birds and her own fear of dying alone - Directed by Johanna Gustin Watch on Psyche",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 10,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
+      }
+    },
+    {
+      "title": "Are bedtime sounds actually helpful for getting to sleep?",
+      "url": "https://psyche.co/ideas/are-bedtime-sounds-actually-helpful-for-getting-to-sleep",
+      "description": "From white-noise machines to a sonic ‘pacemaker’, scientists are putting sounds to the test as sleep aids - by Sophia La Banca Read on Psyche",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 10,
+        "total": 15
       }
     },
     {
@@ -116,38 +164,6 @@
       }
     },
     {
-      "title": "The ‘tiny awesome things’ journal",
-      "url": "https://psyche.co/videos/keep-a-journal-of-small-things-you-love-and-build-a-reservoir-of-hope",
-      "description": "A psychologist offers prompts for a ‘tiny awesome things’ journal – and explains why it’s worth starting before you need it - Video by Doctor Ali Mattu Watch on Psyche",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "How to appreciate the night sky",
-      "url": "https://psyche.co/guides/how-to-appreciate-the-night-sky",
-      "description": "Don’t overlook this ageless source of wonder: wherever you live, an astronomer’s tips can help you soak it all in - by Peter Allan Read on Psyche",
-      "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "Your daydreams are stranger than you think",
       "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
       "description": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
@@ -161,6 +177,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 14
+      }
+    },
+    {
+      "title": "The popular idea of ‘masked’ autism and ADHD doesn’t add up",
+      "url": "https://psyche.co/ideas/the-popular-idea-of-masked-autism-and-adhd-doesnt-add-up",
+      "description": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
@@ -180,54 +212,6 @@
       }
     },
     {
-      "title": "Paper trail",
-      "url": "https://psyche.co/videos/the-story-of-a-life-emerges-from-lines-on-paper-in-this-acclaimed-short",
-      "description": "From a toddler’s first scribbles to love letters and paperwork, watch a life unfold one fleeting page at a time - Directed by Don Hertzfeldt Watch on Psyche",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Anatomy of a fall",
-      "url": "https://psyche.co/turning-points/after-his-fall-i-struggled-to-help-my-father-face-a-new-reality",
-      "description": "My ageing father loved to quote Rilke: ‘You must change your life.’ He resisted accepting that himself - by Vicky Grut Read on Psyche",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Schizophrenia was never just a brain disease",
-      "url": "https://psyche.co/ideas/schizophrenia-was-never-just-a-brain-disease",
-      "description": "Psychiatry has long sought the roots of schizophrenia in biology. Its history shows we must also look to our social worlds - by Orna Ophir Read on Psyche",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
       "title": "Matrescence",
       "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
       "description": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
@@ -241,6 +225,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Horseback spirituality",
+      "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality",
+      "description": "What Jazz, my sweet English cob, taught me about the joy of devotion - by Mariam Ansar Read on Psyche",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     }
   ]

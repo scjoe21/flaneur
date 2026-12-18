@@ -1,7 +1,7 @@
 {
   "sourceId": "noema",
   "sourceName": "Noema Magazine",
-  "fetchedAt": "2026-12-14T07:03:20.510735+00:00",
+  "fetchedAt": "2026-12-18T10:15:28.458871+00:00",
   "items": [
     {
       "title": "The 2026 Berggruen Philosophy Prize Goes To Thomas Nagel",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Don’t Draft Me Into The War On Cancer",
+      "url": "https://www.noemamag.com/dont-draft-me-into-the-war-on-cancer",
+      "description": "The post  Don’t Draft Me Into The War On Cancer  appeared first on  NOEMA .",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -36,19 +52,35 @@
       }
     },
     {
-      "title": "What China’s Gene-Editing Deaths Reveal About Its Biotech Industry",
-      "url": "https://www.noemamag.com/what-chinas-gene-editing-deaths-reveal-about-its-biotech-industry",
-      "description": "The post  What China’s Gene-Editing Deaths Reveal About Its Biotech Industry  appeared first on  NOEMA .",
-      "date": "Wed, 18 Nov 2026",
+      "title": "The End Of Empathy",
+      "url": "https://www.noemamag.com/the-end-of-empathy",
+      "description": "The post  The End Of Empathy  appeared first on  NOEMA .",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "2027 Is Our Last Chance To Control AI",
+      "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai",
+      "description": "The post  2027 Is Our Last Chance To Control AI  appeared first on  NOEMA .",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -120,38 +152,6 @@
       "url": "https://www.noemamag.com/the-shenzhen-summit-supplants-yalta",
       "description": "The post  The Shenzhen Summit Supplants Yalta  appeared first on  NOEMA .",
       "date": "Fri, 20 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The End Of Extraction",
-      "url": "https://www.noemamag.com/the-end-of-extraction",
-      "description": "The post  The End Of Extraction  appeared first on  NOEMA .",
-      "date": "Thu, 19 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Serbia’s Experiment: Combining Democracy & Meritocracy",
-      "url": "https://www.noemamag.com/serbias-experiment-combining-democracy-meritocracy",
-      "description": "The post  Serbia’s Experiment: Combining Democracy & Meritocracy  appeared first on  NOEMA .",
-      "date": "Fri, 13 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

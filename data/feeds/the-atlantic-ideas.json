@@ -1,8 +1,24 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-14T07:03:20.224698+00:00",
+  "fetchedAt": "2026-12-18T10:15:27.941169+00:00",
   "items": [
+    {
+      "title": "Can We Live Without Encryption?",
+      "url": "https://www.theatlantic.com/ideas/2026/12/encryption-ai-cryptography-cybersecurity/689788/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-17",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
     {
       "title": "Why New York Sacrificed Its Safe Subways",
       "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
@@ -20,42 +36,10 @@
       }
     },
     {
-      "title": "Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train",
-      "url": "https://www.theatlantic.com/ideas/2026/12/infastructure-trains-south-coast-rail-progressives/689681/?utm_source=feed",
+      "title": "Evangelicals Suddenly Discover That Trump Might Not Be Perfect",
+      "url": "https://www.theatlantic.com/ideas/2026/12/evangelicals-trump/689767/?utm_source=feed",
       "description": "",
-      "date": "2026-12-06",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Congress Is Suddenly Remembering How to Do Its Job",
-      "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-04",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Brasília, Where City Planning Went Too Far",
-      "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-04",
+      "date": "2026-12-14",
       "thumbnail": "",
       "videoId": "",
       "priority": 4,
@@ -68,19 +52,131 @@
       }
     },
     {
-      "title": "The Smallest Coup in the World",
-      "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
+      "title": "The Federal Government Tried to Avoid This Prosecution",
+      "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
       "description": "",
-      "date": "2026-12-04",
+      "date": "2026-12-16",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "Trump Is Just Reading Putin’s Lines",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-16",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Don’t Eliminate the Filibuster—Fix It",
+      "url": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-16",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Literary Industry Is Destroying Its Own Credibility",
+      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-16",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Trump’s 15-Foot Golden Idol Is an International Embarrassment",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-gold-statue-g20/689793/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-16",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Least Heroic Form of Government",
+      "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-15",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Power of the Tongue",
+      "url": "https://www.theatlantic.com/ideas/2026/12/israel-new-government-eisenkot/689777/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-15",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Canada Will Not Be Bullied",
+      "url": "https://www.theatlantic.com/ideas/2026/12/hegseth-trump-canada-alienation/689769/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-14",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -136,102 +232,6 @@
       "url": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/?utm_source=feed",
       "description": "",
       "date": "2026-12-09",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Texans Who See Sharia Law Around Every Corner",
-      "url": "https://www.theatlantic.com/magazine/2027/01/texas-anti-muslim-politics/689400/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-08",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Saving the Worst Highway in America",
-      "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-07",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Everyone Needs a Wife",
-      "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-07",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Democrats and Republicans Can Agree on One Thing",
-      "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-04",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Aaron Rodgers Violated the Code",
-      "url": "https://www.theatlantic.com/ideas/2026/12/aaron-rodgers-steelers-controversy/689669/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-04",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Stop Trying to Make TrumpCare Happen",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trumpcare-universal-healthcare/689661/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-04",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

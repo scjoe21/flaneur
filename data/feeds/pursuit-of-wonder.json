@@ -1,7 +1,7 @@
 {
   "sourceId": "pursuit-of-wonder",
   "sourceName": "Pursuit of Wonder",
-  "fetchedAt": "2026-12-14T07:03:21.302036+00:00",
+  "fetchedAt": "2026-12-18T10:15:29.292392+00:00",
   "items": [
     {
       "title": "Everyone feels like something strange is coming…",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 5,
         "total": 34
+      }
+    },
+    {
+      "title": "The Edge Effect - Why the Most Interesting People Live Between Two Worlds",
+      "url": "https://www.youtube.com/watch?v=AGb0tziZUKY",
+      "description": "Go to this link https://boot.dev/?promo=WONDER and use my code WONDER to get 25% off your first payment for boot.dev. Thank you to boot.dev for sponsoring this video.\n\nIn this video, we explore a fascinating trait that the vast majority of Nobel Prize winners share. It isn't inteligence, focus, or anything similar. It's something we are often told to do the opposite of. How can we utilize this trait in our own life to enhance the quality of our experiences and the uniqueness of our work?\n\nGet my",
+      "date": "2026-12-16",
+      "thumbnail": "https://i2.ytimg.com/vi/AGb0tziZUKY/hqdefault.jpg",
+      "videoId": "AGb0tziZUKY",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 30,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -74,22 +90,6 @@
       "date": "2026-05-14",
       "thumbnail": "https://i1.ytimg.com/vi/xBsuDHDBiqc/hqdefault.jpg",
       "videoId": "xBsuDHDBiqc",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 25
-      }
-    },
-    {
-      "title": "The World Feels Wrong Because You're Paying Attention",
-      "url": "https://www.youtube.com/watch?v=T_dy5n-ne6w",
-      "description": "Get my new book: https://www.amazon.com/gp/product/B0FCDCCNJR?&_encoding=UTF8&tag=andrewsmcmeelpublishing-20\nOther retailers: https://publishing.andrewsmcmeel.com/book/the-terrible-paradox-of-self-awareness/\n\nIn this video, we explore one of the most famous lines in modern philosophy: \"One must imagine Sisyphus happy.\" Originally formed as a kind of hymn for the school of thought known as absurdism, this line has since permeated across culture and the internet. But what exactly does it mean? Who",
-      "date": "2026-04-28",
-      "thumbnail": "https://i1.ytimg.com/vi/T_dy5n-ne6w/hqdefault.jpg",
-      "videoId": "T_dy5n-ne6w",
       "priority": 25,
       "scoreDetail": {
         "daily": 15,

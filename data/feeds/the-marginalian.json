@@ -1,22 +1,70 @@
 {
   "sourceId": "the-marginalian",
   "sourceName": "The Marginalian",
-  "fetchedAt": "2026-12-14T07:03:20.847619+00:00",
+  "fetchedAt": "2026-12-18T10:15:28.737152+00:00",
   "items": [
     {
-      "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-      "url": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
-      "description": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly greater odds otherwise, exist. And yet to the unnerving question pulsating beneath everything — Why you? — the only answer is your life, lived. Emily Ogden hones the blade of that",
-      "date": "Tue, 08 Dec 2026",
+      "title": "How Love (Finally) Comes to You",
+      "url": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
+      "description": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet. And all the while, we, living mysteries, keep surprising ourselves. To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. These t",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 45,
+      "priority": 35,
       "scoreDetail": {
-        "daily": 35,
+        "daily": 30,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 35
+      }
+    },
+    {
+      "title": "How to Hold Yourself",
+      "url": "https://www.themarginalian.org/2026/12/16/wood/",
+      "description": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. All fairy tales deal in enchantment, but the Grimms’ are especially powerful cautionary tales about the treacherous line between true and false enchantment in love — something Rackham’s art captured e",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 33,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 33
+      }
+    },
+    {
+      "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+      "url": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+      "description": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the wil",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 33,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 8,
+        "novelty": 5,
+        "total": 33
+      }
+    },
+    {
+      "title": "How Should You Live Your Life",
+      "url": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
+      "description": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question that ripples out of the first: How shall you live? Perhaps the sharpest, most recurrent shock of being alive is the realization that no one can give you a ready-made answer — not your parents or your tea",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 15,
         "phil": 10,
         "flaneur": 0,
-        "novelty": 0,
-        "total": 45
+        "novelty": 5,
+        "total": 30
       }
     },
     {
@@ -52,51 +100,35 @@
       }
     },
     {
-      "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
-      "url": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
-      "description": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
-      "date": "Mon, 07 Dec 2026",
+      "title": "The Trouble with Love (and What to Do About It)",
+      "url": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
+      "description": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering. Pulsating through o",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "How Not to Waste Your Life",
-      "url": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
-      "description": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours. Most of us will not leave behind a re",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 29,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 29
-      }
-    },
-    {
-      "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
-      "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
-      "description": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world. This is especially true of history books: The history of anything, rigorously told, is the history of everything, because history is the collective selective memory by which we look back on the facts and events of our l",
-      "date": "Sun, 06 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 29,
+      "priority": 28,
       "scoreDetail": {
         "daily": 20,
+        "phil": 0,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 28
+      }
+    },
+    {
+      "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
+      "url": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+      "description": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. “Always appear what you are, and you will not pass through existence without enjoying its genuine blessings, love and respect.” In late 1791, as important men were sitting down in America to make ten amendments to the young country’s constitution, which they called a Unive",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 24,
+      "scoreDetail": {
+        "daily": 15,
         "phil": 5,
         "flaneur": 4,
         "novelty": 0,
-        "total": 29
+        "total": 24
       }
     },
     {
@@ -116,51 +148,19 @@
       }
     },
     {
-      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
-      "url": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
-      "description": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times, to praise is an act of courage and resistance. To insist on what is beautiful without turning away from the broken. To bless what is simply for being, knowing that none of it had to be. My recent love affair with artist and poet Rachel Hébe",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 19,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 19
-      }
-    },
-    {
-      "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
-      "url": "https://www.themarginalian.org/2026/12/04/kindness/",
-      "description": "From Marcus Aurelius to Einstein, poets and philosophers on the deepest wellspring of our humanity.",
-      "date": "Sat, 05 Dec 2026",
+      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+      "url": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
+      "description": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
+        "daily": 5,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
-      }
-    },
-    {
-      "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
-      "url": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
-      "description": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 14,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 14
       }
     },
     {
@@ -196,6 +196,22 @@
       }
     },
     {
+      "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
+      "url": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
+      "description": "\"No fear or shame in the dignity of yr experience, language & knowledge.\"",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "5 Uncommon Gifts to Bring Unabashed Delight",
       "url": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
       "description": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely for delight. I in turn took inordinate delight in her delight, so that passing between us was no longer an object but a bright reason to be alive. The crowning achievement of our consciousness may not",
@@ -224,22 +240,6 @@
         "phil": 0,
         "flaneur": 0,
         "novelty": 5,
-        "total": 5
-      }
-    },
-    {
-      "title": "So You Want to Change Your Life",
-      "url": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-      "description": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been      or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes, past the thick clouds, the steel wool blanket of regret. But then when they suddenly part you will see the mountains still standing, the old stone that was there before it broke into continents      and welled into ocean          ",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
         "total": 5
       }
     }

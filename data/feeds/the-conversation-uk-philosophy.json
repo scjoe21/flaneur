@@ -1,7 +1,7 @@
 {
   "sourceId": "the-conversation-uk-philosophy",
   "sourceName": "The Conversation UK — Philosophy",
-  "fetchedAt": "2026-12-14T07:03:35.169255+00:00",
+  "fetchedAt": "2026-12-18T10:15:36.794613+00:00",
   "items": [
     {
       "title": "Guide to the classics: Machiavelli’s ‘audaciously honest’ The Prince reveals how politics works",
@@ -68,22 +68,6 @@
       }
     },
     {
-      "title": "How a ‘psychic’ horse named Clever Hans changed the way we do science",
-      "url": "https://theconversation.com/how-a-psychic-horse-named-clever-hans-changed-the-way-we-do-science-288745",
-      "description": "",
-      "date": "2026-08-27",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
       "title": "When does being ‘apolitical’ become a political act? An ethicist on the Ed Sheeran saga",
       "url": "https://theconversation.com/when-does-being-apolitical-become-a-political-act-an-ethicist-on-the-ed-sheeran-saga-292217",
       "description": "",
@@ -129,6 +113,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Q&A: A sociologist examines the pleasure and peril of wanting more in our search for well-being",
+      "url": "https://theconversation.com/qanda-a-sociologist-examines-the-pleasure-and-peril-of-wanting-more-in-our-search-for-well-being-297734",
+      "description": "",
+      "date": "2026-12-17",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

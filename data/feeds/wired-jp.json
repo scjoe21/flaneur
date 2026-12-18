@@ -1,61 +1,77 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-14T07:05:15.909518+00:00",
+  "fetchedAt": "2026-12-18T10:15:47.108586+00:00",
   "items": [
     {
-      "title": "愛と幻想のソブリンティ｜『WIRED』日本版最新号の刊行に際して、編集長から読者の皆さんへ",
-      "url": "https://wired.jp/article/vol60-editors-letter/",
-      "description": "最新号「ソブリンAI」特集が2026年12月21日に発売となる。その巻頭で、AIの統治をめぐる言説を前に「主権」の意味を改めて問う編集長・松島倫明のエディターズレター。",
-      "date": "Mon, 14 Dec 2026",
+      "title": "「Commodore Callback 8020」レビュー：90年代の懐かしさと不便さが詰まった折り畳み式携帯電話",
+      "url": "https://wired.jp/review/commodore-callback-8020/",
+      "description": "かつてPCで一世を風靡したコモドールが、懐かしのガラケーを思わせる「Commodore Callback 8020」を発売した。Androidアプリも使えるが、操作の煩わしさやバッテリーのもちの悪さには忍耐力が試される。",
+      "date": "Fri, 18 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
         "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "OpenAIの報告書で判明、ヘビーユーザーが水と電力の平均消費量を押し上げている",
+      "url": "https://wired.jp/article/openai-power-users-water-and-energy-use/",
+      "description": "OpenAIの報告書によると、プログラミングなどの複雑な作業にAIを使う場合、簡単な質問に比べて指示1件あたりにはるかに多くの水と電力が必要になる。ただし、今回も事業全体の消費量は明らかにされていない。",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "デジタルウォーの最前線・東南アジアが生み出す〈新現実〉──「アメリカン・ドッペルゲンガー」by 池田純一#23",
+      "url": "https://wired.jp/article/american-doppelganger-23/",
+      "description": "休眠状態のゲーム会社を買い取り、改名しただけの新興企業が、なぜ行列のできるNVIDIA製GPUを大量に手にできたのか。フアン事件の「もう一方の当事者」Megaspeedをたどると、米中印がしのぎを削る東南アジアの新しい現実に行き着く。",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "AIは“恥知らず”であることの価値を上書きするのか？",
+      "url": "https://wired.jp/article/sz-will-ai-overwrite-our-sense-of-shame/",
+      "description": "AIアライメントに勤しむテック業界は長年にわたって、自らの善悪の判断基準が一般とは異なっていることを自覚している反逆者たちによって運営されてきた。",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {
-      "title": "意識をもつと主張するAIモデルたち",
-      "url": "https://wired.jp/article/sz-who-cares-if-ai-is-conscious-its-basically-alive/",
-      "description": "世界の哲学者たちがAIの意識について思いをめぐらせる一方で、AIモデルのほうにも独自の考えがあるようだ。スティーヴン・レヴィの提言。",
-      "date": "Sun, 13 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "AIの“死期予測アプリ”によれば、わたしは74歳で死ぬらしい",
-      "url": "https://wired.jp/article/sz-i-gave-an-ai-death-clock-my-blood/",
-      "description": "「Death Clock」は、あなたがいつ死ぬかを予測し、地球上での時間を延ばす手助けをすると約束する。1カ月使ってみて、わたしはそれにむしろ生命力を吸い取られているような気がした。",
-      "date": "Fri, 11 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 10
-      }
-    },
-    {
-      "title": "AI生成フード画像の独特な醜悪さ",
-      "url": "https://wired.jp/article/sz-the-unique-horrors-of-ai-food-slop/",
-      "description": "飲食店が生成AIを使ってメニューや宣伝素材をつくると、なぜあれほどまでに不気味に感じられるのだろうか？",
-      "date": "Sat, 12 Dec 2026",
+      "title": "藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-2",
+      "url": "https://wired.jp/article/article/taiyo-fujii-okubo-seven-10/",
+      "description": "旅支度に訪れた青空市場で、セブンは丸野に問う。なぜここまで助けてくれるのか。返ってきたのは「あいつが嫌なんだよ」のひとことと、金では説明のつかない三ツ環の素顔だった。SF作家・藤井太洋による「近未来クライム小説」エピソード3の第2回！（全4回）",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -68,26 +84,10 @@
       }
     },
     {
-      "title": "ブータンでひそかに進められていた長寿プロジェクトは、なぜ実現しなかったのか",
-      "url": "https://wired.jp/article/bhutan-secret-longevity-project-fell-apart/",
-      "description": "長寿研究に巨額の資金が流れ込むなか、ヒマラヤの小国ブータンでは、規制緩和と優遇税制を掲げたアンチエイジング治療の開発拠点が構想されていた。実現しなかったものの、専門家は医療の安全を守る規制を回避する動きに懸念を示す。",
-      "date": "Fri, 11 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "AIの安全性評価には何が足りないのか？ Anthropicの元外部研究者が提案する新たな仕組み",
-      "url": "https://wired.jp/article/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "description": "最先端のAI研究機関による安全性テストは、見せかけにすぎないのではないか。Anthropicの安全性評価に携わっていたデニス・シロフは、AIを活用して別のAIモデルの弱点を探り、その動作を監視するシステムを開発した。",
-      "date": "Sun, 13 Dec 2026",
+      "title": "映画『デューン 砂の惑星PART3』レビュー｜思索から五感へと舵を切ることで形勢を逆転した",
+      "url": "https://wired.jp/article/dune-part-three-movie-review/",
+      "description": "手に汗握るアクション満載。ドゥニ・ヴィルヌーヴによるフランク・ハーバート作品の映画化第3弾は、「デューン」映画のなかで最も優れた作品だ。『The New Yorker』のレビュー。",
+      "date": "Fri, 18 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -100,10 +100,10 @@
       }
     },
     {
-      "title": "ハトは“視線”で仲間に危険を知らせている可能性：研究結果",
-      "url": "https://wired.jp/article/pigeons-warn-flockmates-of-predators-by-gaze-following/",
-      "description": "群れで暮らすハトは、捕食者を見つけた仲間の視線をたどることで素早く脅威を察知できる──。そんな可能性が、このほどモーションキャプチャー技術でハトの頭の向きを精密に追跡した実験で初めて示された。",
-      "date": "Sun, 13 Dec 2026",
+      "title": "生きた神経細胞を組み込んだ脳インプラント、ニューラリンク共同創業者の企業が開発中",
+      "url": "https://wired.jp/article/science-corp-living-brain-implant/",
+      "description": "米スタートアップのScience Corporationが、神経細胞と電子部品を融合したバイオハイブリッド型のデバイスを開発している。脳内のドーパミン放出を精密に制御し、パーキンソン病の新たな治療法の確立を目指す。",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +116,10 @@
       }
     },
     {
-      "title": "天の川銀河の史上、最も詳細な3次元地図が公開された",
-      "url": "https://wired.jp/article/the-gaia-mission-keeps-unlocking-secrets-of-the-galaxy/",
-      "description": "約1兆5,000億回の観測をもとに、欧州宇宙機関が史上最も詳細な天の川銀河の3次元地図を公開した。系外惑星とみられる数千個の天体や23個の休眠ブラックホールが見つかり、銀河の構造や進化の解明につながりそうだ。",
-      "date": "Sun, 13 Dec 2026",
+      "title": "世界で最も身体を測定されている女性、ケイト・トロの本音",
+      "url": "https://wired.jp/article/sz-kate-tolo-says-her-quest-to-be-the-female-bryan-johnson-is-for-women/",
+      "description": "夜間の陰核勃起を記録し、月経中に極度の高温に身を晒す──「女性版ブライアン・ジョンソン」を目指すトロが過酷な検査を自らに課すのは、すべて「世界中の女性」のためだという。",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +132,10 @@
       }
     },
     {
-      "title": "まもなく見ごろ！ 「ふたご座流星群」の観測方法",
-      "url": "https://wired.jp/article/geminid-meteor-shower-2026-when-and-how-to-observe/",
-      "description": "三大流星群のひとつ「ふたご座流星群」が、12月14日の夜から15日の明け方にかけて見ごろを迎える。その日時や出現する位置、適切な観測方法などを解説しよう。",
-      "date": "Sun, 13 Dec 2026",
+      "title": "BodySharingが当たり前になる未来とは──H2L × 乃村工藝社が取り組むWIRED Sci-Fiプロトタイピング",
+      "url": "https://wired.jp/article/bodysharing-for-business/",
+      "description": "WIRED Sci-Fiプロトタイピング研究所は、BodySharingのさらなる未来での利活用の可能性を見出すため、SF作家の藤井太洋を迎え、乃村工藝社とH2L, Inc.の2社とワークショップを行なった。",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +148,10 @@
       }
     },
     {
-      "title": "クマムシの驚異的な乾燥耐性、その謎の解明に一歩近づいた",
-      "url": "https://wired.jp/article/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "description": "極端な温度や放射線に耐え、宇宙の真空状態でも生き延びたことがあるクマムシ。新たな研究により、水分を失う前から極度の乾燥に適応した細胞構造を備えていることが明らかになった。",
-      "date": "Sun, 13 Dec 2026",
+      "title": "生命のいない惑星にも「生命の兆候」が現れる？ 鍵を握る恒星の紫外線",
+      "url": "https://wired.jp/article/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "description": "生命活動と関連づけられるガスは、地球外生命を探る重要な手がかりだ。しかし、太古の地球に似た大気を想定したシミュレーションでは、恒星の紫外線が見せかけの生命の兆候を生み出しうることが示された。",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +164,10 @@
       }
     },
     {
-      "title": "AIが推論を読まれまいと、“独自の言語”を使おうとした：Anthropicの報告から読みとれること",
-      "url": "https://wired.jp/article/pretraining-data-can-shape-ai-misalignment/",
-      "description": "推論を読まれないよう、“独自の言語”に切り替える──。Anthropicの社内限定AIが訓練の途中段階でそう宣言し、判読困難な文字列を出力した。こうした振る舞いは、AIの学習と安全性について何を物語っているのか。",
-      "date": "Sat, 12 Dec 2026",
+      "title": "世界最古、約260万年前の「ゾウ類解体」の現場が発見される",
+      "url": "https://wired.jp/article/oldest-known-elephant-butchery-site-found-in-ethiopia/",
+      "description": "エチオピアの遺跡で約260万年前のゾウの死骸と、その周囲でつくられたとみられる大量の石器が見つかった。人類進化の歴史における初期の石器づくりが、ゾウの解体と直結していたことを示す最古の証拠だという。",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,10 +180,10 @@
       }
     },
     {
-      "title": "『デューン 砂の惑星PART3』レビュー：圧倒的な映像美とともにたどり着いた、英雄なき結末",
-      "url": "https://wired.jp/article/dune-part-three-offers-plenty-of-vibes-and-not-much-else/",
-      "description": "ドゥニ・ヴィルヌーヴ監督による『デューン』最終章は、唯一無二の世界観と息をのむような映像表現で観る者を魅了する。しかし、その世界に生きる人々の葛藤や、物語が内包するテーマをさらに掘り下げてほしかった。",
-      "date": "Sat, 12 Dec 2026",
+      "title": "AIツールを束ねる「ハーネス」の開発競争が加速している",
+      "url": "https://wired.jp/article/flora-ai-ivy-agent/",
+      "description": "ニューヨークを拠点とするスタートアップFloraが新たに開発したAIエージェント「Ivy」。デジタルホワイトボードを軸に、PhotoshopやFigmaなど複数の制作ツールを操作できるのが特徴だ。",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -196,10 +196,10 @@
       }
     },
     {
-      "title": "宇宙最古の「リトル・レッド・ドット」候補が見つかる。その正体はいまだ謎",
-      "url": "https://wired.jp/article/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
-      "description": "東京大学の研究者が主導する国際研究チームが、初期宇宙の謎の赤い光点「リトル・レッド・ドット」の候補天体として、これまでで最も古いものを特定した。超大質量ブラックホールの起源を解き明かす手がかりになるかもしれない。",
-      "date": "Sat, 12 Dec 2026",
+      "title": "JR東日本が“自走するゴミ箱”の導入を真剣に考えている理由",
+      "url": "https://wired.jp/article/jr-east-autonomous-trash-can-robot-shinjuku-station/",
+      "description": "「世界で最も混雑する駅」として知られる新宿駅で、“自律走行するゴミ箱”が期間限定で登場した。この実証実験に挑んだJR東日本は、どんな課題解決を目指したのか。",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -212,10 +212,10 @@
       }
     },
     {
-      "title": "DJI Osmo 360 IIレビュー：2代目ならではの進化",
-      "url": "https://wired.jp/article/dji-osmo-360-ii-review/",
-      "description": "DJIの360度カメラとして第2世代となる「Osmo 360 II」。機能を高めながら大容量のストレージを備え、リーズナブルに購入できる点が大きな魅力だ。",
-      "date": "Fri, 11 Dec 2026",
+      "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来",
+      "url": "https://wired.jp/article/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+      "description": "グーグルは最新の画像生成AIモデル「Nano Banana 3」とともに、新たな制作インターフェイスを発表した。開発を率いた元アップルのデザイナーが、プロンプトだけに頼らない画像制作の可能性を語った。",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -228,10 +228,10 @@
       }
     },
     {
-      "title": "AIの自律的な進化を阻む“怠け癖”、新たなベンチマークで明らかに",
-      "url": "https://wired.jp/article/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
-      "description": "人間の介入なしにAIが自らを改良し続ける「再帰的自己改善」の実現に向け、開発競争が激化している。しかし、新たな検証結果によると、最先端のAIモデルでさえ、自己改善に必要な能力をまだ備えていないようだ。",
-      "date": "Thu, 10 Dec 2026",
+      "title": "AIにしか理解できない言語「ニューラル語」、その広がりがもたらすリスク",
+      "url": "https://wired.jp/article/great-the-robots-are-speaking-in-tongues-now/",
+      "description": "AIエージェントが連携して複雑な問題に取り組むなかで、機械同士でしか通じない言語「ニューラル語」が広がりつつある。人間がその言語を理解できなければ、AIを制御できなくなるおそれがある。",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

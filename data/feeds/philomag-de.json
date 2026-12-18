@@ -1,8 +1,24 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-14T07:01:22.293654+00:00",
+  "fetchedAt": "2026-12-18T10:15:10.010903+00:00",
   "items": [
+    {
+      "title": "Weihnachten als Atmosphärenfest",
+      "url": "https://www.philomag.de/artikel/weihnachten-als-atmosphaerenfest",
+      "description": "Warum feiern wir Weihnachten? Ist es schlicht eine religiöse Tradition, die kapitalistisch vereinnahmt wurde? Unser Autor meint: Das Besondere des Fests liegt in einer selbstbezüglichen Besinnlichkeit.",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
+      }
+    },
     {
       "title": "Vincent Valentin: „Für David Lisnard ist Freiheit die Lösung aller Probleme“",
       "url": "https://www.philomag.de/artikel/vincent-valentin-fuer-david-lisnard-ist-freiheit-die-loesung-aller-probleme",
@@ -20,67 +36,19 @@
       }
     },
     {
-      "title": "Feier der Deutschheit – Die AfD und das Ende der politischen Bildung",
-      "url": "https://www.philomag.de/artikel/feier-der-deutschheit-die-afd-und-das-ende-der-politischen-bildung",
-      "description": "Die AfD plant in Sachsen-Anhalt einen umfassenden Umbau des Schulsystems und eine totale Revision der Erinnerungskultur. Auch wenn es mit der politischen Bildung und dem Gedenken in Deutschland nie so weit her war, wie häufig behauptet, müssen diese gegen den autoritären Umbau verteidigt werden. Sonst wird das kritische Bewusstsein über den Nationalsozialismus womöglich nur ein Wimpernschlag gewesen sein – in Jahrhunderten ansonsten ungebrochener, erfolgreicher dumpfdeutscher Selbstherrlichkeit.",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "Irene Selle: „Lesbische Aktivistinnen unter dem Dach der Kirche waren die Avantgarde“",
-      "url": "https://www.philomag.de/artikel/irene-selle-lesbische-aktivistinnen-unter-dem-dach-der-kirche-waren-die-avantgarde",
-      "description": "Wie war es eigentlich, in der DDR Beauvoir zu lesen? Die Literaturwissenschaftlerin Irene Selle über philosophische Vorbehalte, feministische Kirchengruppen und einen Brief, den Beauvoir ihr schrieb.",
-      "date": "Mon, 07 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 30
-      }
-    },
-    {
-      "title": "Das Spielen lässt sich nicht abschalten",
-      "url": "https://www.philomag.de/artikel/das-spielen-laesst-sich-nicht-abschalten",
-      "description": "Die EU will Online-Plattformen ihre süchtig machenden Spielmechaniken austreiben. Mit der Philosophie der Spiele von C. Thi Nguyen lässt sich zeigen, wie die Partie, zu der uns die Plattformen einladen, trotzdem immer weiterläuft.",
-      "date": "Fri, 04 Dec 2026",
+      "title": "Parodie des Lebens",
+      "url": "https://www.philomag.de/artikel/parodie-des-lebens",
+      "description": "In ihrem Werk  Das Alter  problematisiert Beauvoir den gesellschaftlichen Umgang mit der letzten Lebensphase. Doch auch für die existenzialistische Philosophie und ihr Ideal des Selbstentwurfs stellt das Alter eine Herausforderung dar. Was heißt es, in Würde zu altern?",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
+        "daily": 0,
+        "phil": 25,
         "flaneur": 0,
         "novelty": 0,
         "total": 25
-      }
-    },
-    {
-      "title": "Die Weltuntergangsuhr tickt",
-      "url": "https://www.philomag.de/artikel/die-weltuntergangsuhr-tickt",
-      "description": "Dieter Martin Gruen half, die Atombombe zu bauen. Heute meint der Chemiker, eine nukleare Eskalation sei näher als zu Zeiten der Kubakrise. Die Menschheit taumelt in immer größere Gefahren, sagen die Macher der „Weltuntergangsuhr“. Wie brenzlig ist es?",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 24
       }
     },
     {
@@ -116,6 +84,54 @@
       }
     },
     {
+      "title": "Eine Antikolonialistin?",
+      "url": "https://www.philomag.de/artikel/eine-antikolonialistin",
+      "description": "Beauvoir beklagte nicht nur die Unterdrückung der Frau, sondern engagierte sich auch gegen Rassismus und Kolonialismus. Doch wie weit reichte ihr Blick? Zwei Perspektiven.",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
+      "title": "Feminismus ohne Frauen",
+      "url": "https://www.philomag.de/artikel/feminismus-ohne-frauen",
+      "description": "Dem akademischen Queerfeminismus scheint das weibliche Subjekt abhandenzukommen. Wie Beauvoir dabei helfen kann, es wiederzugewinnen.",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
+      "title": "Dialektik der Übermacht",
+      "url": "https://www.philomag.de/artikel/dialektik-der-uebermacht",
+      "description": "Der heute erscheinende Film „Avengers: Doomsday“ führt Dr. Doom ins Marvel Cinematic Universum ein. Ein Superschurke, der Menschen mal wieder von der Freiheit befreien will. Patrick Viol zeigt gegen bisherige Superheldenkritiken, welche Wahrheit in der Ideologie der steten Wiederkehr eines bösen Messias liegt.",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Die undeutsche Partei",
       "url": "https://www.philomag.de/artikel/die-undeutsche-partei",
       "description": "Die AfD gibt sich gern superdeutsch – verkennt aber, dass echte Superdeutsche wie Goethe, Nietzsche und Adorno mit dem Deutschen fremdelten.",
@@ -132,35 +148,67 @@
       }
     },
     {
-      "title": "Rüdiger Safranski: „Der Maschinengeist ist ein rein rationaler, kalkulatorischer Geist“",
-      "url": "https://www.philomag.de/artikel/ruediger-safranski-der-maschinengeist-ist-ein-rein-rationaler-kalkulatorischer-geist",
-      "description": "KI kann Dinge, die wir nicht können. Ist die schöpferische Freiheit des Menschen damit an ein Ende gelangt? Oder muss sich unser lebendiger Geist lediglich neu orientieren? Ein Gespräch mit Rüdiger Safranski über technologischen Animismus, Bewusstsein als ungelöstes Herstellungsproblem und Gewaltenteilung im Bereich der Lebensmächte.",
-      "date": "Fri, 04 Dec 2026",
+      "title": "Der Übergangsberater",
+      "url": "https://www.philomag.de/artikel/der-uebergangsberater",
+      "description": "Eine Ordnung im Fluss, Zivilisationen statt Nationalstaaten, Weltpolitik als großer Bauwettbewerb – wer dem Geopolitik-Analysten Bruno Maçães zuhört, bekommt den Eindruck, in einer völlig neuen Welt zu leben. Und dass unser größtes Problem darin besteht, dass wir das Neuartige noch gar nicht begriffen haben.",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 15,
+        "daily": 5,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
-      "title": "„You Can See Everything“ und der Wunsch nach Transparenz",
-      "url": "https://www.philomag.de/artikel/you-can-see-everything-und-der-wunsch-nach-transparenz",
-      "description": "In ihrem neuen Dokumentarfilm versuchen Nathan Fielder und Lance Oppenheim in die verurteilte Betrügerin Elizabeth Holmes hineinzuschauen. Doch während ihre Versuche, sie zu verstehen, wieder und wieder ins Leere laufen, verstrickt sich Fielder zunehmend selbst in die Angelegenheit. Was  You Can See Everything  über unsere Schaulust verrät.",
-      "date": "Thu, 03 Dec 2026",
+      "title": "Dune 3 – Gespiegelte Sehnsüchte",
+      "url": "https://www.philomag.de/artikel/dune-3-gespiegelte-sehnsuechte",
+      "description": "Mit  Dune  hat Regisseur Denis Villeneuve eine monumentale Trilogie geschaffen. Mit dem letzten, heute erscheinenden Teil nimmt Villeneuve die Erwartungen und Sehnsüchte in den Blick, die messianische Führerfiguren erfüllen, und fragt im gleichen Zuge danach, was es heißt, ein Mensch zu sein.",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 14,
+      "priority": 9,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
         "phil": 0,
         "flaneur": 4,
         "novelty": 0,
-        "total": 14
+        "total": 9
+      }
+    },
+    {
+      "title": "Die Lücken des Archivs",
+      "url": "https://www.philomag.de/artikel/die-luecken-des-archivs",
+      "description": "Das Museum Ludwig in Köln setzt sich anlässlich seines 50-jährigen Bestehens mit den Leerstellen der eigenen Sammlung kritisch auseinander und entwickelt mit Werken afroamerikanischer Künstler der Harlem Renaissance eine Gegenerzählung zur europäischen Kunstgeschichte.",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "bell hooks und der Widerstand",
+      "url": "https://www.philomag.de/artikel/bell-hooks-und-der-widerstand",
+      "description": "Widerstand, so die Überzeugung der Theoretikerin und Aktivistin bell hooks, erschöpft sich nicht im Dagegensein. Vielmehr ist seine Grundlage die Liebe – verstanden als Entscheidung für Verbundenheit und Fürsorge. Ein Essay über leidvolle Erfahrungen als Quelle von Erkenntnis und die subversive Kraft des Dafürseins.",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -174,54 +222,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Was heißt „deutsch denken“?",
-      "url": "https://www.philomag.de/artikel/was-heisst-deutsch-denken",
-      "description": "Die AfD will in Sachsen-Anhalt das „deutsche Denken“ fördern. Ein Ausdruck, der allerlei Unklarheiten mit sich bringt und doch viel über die Partei verrät, die nun mit Ulrich Siegmund den Ministerpräsidenten stellt.",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Was heißt es, die Demokratie zu verteidigen?",
-      "url": "https://www.philomag.de/artikel/was-heisst-es-die-demokratie-zu-verteidigen",
-      "description": "In den USA, Serbien, Israel oder auch in Brasilien scheinen Demokratien den Angriffen aus dem illiberalen Lager standzuhalten. Woraus speist sich diese „demokratische Resilienz“? Ein Blick auf fünf Konzepte, die auch in Deutschland an Gewicht gewinnen.",
-      "date": "Mon, 07 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Alain Badiou über die Liebe",
-      "url": "https://www.philomag.de/artikel/alain-badiou-ueber-die-liebe",
-      "description": "",
-      "date": "Sun, 06 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

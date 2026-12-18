@@ -1,7 +1,7 @@
 {
   "sourceId": "the-point",
   "sourceName": "The Point Magazine",
-  "fetchedAt": "2026-12-14T07:03:37.561334+00:00",
+  "fetchedAt": "2026-12-18T10:15:40.651378+00:00",
   "items": [
     {
       "title": "Good Alienation",
@@ -62,22 +62,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 9
-      }
-    },
-    {
-      "title": "Getting Good",
-      "url": "https://thepointmag.com/examined-life/getting-good-effective-altruism/",
-      "description": "On a dark, gray day in October 2025, the first dozen attendees of the Effective Altruism Global conference make their way to the Sheraton Hotel just north of Times Square in New York City. \n The post  Getting Good  appeared first on  The Point Magazine .",
-      "date": "Thu, 17 Sep 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 9,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
         "flaneur": 4,
         "novelty": 0,
         "total": 9
@@ -145,6 +129,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "System Breakdown",
+      "url": "https://thepointmag.com/criticism/system-breakdown/",
+      "description": "Twenty-five years on, we might celebrate this shift in Franzen’s career while mourning the loss of the systems novel more generally. \n The post  System Breakdown  appeared first on  The Point Magazine .",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

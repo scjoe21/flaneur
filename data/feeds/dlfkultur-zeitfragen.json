@@ -1,7 +1,7 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-14T07:03:25.510821+00:00",
+  "fetchedAt": "2026-12-18T10:15:33.271040+00:00",
   "items": [
     {
       "title": "Analoge Schule in digitalen Zeiten",
@@ -20,22 +20,6 @@
       }
     },
     {
-      "title": "NS-Verbrechen - Warum die SED jüdische Opfer nicht entschädigt hat",
-      "url": "https://www.deutschlandfunkkultur.de/leo-zuckermanns-scheitern-die-sed-und-die-entschaedigung-juedischer-ns-opfer-100.html",
-      "description": "Schon 1946 plante die SED eine Entschädigung jüdischer NS-Opfer. Trotz ihrer Vorbehalte gegen Privateigentum ließ sie dafür einen Gesetzentwurf erarbeiten. Doch der ist nie in Kraft getreten, denn mit der Gründung der DDR drehte sich der Wind. Beckmann, Andreas www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Wed, 18 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 35,
-      "scoreDetail": {
-        "daily": 30,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 35
-      }
-    },
-    {
       "title": "Crack - Eine Droge überschwemmt Deutschland",
       "url": "https://www.deutschlandfunkkultur.de/crack-eine-droge-ueberschwemmt-deutschland-100.html",
       "description": "Wer Crack erliegt, findet die Droge wichtiger als Essen, Schlafen und Körperhygiene. Cracksüchtige haben das Stadtbild verändert. Suchthilfezentren versuchen, Betroffenen zu helfen. Doch die Droge stellt sie dabei immer wieder vor Herausforderungen. (Erstsendung am 16.02.2026) Drescher, Frank www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -49,6 +33,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 34
+      }
+    },
+    {
+      "title": "Autarkie - Wie globale Krisen eine alte Idee wiederbeleben",
+      "url": "https://www.deutschlandfunkkultur.de/neue-sehnsucht-nach-autarkie-wie-globale-krisen-eine-alte-idee-wiederbeleben-100.html",
+      "description": "Fragile Lieferketten, geopolitische Spannungen und Handelskonflikte haben in den letzten Jahren zu einem Umdenken geführt. Staaten, Kommunen und Unternehmen suchen nach Wegen, um wieder unabhängiger zu werden. Kann das funktionieren? Hartwig, Martin www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -132,19 +132,19 @@
       }
     },
     {
-      "title": "KI-assoziierte Psychosen: Wie Chatbots unsere Wahrnehmung verändern können",
-      "url": "https://www.deutschlandfunkkultur.de/gefaehrliche-naehe-ki-psychose-und-die-sehnsucht-nach-menschlichkeit-100.html",
-      "description": "Unterhaltungen mit Chatbots wirken zum Teil wie Gespräche mit echten Menschen. Aber was passiert, wenn ein KI-System nicht nur reagiert, sondern uns bestätigt und scheinbar versteht? Schon gibt es das Schlagwort von der KI-Psychose. (Erstsendung 9.7.2026) Schroeder,Carina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 12 Nov 2026",
+      "title": "Babel gegen Bullerbü? Der ewige Konflikt zwischen Stadt und Land",
+      "url": "https://www.deutschlandfunkkultur.de/babel-gegen-bullerbue-der-ewige-konflikt-zwischen-stadt-und-land-100.html",
+      "description": "Stadt gegen Land: Ein Streit mit langer Tradition, bei dem es um mehr als Vorurteile und Lebensstile geht – schon immer. Es ist auch ein Konflikt um die Anerkennung von Lebensentwürfen, und einer, der immer wieder politisch instrumentalisiert wird. Wessel, Günther www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 25,
+      "priority": 24,
       "scoreDetail": {
-        "daily": 20,
+        "daily": 15,
         "phil": 5,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 25
+        "total": 24
       }
     },
     {
@@ -164,6 +164,22 @@
       }
     },
     {
+      "title": "Brain-Computer-Interfaces: Maschinen durch Gedankenkraft steuern",
+      "url": "https://www.deutschlandfunkkultur.de/brain-computer-interfaces-neurotechnologie-fuer-den-alltag-100.html",
+      "description": "Lange nur Science-Fiction, werden Gehirn-Computer-Schnittstellen inzwischen in der Medizin etwa für Gelähmte erprobt. Doch Tech-Konzerne haben längst einen anderen Markt im Blick: Neurotechnologie für den Alltag. Meyer, Anneke www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 23,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
+        "flaneur": 8,
+        "novelty": 0,
+        "total": 23
+      }
+    },
+    {
       "title": "Mondragón-Genossenschaften - ein Modell für alternatives Wirtschaften",
       "url": "https://www.deutschlandfunkkultur.de/70-jahre-mondrag-n-genossenschaften-ein-modell-fuer-alternatives-wirtschaften-102.html",
       "description": "Vor 70 Jahren gründete ein junger Priester in der baskischen Kleinstadt Mondragón eine Genossenschaft. Heute ist sie die größte Industriegenossenschaft der Welt. Ihre Eigentümer sind allein die Beschäftigten. Das Modell trotzt der Wirtschaftskrise. Groß, Martina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -177,22 +193,6 @@
         "flaneur": 8,
         "novelty": 0,
         "total": 23
-      }
-    },
-    {
-      "title": "Transformation - Der schwierige Weg zur klimafreundlichen Industrie",
-      "url": "https://www.deutschlandfunkkultur.de/nachhaltige-transformation-der-steinige-weg-zur-klimafreundlichen-industrie-100.html",
-      "description": "Die Industrie muss sich verändern, um klimaneutral zu werden. Für Unternehmen ist das ein schwieriger Wandel, der hohe Investitionen erfordert. Doch ausgerechnet die politischen Rahmenbedingungen sind oft unzureichend. (Erstsendung am 2.2.2026) Nordwig,Hellmuth www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 16 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
       }
     },
     {
@@ -212,10 +212,10 @@
       }
     },
     {
-      "title": "Graphic Medicine - Wenn Comics heilen helfen",
-      "url": "https://www.deutschlandfunkkultur.de/comics-graphic-novels-heilen-100.html",
-      "description": "Comics erzählen oft ehrlicher von Krankheiten als Patientenakten. Das Forschungsfeld Graphic Medicine bringt Medizin, Kunst und persönliche Erfahrung zusammen. Denn gezeichnete Geschichten können bei der Heilung helfen. (Erstsendung am 15.5.2025) Alegiani, Assunta www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 19 Nov 2026",
+      "title": "Bahnhöfe: Neuer Glanz für alte Bauten",
+      "url": "https://www.deutschlandfunkkultur.de/bahnhoefe-neuer-glanz-fuer-alte-bauten-100.html",
+      "description": "Einst galten Bahnhöfe als Kathedralen der Moderne – doch mit dem Siegeszug des Autos gerieten sie in die Krise. Neue Konzepte sollen helfen, sie attraktiver zu machen, um mehr Reisende auf die Schiene zu locken. Reischke, Martin www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,
@@ -228,10 +228,10 @@
       }
     },
     {
-      "title": "Kritische Rohstoffe: Wege aus der Abhängigkeit",
-      "url": "https://www.deutschlandfunkkultur.de/kritische-rohstoffe-wege-aus-der-abhaengigkeit-100.html",
-      "description": "Seltene Erden sind für Mikrochips, Batterien und E-Autos unverzichtbar. Deutschland bezieht viele dieser Rohstoffe aus China. Es ist damit verwundbar. Alternativen sind Recycling oder eine Kreislaufwirtschaft. Aber das klingt einfacher, als es ist. Schmidt, Thilo www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Tue, 17 Nov 2026",
+      "title": "Graphic Medicine - Wenn Comics heilen helfen",
+      "url": "https://www.deutschlandfunkkultur.de/comics-graphic-novels-heilen-100.html",
+      "description": "Comics erzählen oft ehrlicher von Krankheiten als Patientenakten. Das Forschungsfeld Graphic Medicine bringt Medizin, Kunst und persönliche Erfahrung zusammen. Denn gezeichnete Geschichten können bei der Heilung helfen. (Erstsendung am 15.5.2025) Alegiani, Assunta www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Thu, 19 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,

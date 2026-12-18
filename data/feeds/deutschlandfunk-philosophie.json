@@ -1,7 +1,7 @@
 {
   "sourceId": "deutschlandfunk-philosophie",
   "sourceName": "Sein und Streit (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-14T07:01:20.380399+00:00",
+  "fetchedAt": "2026-12-18T10:15:06.705374+00:00",
   "items": [
     {
       "title": "Digitale neue Welt: Smartphones zielen auf das Kind in uns",
@@ -22,22 +22,6 @@
     {
       "title": "Der Anti-Life-Hack: Warum Philosophie mehr ist als Ratgeberliteratur",
       "url": "https://www.deutschlandfunkkultur.de/der-anti-life-hack-warum-philosophie-mehr-ist-als-ratgeberliteratur-102.html",
-      "description": "Lauer, David www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 13 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "Der Anti-Life-Hack: Warum Philosophie mehr ist als Ratgeberliteratur",
-      "url": "https://www.deutschlandfunkkultur.de/der-anti-life-hack-warum-philosophie-mehr-ist-als-ratgeberliteratur-100.html",
       "description": "Lauer, David www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 13 Dec 2026",
       "thumbnail": "",
@@ -232,6 +216,22 @@
       "url": "https://www.deutschlandfunkkultur.de/adorno-vorlesungen-melinda-cooper-ueber-die-anachronismen-in-unserer-zeit-100.html",
       "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 29 Nov 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Philosophische Flaschenpost: Zhuangzi und der Schmetterling",
+      "url": "https://www.deutschlandfunkkultur.de/philosophische-flaschenpost-zhuangzi-und-der-schmetterling-100.html",
+      "description": "Scobel, Gert www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 01 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

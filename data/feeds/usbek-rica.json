@@ -1,38 +1,22 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-14T07:01:14.788746+00:00",
+  "fetchedAt": "2026-12-18T10:15:03.701128+00:00",
   "items": [
     {
-      "title": "« Pour peser sur le long terme, il faut faire des compromis »",
-      "url": "https://usbeketrica.com/fr/article/comment-rendre-le-long-terme-gouvernable-regards-croises-avec-clement-beaune-et-patrick-levy-waitz",
-      "description": "Comment sortir du court-termisme qui fragilise l’action publique ? Dans cet entretien croisé, Clément Beaune, haut-commissaire à la Stratégie et au Plan, et Patrick Levy-Waitz, vice-président du CESE et président de la Fondation Travailler autrement, avancent quelques pistes de réponses. Cette question épineuse est également au cœur de la résolution du Conseil économique, social et environnemental (CESE) intitulée « Pour un modèle de société soutenable, durable et inclusive. l'horizon 2050 ».",
-      "date": "Thu, 03 Dec 2026",
+      "title": "Sous les machines, la joie :  l’industrie peut-elle fabriquer un avenir radieux ?",
+      "url": "https://usbeketrica.com/fr/article/sous-les-machines-la-joie-l-industrie-peut-elle-fabriquer-un-avenir-radieux",
+      "description": "Le bonheur se trouve-t-il à la sortie de l’usine ? Question épineuse que le « Club des bons ancêtres », réuni lors du festival Usbek & Rica interrogeant le fun, est allé poser à François Vatin, professeur émérite de sociologie à Paris Nanterre, et Vincent Charlet, délégué général du think-tank « La Fabrique de l’Industrie ». Verdict : l’industrie a encore pas mal d’atouts pour séduire. Encore faut-il qu’elle s’en donne les moyens.",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 40,
+      "priority": 20,
       "scoreDetail": {
-        "daily": 25,
-        "phil": 10,
+        "daily": 5,
+        "phil": 15,
         "flaneur": 0,
-        "novelty": 5,
-        "total": 40
-      }
-    },
-    {
-      "title": "Comment « Blade Runner » a figé nos imaginaires du futur",
-      "url": "https://usbeketrica.com/fr/article/faut-il-debrancher-blade-runner",
-      "description": "Pourquoi la ville du futur imaginée par Ridley Scott en 1982 continue-t-elle de nous hanter en 2026 ? Alors que la série dérivée Blade Runner 2099 vient de débarquer sur Prime Video, retour sur un imaginaire répliqué jusqu’à la neutralisation totale. Un article initialement paru dans le numéro 40 de notre magazine papier, paru à l'été 2023 et dédié à la place de la nostalgie dans la pop culture.",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 4,
         "novelty": 0,
-        "total": 24
+        "total": 20
       }
     },
     {
@@ -68,10 +52,26 @@
       }
     },
     {
+      "title": "Qui veut la peau de l’Histoire ? On en parle avec Patrick Boucheron et Nota Bene",
+      "url": "https://usbeketrica.com/fr/article/qui-veut-la-peau-de-l-histoire-on-en-parle-avec-patrick-boucheron-et-nota-bene",
+      "description": "Mardi 3 novembre, l’historien Patrick Boucheron et le Youtubeur Benjamin Brillaud (alias Nota Bene) ont débattu de sujet sensible de « l’effacement de l’histoire », thème du nouveau numéro de notre magazine FUTUR. Une rencontre organisée à la Bibliothèque nationale de France par Usbek & Rica, en partenariat avec RetroNews, le service de presse en ligne de la BNF.",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Comment New York fait appel à l’IA pour identifier ses réglementations obsolètes",
       "url": "https://usbeketrica.com/fr/article/comment-new-york-fait-appel-a-l-ia-pour-identifier-ses-reglementations-obsoletes",
       "description": "Exit les lois redondantes et autres réglementations surannées. La gouverneure Kathy Hochul a soumis l'ensemble du corpus réglementaire qui régit l'État de New York à des outils d'intelligence artificielle pour identifier les textes devenus obsolètes. On vous explique.",
-      "date": "Fri, 11 Dec 2026",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -132,19 +132,19 @@
       }
     },
     {
-      "title": "« Il faut espérer que l’IA, si elle transforme le paysage musical, n'altère pas sa diversité »",
-      "url": "https://usbeketrica.com/fr/article/il-faut-esperer-que-l-ia-si-elle-transforme-le-paysage-musical-ne-vienne-pas-alterer-cette-diversite",
-      "description": "Conflit avec les ayants droit, peur d'une uniformisation de la création, obsolescence programmée de l’humain... La musique est la première industrie créative à avoir subi de plein fouet l’irruption de l’IA Pourtant, cette technologie peut être mise au service de la découvrabilité des œuvres, et ainsi faciliter la récupération des droits d'auteurs. De quoi bientôt sceller la réconciliation ? On a posé la question à Lisa Bost, responsable sectorielle numérique et référente IA chez Bpifrance, et Pi",
-      "date": "Fri, 04 Dec 2026",
+      "title": "À Chaillot, la scène se transforme à l’heure des algorithmes",
+      "url": "https://usbeketrica.com/fr/article/a-chaillot-la-scene-se-transforme-a-l-heure-des-algorithmes",
+      "description": "Intelligence artificielle, réalité virtuelle… Le numérique transforme les écritures scéniques et dessine de nouveaux territoires de création. À Chaillot - Théâtre national de la Danse, artistes et équipes expérimentent ces formes hybrides tout en interrogeant leur place dans le spectacle vivant.",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
+        "daily": 10,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
@@ -164,19 +164,35 @@
       }
     },
     {
-      "title": "« La comédie n'est pas censée durer dans le temps »",
-      "url": "https://usbeketrica.com/fr/article/la-comedie-n-est-pas-censee-durer-dans-le-temps",
-      "description": "Les comédies peuvent-elles survivre à l’épreuve du temps ? Entretien avec David Honnorat, co-créateur de la chaîne YouTube Calmos. Une conversation issue de notre ciné-club du 27 novembre, au Théâtre de la Concorde à Paris, à l’occasion de la deuxième édition du Futur Festival d'Usbek & Rica.",
-      "date": "Fri, 04 Dec 2026",
+      "title": "« Dune » ou « Avengers » ? Notre avis sur les deux blockbusters de science-fiction les plus attendus de l’année",
+      "url": "https://usbeketrica.com/fr/article/dune-ou-avengers-notre-avis-sur-les-deux-blockbusters-de-science-fiction-les-plus-attendus-de-l-annee",
+      "description": "Ce mercredi 16 décembre, sortent en salles simultanément Dune : Troisième partie, conclusion de l’adaptation de la saga culte de science-fiction signée Denis Villeneuve, et Avengers : Doomsday, nouvel affrontement épique entre les super-héros de l’univers Marvel. On a vu les deux, voici notre verdict.",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 4,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "Vampire post-apo, crime martien, bistouri horrifique... 5 BD pour un Noël futuriste",
+      "url": "https://usbeketrica.com/fr/article/vampire-post-apo-crime-martien-bistouri-horrifique-5-bd-pour-un-noel-futuriste",
+      "description": "Parce qu'une BD sur le futur est encore plus savoureuse au coin d'une cheminée ou entre deux repas trop copieux, la rédaction d'Usbek & Rica en a sélectionné cinq à glisser sous le sapin.",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://usbeketrica.com/fr/article/debat-presidentiel-sur-l-ia-5-enjeux-majeurs-oublies-par-les-candidats",
       "description": "Ce vendredi 4 décembre, Marine Le Pen, Gabriel Attal, Raphaël Glucksmann, Édouard Philippe et Bruno Retailleau ont débattu pendant près de deux heures sur l’IA. On a regardé le débat pour vous… et repéré quelques angles morts.",
       "date": "Fri, 04 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "ChatGPT fait-il de nous de meilleurs parents ?",
-      "url": "https://usbeketrica.com/fr/article/chatgpt-fait-il-de-nous-de-meilleurs-parents",
-      "description": "Pour recevoir des conseils avisés (au cœur de la nuit mais pas seulement), de plus en plus de jeunes parents se tournent vers un chatbot plutôt que vers leur mère ou leur pédiatre. Toujours disponible, jamais dans le jugement, l’IA générative promet des réponses sur mesure à l’énorme point d’interrogation que représente un nouveau-né. Une aide précieuse mais pas sans risques.",
-      "date": "Wed, 02 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

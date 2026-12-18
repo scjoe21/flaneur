@@ -1,8 +1,24 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-14T07:01:13.985337+00:00",
+  "fetchedAt": "2026-12-18T10:15:02.162776+00:00",
   "items": [
+    {
+      "title": "Réinventer l'amitié : L’amitié pour révolutionner la politique !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/l-amitie-pour-revolutionner-la-politique-4750541",
+      "description": "durée : 00:30:53  - Avec philosophie - par : Géraldine Mosna-Savoye - Geoffroy de Lagasnerie, philosophe et sociologue, est l'auteur d'une \"Éloge de l'amitié\". Pourquoi et en quoi l'amitié est-elle une vraie question politique ? Vos ami·es et vous, pourriez-vous transformer la société ? On y réfléchit en conclusion de cette série de 8 épisodes sur l'amitié !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Geoffroy de Lagasner",
+      "date": "Thu, 17 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 50,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 20,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 50
+      }
+    },
     {
       "title": "Peut-on ne penser à rien ? Discours chinois de la non-méthode",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/peut-on-ne-penser-a-rien-discours-chinois-de-la-non-methode-7265634",
@@ -20,99 +36,147 @@
       }
     },
     {
-      "title": "Relire les classiques avec André Comte-Sponville 3/4 : Penser contre Nietzsche (et avec Spinoza)",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/penser-contre-nietzsche-et-avec-spinoza-5771535",
-      "description": "durée : 00:58:18  - Avec philosophie - par : Géraldine Mosna-Savoye - Nietzsche a son petit charme, c'est sûr, il frappe par son sens du tragique, sa critique de la faiblesse, son rejet de toute morale et son grand oui à la vie ! Mais pourtant, André Comte-Sponville a quelques critiques à émettre... avec l'aide de Spinoza comme remède à cette philosophie !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : André Comte-Sponville ",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 33,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 25,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 33
-      }
-    },
-    {
-      "title": "Le temps du fantastique 2/3 : Comment le fantastique exprime-t-il une époque ?",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:03:53  - Le Pourquoi du comment : philo - par : Frédéric Worms - Au tournant de la Première Guerre mondiale, le fantastique n'est plus un jeu avec le surnaturel institué, il surgit de l'expérience humaine et affronte les vrais dangers de la vie \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Tue, 08 Dec 2026",
+      "title": "Réinventer l'amitié : Faire de l’amitié un mode de vie",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/faire-de-l-amitie-un-mode-de-vie-9788576",
+      "description": "durée : 00:27:30  - Avec philosophie - par : Géraldine Mosna-Savoye - Pourrait-on partir de l'amitié pour repenser les structures juridiques de notre société ? Et plus généralement nos normes ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Geoffroy de Lagasnerie Philosophe et sociologue français \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 30,
       "scoreDetail": {
-        "daily": 30,
-        "phil": 0,
+        "daily": 5,
+        "phil": 20,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
+      }
+    },
+    {
+      "title": "Comment les études créent-elles des amitiés ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-les-etudes-creent-elles-des-amities-7056713",
+      "description": "durée : 00:04:11  - Le Pourquoi du comment : philo - par : Frédéric Worms - Il y a peut-être quelque chose de fondamental qui est au cœur de nos vies, mais qu'il faut aussi protéger au cœur de nos institutions, ce qu'on appelle la vie étudiante : à savoir les relations entre les étudiantes et les étudiants, qui créent des combats communs au cœur d'une société. \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 30
       }
     },
     {
-      "title": "La terre, les terriens, les territoires 3/3 : Comment la Terre peut-elle nous réunir ?",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:03:52  - Le Pourquoi du comment : philo - par : Frédéric Worms - Il y a dans notre époque un paradoxe du rapport des êtres humains à la Terre : nous découvrons sa vulnérabilité mais dans cette fragilité même, nous voyons encore un espoir \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Wed, 02 Dec 2026",
+      "title": "Réinventer l'amitié : Du buddy movie à la bromance, philosophie d’une amitié virile",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/du-buddy-movie-a-la-bromance-philosophie-d-une-amitie-virile-2696533",
+      "description": "durée : 00:25:36  - Avec philosophie - par : Géraldine Mosna-Savoye - Parlons cinéma et parlons esthétique dans cet épisode qui décortique les représentations des amitiés masculines devenues de véritables genres : buddy movie, bromance... Pourquoi est-il si difficile d'assumer montrer sans détour des émotions intimes entre hommes ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Guillaume Orignac C",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 30,
       "scoreDetail": {
         "daily": 20,
-        "phil": 0,
+        "phil": 10,
         "flaneur": 0,
-        "novelty": 10,
+        "novelty": 0,
         "total": 30
       }
     },
     {
-      "title": "Relire les classiques avec André Comte-Sponville 1/4 : Montaigne, Descartes, Pascal : qu’est-ce que l’ego-philosophie ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/montaigne-descartes-pascal-qu-est-ce-que-l-ego-philosophie-9197909",
-      "description": "durée : 00:59:27  - Avec philosophie - par : Géraldine Mosna-Savoye - Le philosophe français André Comte-Sponville publie un ouvrage important réunissant 40 ans d'étude. Quatre épisodes en sa compagnie pour traverser une vie de philosophe, faite d'admirations et de critiques autour d'une pensée à la première personne.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : André Comte-Sponville Philosophe ",
-      "date": "Mon, 07 Dec 2026",
+      "title": "Enseigner, savoir, étudier 2/3 : Pourquoi faut-il instituer le savoir ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mardi-15-decembre-2026-1409256",
+      "description": "durée : 00:03:40  - Le Pourquoi du comment : philo - par : Frédéric Worms - L'école et l'université sont dans nos sociétés les deux grands types d'institutions du savoir. Il faut redire pourquoi elles sont toutes deux essentielles, et pourquoi il faut les protéger \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 29,
+      "priority": 30,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 4,
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 29
+        "total": 30
       }
     },
     {
-      "title": "Le nom sur le bout de la langue : des Entretiens de Confucius aux Essais de Montaigne",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/le-nom-sur-le-bout-de-la-langue-des-entretiens-de-confucius-aux-essais-de-montaigne-9914893",
-      "description": "durée : 00:03:05  - Le Fil philo - par : Romain Graziani - Face à un trou de mémoire, s'obstiner à retrouver un nom oublié ne fait souvent qu'empirer la situation. Comment expliquer ce paradoxe ? Des Entretiens de Confucius aux Essais de Montaigne, découvrez comment l'art du non-agir peut parfois être la meilleure façon de retrouver ce qui nous échappe.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'É",
-      "date": "Thu, 03 Dec 2026",
+      "title": "Réinventer l'amitié : Penser entre ami·es : Louise d’Épinay et les Lumières",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/penser-entre-ami-es-louise-d-epinay-et-les-lumieres-1666682",
+      "description": "durée : 00:26:54  - Avec philosophie - par : Géraldine Mosna-Savoye - Connaissez-vous Louise d'Épinay, celle qui a tenté d'élaborer sa philosophie à travers la correspondance qu'elle entretenait avec les philosophes des Lumières ? Non ? Eh bien, faisons-lui place et plongeons dans ses lettres.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Franck Salaün Professeur de littérature française du XVIII",
+      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
+        "daily": 5,
+        "phil": 20,
         "flaneur": 0,
-        "novelty": 10,
+        "novelty": 0,
         "total": 25
       }
     },
     {
-      "title": "Le temps du fantastique 1/3 : Pourquoi le fantastique est-il effrayant ?",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:03:26  - Le Pourquoi du comment : philo - par : Frédéric Worms - On définit le fantastique par l'irruption du surnaturel dans un monde ordinaire, mais il est aussi structurellement effrayant \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Mon, 07 Dec 2026",
+      "title": "Réinventer l'amitié : Aristote, l’amitié au cœur de la cité",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/aristote-l-amitie-au-coeur-de-la-cite-9369320",
+      "description": "durée : 00:28:07  - Avec philosophie - par : Géraldine Mosna-Savoye - A-t-on pensé à une meilleure philosophie depuis celle d'Aristote ? Pas sûr ! Philia, compagnonnage, bien commun nous occuperont lors du premier épisode de notre traversée de l'amitié, avec un premier arrêt aux sources : l'Antiquité.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Dimitri El Murr Philosophe, professeur en histoire",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 24,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 5,
+        "phil": 15,
         "flaneur": 4,
         "novelty": 0,
         "total": 24
+      }
+    },
+    {
+      "title": "Réinventer l'amitié : L’amitié queer : choisir sa famille",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/l-amitie-queer-choisir-sa-famille-7286017",
+      "description": "durée : 00:32:48  - Avec philosophie - par : Géraldine Mosna-Savoye - Peut-être à cause du rejet, familial ou sociétal, les amitiés queer, par la qualité de leurs liens, sont-elles des championnes toutes catégories ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Hélène Giannecchini Écrivaine, commissaire d’exposition et théoricienne de l’art, spécialiste des rapports entre texte et photographie \n",
+      "date": "Wed, 16 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Réinventer l'amitié : Rupture amicale : le cas Hannah Arendt et Gershom Scholem",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/rupture-amicale-le-cas-hannah-arendt-et-gershom-scholem-7486518",
+      "description": "durée : 00:27:33  - Avec philosophie - par : Géraldine Mosna-Savoye - Si l'amitié a permis à certains philosophes de penser, d'élaborer des concepts, elle a aussi ses fins tragiques, exemple avec la philosophe Hannah Arendt et Gershom Scholem.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Olivier Mannoni Traducteur, essayiste, directeur de l'École de Traduction Littéraire \n\nVous aimez ce podcast ? Pour écouter tous les épis",
+      "date": "Tue, 15 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Enseigner, savoir, étudier 1/3 : Pourquoi l'enseignement précède-t-il le savoir ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/pourquoi-l-enseignement-precede-t-il-le-savoir-3785618",
+      "description": "durée : 00:03:42  - Le Pourquoi du comment : philo - par : Frédéric Worms - Avant d'accéder au savoir, il faut y être invité par quelqu'un \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Mon, 14 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -132,99 +196,35 @@
       }
     },
     {
-      "title": "Le temps du fantastique 3/3 : Comment peut-on être kafkaïen ?",
-      "url": "https://www.radiofrance.fr",
-      "description": "durée : 00:04:07  - Le Pourquoi du comment : philo - par : Frédéric Worms - Un monde kafkaïen, c'est un monde où l'on se perd dans des dédales administratifs, comme dans \"Le Procès\" ou comme dans \"Le château\". Mais e terme de kafkaïen devrait aller aujourd'hui beaucoup plus loin encore \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Relire les classiques avec André Comte-Sponville 2/4 : Faire face au tragique de l’existence avec Épicure et Camus",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/faire-face-au-tragique-de-l-existence-avec-epicure-et-camus-9696760",
-      "description": "durée : 00:58:49  - Avec philosophie - par : Géraldine Mosna-Savoye - Annonce qui va peut-être ruiner votre journée : nous sommes toutes et tous mortel·les. La mort, en philosophie, est un éminent sujet, et pour le philosophe André Comte-Sponville qui nous accompagne cette semaine, Épicure et Camus ont la réponse à nos angoisses !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : André Comte-Sponvill",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 19,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 15,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 19
-      }
-    },
-    {
-      "title": "\"Le Purgatoire\" de Dante, reprendre sa vie en main en quatre étapes ! : Étape 4 : Les Portes du Paradis, tenez-bon, vous y êtes presque !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etape-4-les-portes-du-paradis-tenez-bon-vous-y-etes-presque-4396980",
-      "description": "durée : 00:58:12  - Avec philosophie - par : Géraldine Mosna-Savoye - L'ascension prend fin... Vous y êtes presque. Un personnage très important arrive : c'est Béatrice, l'amour perdu de Dante. Que va-t-il se passer ? La saison 2 est sur le point de prendre fin.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Martin Rueff Poète, traducteur et professeur français de littérature \n\nVous aimez ce podca",
-      "date": "Thu, 03 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 19,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 19
-      }
-    },
-    {
-      "title": "Rose-Marie Lagrave, sociologue : \"Beauvoir n'est pas une icône pour moi mais m'accompagne pour penser la vieillesse\"",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/rose-marie-lagrave-sociologue-sur-la-philosophe-simone-de-beauvoir-5532010",
-      "description": "durée : 00:58:14  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Rose-Marie Lagrave a grandement contribué à faire reconnaître les études féministes, notamment en fondant le master \"Genre, politique et sexualité\". Une maladie et les deuils de la vie l'ont amenée à travailler sur le vieillissement, et donc, à étudier Simone de Beauvoir, autrice de \"La Vieillesse\".  - équipe : Manon de La Selle, Anaïs Ysebaert, Nicolas Berger - invités : Rose-Marie Lagrave Sociologue spécialisée dans l",
-      "date": "Fri, 04 Dec 2026",
+      "title": "Réinventer l'amitié : Quand l’amitié est-elle devenue une affaire intime ?",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/quand-l-amitie-est-elle-devenue-une-affaire-intime-5571937",
+      "description": "durée : 00:31:16  - Avec philosophie - par : Géraldine Mosna-Savoye - Nous poursuivons notre traversée de l'amitié : après l'Antiquité, le christianisme modifie la conception de l'amitié qui devient un fait intime, et se vit comme une projection dans le tournant moderne, avec l'exemple de Montaigne et son célèbre \"Parce que c'était lui, parce que c'était moi\"...  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies ",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
+        "daily": 5,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
       }
     },
     {
-      "title": "Relire les classiques avec André Comte-Sponville 4/4 : Etty Hillesum et Simone Weil : peut-on être athée et mystique ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/etty-hillesum-et-simone-weil-peut-on-etre-athee-et-mystique-5877705",
-      "description": "durée : 00:58:43  - Avec philosophie - par : Géraldine Mosna-Savoye - Si le philosophe André Comte-Sponville se définit comme athée, il a vécu des expériences mystiques et revendique une certaine spiritualité qu’il distingue de la religion, et cela grâce à l'inspiration d'Etty Hillesum et Simone Weil.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : André Comte-Sponville Philosophe français \n\nVous aimez ce podcast ? Pour écout",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Le tracas du trac et le sermon à Confucius",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/le-tracas-du-trac-et-le-sermon-a-confucius-4489973",
+      "description": "durée : 00:03:04  - Le Fil philo - par : Romain Graziani - Avant une prise de parole en public, vos jambes tremblent, vos mains deviennent moites, votre voix s’étrangle. Et si la peur d’avoir le trac était précisément ce qui le déclenche ? Une parabole taoïste vous invite à sortir de ce cercle vicieux.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et membre de l'Insti",
+      "date": "Thu, 17 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 14,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 14
-      }
-    },
-    {
-      "title": "Marx au pouvoir : libérons-nous de nos aliénations !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/karl-marx-au-pouvoir-l-emancipation-ou-la-dictature-8657016",
-      "description": "durée : 01:00:02  - Les Philosophes au pouvoir - par : Laurence Devillairs - Et si Karl Marx était au pouvoir aujourd’hui ? Face au triomphe du capitalisme, à la crise du travail et aux nouvelles formes d’aliénation, que resterait-il de son projet d’émancipation ? Sa pensée peut-elle encore nous aider à imaginer une autre société ?  - équipe : Thierry Beauchamp, Souad Boukhorssa - invités : Dominique Méda Sociologue, haute-fonctionnaire et philosophe française, Jean-Numa Ducange Historien, profe",
-      "date": "Sat, 05 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
         "daily": 5,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {

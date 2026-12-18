@@ -1,8 +1,24 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-13T06:29:30.365406+00:00",
+  "fetchedAt": "2026-12-18T10:15:01.888248+00:00",
   "items": [
+    {
+      "title": "[BAC PHILO] Tu ne comprends rien à la philo ?",
+      "url": "https://www.youtube.com/shorts/-N2wd4Zusck",
+      "description": "Tu passes le bac de philo et tu ne comprends rien à la philosophie ? Mon avatar IA t'explique ce que c'est vraiment, et pourquoi ce n'est pas une affaire de par cœur.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #philo #réfléchir",
+      "date": "2026-12-16",
+      "thumbnail": "https://i2.ytimg.com/vi/-N2wd4Zusck/hqdefault.jpg",
+      "videoId": "-N2wd4Zusck",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 35
+      }
+    },
     {
       "title": "[BAC PHILO] Comment réviser le bac de philo ?",
       "url": "https://www.youtube.com/shorts/w3ftYU-LhCA",
@@ -36,19 +52,35 @@
       }
     },
     {
-      "title": "[BAC PHILO] Tu ne comprends rien à la philo ?",
-      "url": "https://www.youtube.com/shorts/SHPiA3_CRjM",
-      "description": "Tu passes le bac de philo et tu ne comprends rien à la philosophie ? Mon avatar IA t'explique ce que c'est vraiment, et pourquoi ce n'est pas une affaire de par cœur.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #philo #réfléchir",
-      "date": "2026-11-25",
-      "thumbnail": "https://i4.ytimg.com/vi/SHPiA3_CRjM/hqdefault.jpg",
-      "videoId": "SHPiA3_CRjM",
-      "priority": 35,
+      "title": "Le stupide, c'est toujours l'autre",
+      "url": "https://www.youtube.com/shorts/cfQv9iD7enc",
+      "description": "Tout le monde se pense intelligent, et personne ne se dit « je suis stupide ». Ce qui, mathématiquement, pose problème. Dans cette vidéo, je vous explique pourquoi on aime tant juger les autres stupides, et pourquoi, comme le disait Montaigne à propos de la barbarie, juger que l'autre est stupide, c'est peut-être ça, la stupidité.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LES LOIS DE LA STUPIDITÉ » : https://youtu.be/g7LyRp_KJ8c\n\n#philosophie #précepteur #stupidit",
+      "date": "2026-12-17",
+      "thumbnail": "https://i4.ytimg.com/vi/cfQv9iD7enc/hqdefault.jpg",
+      "videoId": "cfQv9iD7enc",
+      "priority": 30,
       "scoreDetail": {
         "daily": 15,
         "phil": 15,
         "flaneur": 0,
-        "novelty": 5,
-        "total": 35
+        "novelty": 0,
+        "total": 30
+      }
+    },
+    {
+      "title": "La trahison d'un ami",
+      "url": "https://www.youtube.com/shorts/0fVH6DYFN4s",
+      "description": "Il y a 2 000 ans, les stoïciens affirmaient déjà que ce qui nous met en colère, ce ne sont pas les autres, mais nos propres jugements. Dans cette vidéo, je vous explique pourquoi, dans la trahison d'un ami, ce qui nous fait souffrir n'est pas tant l'acte de trahison que nos attentes, nos espoirs et nos projections.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LE STOÏCISME - Perdre sa colère » : https://youtu.be/RkiZ88orTIo\n\n#philosophie #précepteur #stoïcisme #colère",
+      "date": "2026-12-13",
+      "thumbnail": "https://i1.ytimg.com/vi/0fVH6DYFN4s/hqdefault.jpg",
+      "videoId": "0fVH6DYFN4s",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -100,28 +132,12 @@
       }
     },
     {
-      "title": "Les Darwin Awards",
-      "url": "https://www.youtube.com/shorts/WjgOpfNMqgY",
-      "description": "Mort en voulant utiliser un grille-pain dans sa baignoire, mort en sautant d'un avion sans parachute… Les Darwin Awards récompensent les morts les plus stupides. Dans cette vidéo, je vous explique pourquoi on les appelle ainsi, et pourquoi la bêtise humaine est peut-être la seule chose qui donne une idée de l'infini.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LES LOIS DE LA STUPIDITÉ » : https://youtu.be/g7LyRp_KJ8c\n\n#philosophie #précepteur #stupidité #bêtise #dar",
-      "date": "2026-11-22",
-      "thumbnail": "https://i4.ytimg.com/vi/WjgOpfNMqgY/hqdefault.jpg",
-      "videoId": "WjgOpfNMqgY",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "La Terre plate",
-      "url": "https://www.youtube.com/shorts/55sSHzBFKJ0",
-      "description": "Pour la plupart d'entre nous, dire que la Terre est ronde, c'est une évidence. Mais êtes-vous capable de le prouver ? Dans cette vidéo, je vous explique pourquoi ce qu'on appelle une évidence n'est souvent qu'une information à laquelle on est habitué, et pourquoi celui qui pense que la Terre est plate n'est pas stupide.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LES LOIS DE LA STUPIDITÉ » : https://youtu.be/g7LyRp_KJ8c\n\n#philosophie #précepteur #terreplate #évidenc",
-      "date": "2026-12-06",
-      "thumbnail": "https://i2.ytimg.com/vi/55sSHzBFKJ0/hqdefault.jpg",
-      "videoId": "55sSHzBFKJ0",
+      "title": "MICHEL CLOUSCARD - Comment le capitalisme nous manipule",
+      "url": "https://www.youtube.com/watch?v=XoZtVg9j6nA",
+      "description": "Autrefois, être libre, c'était savoir dire non à ses désirs. Aujourd'hui, c'est leur dire oui. Pour le philosophe Michel Clouscard, ce renversement n'a rien d'un hasard : le capitalisme ne repose plus sur l'austérité et l'effort, mais sur la séduction, le désir et la transgression. Dans cet extrait de mon entretien sur la chaîne « Histoire Itinérante », je reviens sur ce qu'il appelle le « libéralisme libertaire ».\n\n▶️ Voir l'entretien en intégralité : https://youtu.be/c8lMDdUFJp4\n\n#Philosophie ",
+      "date": "2026-12-16",
+      "thumbnail": "https://i1.ytimg.com/vi/XoZtVg9j6nA/hqdefault.jpg",
+      "videoId": "XoZtVg9j6nA",
       "priority": 25,
       "scoreDetail": {
         "daily": 15,
@@ -132,12 +148,12 @@
       }
     },
     {
-      "title": "Vos émotions viennent de vos jugements",
-      "url": "https://www.youtube.com/shorts/wUeP0AEVgWg",
-      "description": "Quand on souffre, on cherche toujours une cause extérieure : on m'a manqué de respect, on m'a abandonné… Dans cette vidéo, je vous lis un passage de mon livre sur le stoïcisme : pourquoi ce ne sont pas les faits qui nous font souffrir, mais le jugement qu'on porte sur eux.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de mon livre « Les 10 principes du stoïcisme pour rester maître de soi » : https://amzn.to/4eav3pd (lien rémunéré par Amazon)\n\n#philosophie #précepteur #stoïcisme #émo",
-      "date": "2026-11-24",
-      "thumbnail": "https://i4.ytimg.com/vi/wUeP0AEVgWg/hqdefault.jpg",
-      "videoId": "wUeP0AEVgWg",
+      "title": "La Terre plate",
+      "url": "https://www.youtube.com/shorts/55sSHzBFKJ0",
+      "description": "Pour la plupart d'entre nous, dire que la Terre est ronde, c'est une évidence. Mais êtes-vous capable de le prouver ? Dans cette vidéo, je vous explique pourquoi ce qu'on appelle une évidence n'est souvent qu'une information à laquelle on est habitué, et pourquoi celui qui pense que la Terre est plate n'est pas stupide.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LES LOIS DE LA STUPIDITÉ » : https://youtu.be/g7LyRp_KJ8c\n\n#philosophie #précepteur #terreplate #évidenc",
+      "date": "2026-12-06",
+      "thumbnail": "https://i2.ytimg.com/vi/55sSHzBFKJ0/hqdefault.jpg",
+      "videoId": "55sSHzBFKJ0",
       "priority": 25,
       "scoreDetail": {
         "daily": 15,
@@ -174,22 +190,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "[BAC PHILO] Nietzsche expliqué par mon avatar IA",
-      "url": "https://www.youtube.com/shorts/nKNnFaYoBFM",
-      "description": "Tu veux la meilleure note possible au bac de philo ? Mon avatar IA te résume la pensée des philosophes. Il va droit à l'essentiel, et tu peux lui poser toutes tes questions.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #nietzsche #surhomme",
-      "date": "2026-11-21",
-      "thumbnail": "https://i3.ytimg.com/vi/nKNnFaYoBFM/hqdefault.jpg",
-      "videoId": "nKNnFaYoBFM",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 15,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
