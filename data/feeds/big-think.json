@@ -1,24 +1,8 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-18T19:39:33.869439+00:00",
+  "fetchedAt": "2026-12-18T22:23:45.995797+00:00",
   "items": [
-    {
-      "title": "I asked centuries-old companies how they lasted so long. It was the wrong question.",
-      "url": "https://bigthink.com/the-outlast-journal/what-is-worth-keeping-alive/",
-      "description": "At a private retreat in Aspen last fall, a man pursuing immortality was asked a straightforward question: “Why do you want to live to 150?” \n The man was Bryan Johnson, a tech entrepreneur who has become famous for spending millions of dollars trying to slow his biological clock. The person asking the question was Ezekiel Emanuel, a physician and bioethicist who has said he would be content to live to 75. When asked why he wanted to live so long, Johnson “didn’t say anything,” Emanuel  later rec",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/worth-keeping-alive_lead_4x5.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 44,
-      "scoreDetail": {
-        "daily": 35,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 44
-      }
-    },
     {
       "title": "Why do some people crave meaning and others don’t care?",
       "url": "https://bigthink.com/mini-philosophy/why-do-some-people-crave-meaning-and-others-dont-care/",
@@ -97,6 +81,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 30
+      }
+    },
+    {
+      "title": "What Is Life?: A live conversation",
+      "url": "https://bigthink.com/series/conversations/what-is-life-a-live-conversation/",
+      "description": "How would you answer the question “What is life?” It’s what we asked some of the world’s brightest minds for our first-ever Question of the Year magazine. We went live to take you behind the scenes of the magazine and dig deeper into this complex question. \n Astrophysicist Adam Frank and philosopher Agnes Callard joined Big Think Executive Producer Dan Hayes for a candid conversation about how life began, whether it exists beyond Earth, and what we should do with our own finite lives. \n \n This v",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/speakersthumb.jpg?quality=85&w=640",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {

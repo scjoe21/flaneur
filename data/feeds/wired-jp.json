@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-18T19:39:56.636218+00:00",
+  "fetchedAt": "2026-12-18T22:24:09.059863+00:00",
   "items": [
     {
       "title": "「Commodore Callback 8020」レビュー：90年代の懐かしさと不便さが詰まった折り畳み式携帯電話",
@@ -81,6 +81,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "AIブームを支える中国バイブコーディングの中心地",
+      "url": "https://wired.jp/article/sz-what-chinas-vibe-coding-capital-can-tell-us-about-the-ai-boom/",
+      "description": "中国の企業文化にとらわれず、AIで未来を切り開こうとするテックワーカーたちが、杭州郊外の小さな町、良渚に集まっている。",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -215,22 +231,6 @@
       "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来",
       "url": "https://wired.jp/article/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
       "description": "グーグルは最新の画像生成AIモデル「Nano Banana 3」とともに、新たな制作インターフェイスを発表した。開発を率いた元アップルのデザイナーが、プロンプトだけに頼らない画像制作の可能性を語った。",
-      "date": "Tue, 15 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AIにしか理解できない言語「ニューラル語」、その広がりがもたらすリスク",
-      "url": "https://wired.jp/article/great-the-robots-are-speaking-in-tongues-now/",
-      "description": "AIエージェントが連携して複雑な問題に取り組むなかで、機械同士でしか通じない言語「ニューラル語」が広がりつつある。人間がその言語を理解できなければ、AIを制御できなくなるおそれがある。",
       "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
