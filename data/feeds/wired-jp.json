@@ -1,8 +1,24 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-18T22:24:09.059863+00:00",
+  "fetchedAt": "2026-12-19T19:54:01.449609+00:00",
   "items": [
+    {
+      "title": "天問2号　カモオアレワ",
+      "url": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
+      "description": "中国の探査機「天問2号」が12月5日、地球の準衛星「カモオアレワ」で試料を採取した。日本と米国に続く3カ国目の成果で、中国国家航天局は採取を実施した天体として最小だとしている。この小さな天体は、本当に月のかけらなのだろうか。",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 5
+      }
+    },
     {
       "title": "「Commodore Callback 8020」レビュー：90年代の懐かしさと不便さが詰まった折り畳み式携帯電話",
       "url": "https://wired.jp/review/commodore-callback-8020/",
@@ -52,35 +68,51 @@
       }
     },
     {
-      "title": "AIは“恥知らず”であることの価値を上書きするのか？",
-      "url": "https://wired.jp/article/sz-will-ai-overwrite-our-sense-of-shame/",
-      "description": "AIアライメントに勤しむテック業界は長年にわたって、自らの善悪の判断基準が一般とは異なっていることを自覚している反逆者たちによって運営されてきた。",
-      "date": "Tue, 15 Dec 2026",
+      "title": "チームラボ 浜離宮、ルノーの新型EVほか──編集部が注目する5つのトピック【WIRED INSIDER】",
+      "url": "https://wired.jp/article/insider-teamlab-renault-cledepeaubeaute-ai-siaf/",
+      "description": "最新のプロダクトから思考を揺さぶるイベントまで、編集部がいま注目するアレコレを紹介！",
+      "date": "Sat, 19 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-2",
-      "url": "https://wired.jp/article/article/taiyo-fujii-okubo-seven-10/",
-      "description": "旅支度に訪れた青空市場で、セブンは丸野に問う。なぜここまで助けてくれるのか。返ってきたのは「あいつが嫌なんだよ」のひとことと、金では説明のつかない三ツ環の素顔だった。SF作家・藤井太洋による「近未来クライム小説」エピソード3の第2回！（全4回）",
-      "date": "Tue, 15 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "山崎貴は『ゴジラ-0.0』を世界のリーダーたちに観てもらいたい",
+      "url": "https://wired.jp/article/how-takashi-yamazaki-brought-godzilla-back-to-life/",
+      "description": "日本の映画監督が『ゴジラ-1.0』で予想外のオスカーを受賞してから2年。最新作『ゴジラ-0.0』が前作を超える作品になるために、山崎監督はいかに挑んだのか。",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "記憶は「移植」できるのか？ プラナリアをめぐる60年越しの謎",
+      "url": "https://wired.jp/article/are-memories-transferable-meet-the-scientists-replicating-an-infamous-study-to-find-out/",
+      "description": "1960年代。真っぷたつに切ると2匹に再生するプラナリアは、共食いによって記憶を受け継ぐことができると発表した異色の科学者がいた。科学界を騒がせた奇妙な実験が残した謎を、60年を経たいまも研究者たちが追い続けている。",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -200,38 +232,6 @@
       "url": "https://wired.jp/article/flora-ai-ivy-agent/",
       "description": "ニューヨークを拠点とするスタートアップFloraが新たに開発したAIエージェント「Ivy」。デジタルホワイトボードを軸に、PhotoshopやFigmaなど複数の制作ツールを操作できるのが特徴だ。",
       "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "JR東日本が“自走するゴミ箱”の導入を真剣に考えている理由",
-      "url": "https://wired.jp/article/jr-east-autonomous-trash-can-robot-shinjuku-station/",
-      "description": "「世界で最も混雑する駅」として知られる新宿駅で、“自律走行するゴミ箱”が期間限定で登場した。この実証実験に挑んだJR東日本は、どんな課題解決を目指したのか。",
-      "date": "Tue, 15 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "「Nano Banana 3」でAI画像生成を次の段階へ。元アップルのデザイナーが描く未来",
-      "url": "https://wired.jp/article/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "description": "グーグルは最新の画像生成AIモデル「Nano Banana 3」とともに、新たな制作インターフェイスを発表した。開発を率いた元アップルのデザイナーが、プロンプトだけに頼らない画像制作の可能性を語った。",
-      "date": "Tue, 15 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

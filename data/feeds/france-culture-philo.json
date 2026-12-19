@@ -1,7 +1,7 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-18T22:23:29.279802+00:00",
+  "fetchedAt": "2026-12-19T19:53:11.231056+00:00",
   "items": [
     {
       "title": "Réinventer l'amitié : L’amitié pour révolutionner la politique !",
@@ -17,6 +17,22 @@
         "flaneur": 0,
         "novelty": 5,
         "total": 50
+      }
+    },
+    {
+      "title": "Pascal au pouvoir : ne soyons ni divertis, ni soumis !",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/pascal-au-pouvoir-pas-de-justice-sans-ordre-3733991",
+      "description": "durée : 00:59:12  - Les Philosophes au pouvoir - par : Laurence Devillairs - Et si la pensée de Pascal pouvait éclairer notre manière de gouverner ? Face aux passions humaines, à l’ambition et aux contradictions du pouvoir, comment concilier justice, autorité et paix civile ? Quel regard porterait-il sur nos démocraties et leurs institutions ?  - équipe : Thierry Beauchamp, Souad Boukhorssa - invités : Christophe Litwin Maître de conférences en histoire de la philosophie moderne à Université Par",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -160,22 +176,6 @@
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Thoreau au pouvoir : revenons à l'essentiel !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-philosophes-au-pouvoir/thoreau-au-pouvoir-peut-on-gouverner-autrement-2184159",
-      "description": "durée : 00:58:40  - Les Philosophes au pouvoir - par : Laurence Devillairs - Thoreau, penseur de la liberté, de la désobéissance civile et d’une vie en harmonie avec la nature, peut-il encore nous aider à repenser le pouvoir, la démocratie et notre manière de vivre ensemble ?  - équipe : Thierry Beauchamp, Souad Boukhorssa \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Sat, 12 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 20
       }
     },

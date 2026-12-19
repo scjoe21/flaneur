@@ -1,29 +1,13 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-18T22:23:46.354774+00:00",
+  "fetchedAt": "2026-12-19T19:53:36.946668+00:00",
   "items": [
     {
       "title": "Can We Live Without Encryption?",
       "url": "https://www.theatlantic.com/ideas/2026/12/encryption-ai-cryptography-cybersecurity/689788/?utm_source=feed",
       "description": "",
       "date": "2026-12-17",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Why New York Sacrificed Its Safe Subways",
-      "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-10",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -65,6 +49,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Do the Anti-Vax Influencers Feel Bad Now?",
+      "url": "https://www.theatlantic.com/ideas/2026/12/maha-moms-vaccines-wellness/689612/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-19",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

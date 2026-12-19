@@ -1,7 +1,7 @@
 {
   "sourceId": "the-marginalian",
   "sourceName": "The Marginalian",
-  "fetchedAt": "2026-12-18T22:23:47.427933+00:00",
+  "fetchedAt": "2026-12-19T19:53:38.140203+00:00",
   "items": [
     {
       "title": "How Love (Finally) Comes to You",
@@ -84,19 +84,19 @@
       }
     },
     {
-      "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
-      "url": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
-      "description": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\"",
-      "date": "Thu, 10 Dec 2026",
+      "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+      "url": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+      "description": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted by a Somerset Maugham short story about a man who dies of hiccups after a woman casts a spell on him. Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodi",
+      "date": "Fri, 18 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 29,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 10,
-        "total": 30
+        "daily": 25,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 29
       }
     },
     {
@@ -164,6 +164,22 @@
       }
     },
     {
+      "title": "Bertrand Russell on the Two Ingredients of Sanity in a Crazy World",
+      "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/",
+      "description": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was ragi",
+      "date": "Fri, 18 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
       "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
       "url": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
       "description": "We are not \"patches of life scattered through an infinite sea of non-living substance\" but \"specks of relative death in an infinite ocean of life.\"",
@@ -224,22 +240,6 @@
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "The Myth of Closure",
-      "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
-      "description": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.\"",
-      "date": "Fri, 11 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 5
       }
     }

@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-18T22:23:27.330989+00:00",
+  "fetchedAt": "2026-12-19T19:53:10.687516+00:00",
   "items": [
     {
       "title": "[BAC PHILO] Tu ne comprends rien à la philo ?",
@@ -180,6 +180,22 @@
       }
     },
     {
+      "title": "[BAC PHILO] Mes fiches pour réussir le bac de philo",
+      "url": "https://www.youtube.com/shorts/kIe-uuGXK1s",
+      "description": "Tu as peur de ne pas être prêt le jour du bac de philo ? J'ai réuni tout le programme en 17 fiches de révision. Pour chaque notion, tu as les distinctions à connaître, les auteurs à citer, les pièges à éviter et des plans tout prêts sur des sujets déjà tombés au bac.\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #fiches #révisions",
+      "date": "2026-12-19",
+      "thumbnail": "https://i4.ytimg.com/vi/kIe-uuGXK1s/hqdefault.jpg",
+      "videoId": "kIe-uuGXK1s",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "HUBRIS - Le fantasme de toute-puissance",
       "url": "https://www.youtube.com/watch?v=eDpBeo5D7mA",
       "description": "Depuis Icare et Prométhée, notre histoire semble traversée par un même désir : dépasser ce qui paraissait impossible. Les Grecs donnaient un nom à cette démesure : l’hubris. Mais cette force qui nous pousse à dépasser nos limites est aussi celle qui peut conduire au fantasme de toute-puissance, lorsque plus aucune limite morale, politique ou naturelle ne semble devoir s’appliquer à nous.\n\nL'épisode aborde les notions de démesure, de limites et de fantasme de toute-puissance. Sans oublier le cas ",
@@ -202,22 +218,6 @@
       "date": "2026-12-09",
       "thumbnail": "https://i2.ytimg.com/vi/95UHtHatIJ4/hqdefault.jpg",
       "videoId": "95UHtHatIJ4",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "[BAC PHILO] Mes fiches pour réussir le bac de philo",
-      "url": "https://www.youtube.com/shorts/0ysMwqbA9-A",
-      "description": "Tu as peur de ne pas être prêt le jour du bac de philo ? J'ai réuni tout le programme en 17 fiches de révision. Pour chaque notion, tu as les distinctions à connaître, les auteurs à citer, les pièges à éviter et des plans tout prêts sur des sujets déjà tombés au bac.\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #fiches #révisions",
-      "date": "2026-11-28",
-      "thumbnail": "https://i1.ytimg.com/vi/0ysMwqbA9-A/hqdefault.jpg",
-      "videoId": "0ysMwqbA9-A",
       "priority": 15,
       "scoreDetail": {
         "daily": 5,

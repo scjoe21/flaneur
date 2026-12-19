@@ -1,24 +1,8 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-12-18T22:24:01.499852+00:00",
+  "fetchedAt": "2026-12-19T19:53:55.635313+00:00",
   "items": [
-    {
-      "title": "日常の一部になる",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/care_genba_art/37883",
-      "description": "2020年、新型コロナウイルスの感染が広がったころ、耳原総合病院では面会が大きく制限されました。患者と家族が会えない。人が集まるイベントも開けない。病院で働く人たちは感染対策をしながら目の前の仕事を続けていました。その […]",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
     {
       "title": "日本と文字への問い—地域神話から「神代文字」へ",
       "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38024",
@@ -49,6 +33,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "天狗少年現る！―脱魂・憑霊する「仙童寅吉」",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38246",
+      "description": "一九九二年、小説家・大江健三郎はシカゴ大学の講演で、天狗に師事していた少年の話をした。大江いわく、幼いころ祖母から。文政年間に大江の先祖が生涯にただ一度、江戸を訪れたときの話を聞いたそうだ。大江の先祖が江戸のある料理屋 […]",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

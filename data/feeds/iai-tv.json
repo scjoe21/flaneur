@@ -1,7 +1,7 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-12-18T22:23:57.067645+00:00",
+  "fetchedAt": "2026-12-19T19:53:52.430727+00:00",
   "items": [
     {
       "title": "Should the state organise your death? | Kathleen Stock",
@@ -81,6 +81,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "We have been \"incredibly stupid\" about AI | Carlo, Mallaby, Varadkar, Gove",
+      "url": "https://www.youtube.com/watch?v=VG5RQtS3jug",
+      "description": "Silkie Carlo, Leo Varadkar, Sebastian Mallaby and Michael Gove discuss if tech companies are more powerful than states.\n\nIs your country subservient to corporations? \n\nWith a free trial, you can watch the full debate NOW at https://iai.tv/video/the-nation-state-vs-big-tech?utm_source=YouTube&utm_medium=description\n\nIn the battle over how we should govern ourselves, the nation state has long been the clear winner, providing the law, defence and public services.  But critics argue that the indepen",
+      "date": "2026-12-19",
+      "thumbnail": "https://i3.ytimg.com/vi/VG5RQtS3jug/hqdefault.jpg",
+      "videoId": "VG5RQtS3jug",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -190,22 +206,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "We should sit with contradiction | Louisa Munch",
-      "url": "https://www.youtube.com/shorts/6Vi5FVV3iI8",
-      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/the-media-manufactures-your-ignorance-with-louisa-munch\n\n#neoliberalism #contradictions #ideas #university",
-      "date": "2026-12-05",
-      "thumbnail": "https://i3.ytimg.com/vi/6Vi5FVV3iI8/hqdefault.jpg",
-      "videoId": "6Vi5FVV3iI8",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
