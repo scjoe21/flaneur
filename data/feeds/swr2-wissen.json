@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-19T19:53:46.242984+00:00",
+  "fetchedAt": "2026-12-20T20:34:20.751718+00:00",
   "items": [
     {
       "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
@@ -164,6 +164,22 @@
       }
     },
     {
+      "title": "Nation Branding – Wenn Staaten zu Marken werden",
+      "url": "https://www.swr.de/swrkultur/wissen/nation-branding-wenn-staaten-zu-marken-werden-102.html",
+      "description": "\"Deutschland\" ist – auch – eine Marke. Genauso wie die Schweiz oder Schweden. Mit all diesen Staaten verbinden wir etwas. Und das ist kein Zufall.",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Was KI und Roboter mit uns machen – Die psychologische Seite der Technik",
       "url": "https://www.swr.de/swrkultur/wissen/was-ki-und-roboter-mit-uns-machen-die-psychologische-seite-der-technik-100.html",
       "description": "Ist es gut oder eher kontraproduktiv, wenn Roboter menschenähnlich designt sind? Wohin führt es, wenn mich die KI lobt und bestätigt? Und verlieren wir durch KI eigene Fähigkeiten?",
@@ -174,22 +190,6 @@
       "scoreDetail": {
         "daily": 10,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Das Auto und wir – Eine komplizierte Liebe",
-      "url": "https://www.swr.de/swrkultur/wissen/das-auto-und-wir-eine-komplizierte-liebe-100.html",
-      "description": "Der ADAC, der am 5. Dezember 2026 sein 80. Jubiläum feiert, ist der mitgliederstärkste Verband in Deutschland. Ohne Auto leben? – Für viele nicht vorstellbar. Es steht gleichzeitig für Freiheit und für viele Probleme, die es mit sich bringt.",
-      "date": "Thu, 3 Dec 2026 ",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 15

@@ -1,7 +1,7 @@
 {
   "sourceId": "iai-tv",
   "sourceName": "The Institute of Art and Ideas (IAI)",
-  "fetchedAt": "2026-12-19T19:53:52.430727+00:00",
+  "fetchedAt": "2026-12-20T20:34:24.763234+00:00",
   "items": [
     {
       "title": "Should the state organise your death? | Kathleen Stock",
@@ -164,22 +164,6 @@
       }
     },
     {
-      "title": "Do doctors enable death? | Kathleen Stock",
-      "url": "https://www.youtube.com/shorts/DZHTWw8_A6o",
-      "description": "With a free trial, you can watch the full talk NOW at https://iai.tv/video/when-compassion-turns-dangerous?utm_source=YouTube&utm_medium=description\n\n#dying #death #philosophy #medicine #doctor",
-      "date": "2026-12-06",
-      "thumbnail": "https://i1.ytimg.com/vi/DZHTWw8_A6o/hqdefault.jpg",
-      "videoId": "DZHTWw8_A6o",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
       "title": "Did the big bang create a mirror universe? | Neil Turok",
       "url": "https://www.youtube.com/watch?v=Z0wUeldZoLM",
       "description": "Neil Turok discusses the big bang and the potential for a mirror universe.\n\nWith a free trial, you can watch the full talk NOW at https://iai.tv/video/neil-turok-the-big-bang-hides-the-mirror-universe\n\nWhat if the Big Bang isn't a singularity at the beginning of time, but a mirror in which another universe is reflected? Join Higgs Chair of Theoretical Physics, Neil Turok, as he argues our universe has a twin running backwards in time on the other side of the Big Bang, one in which antiparticles ",
@@ -193,6 +177,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "What happens during sleep paralysis? | Baland Jalal",
+      "url": "https://www.youtube.com/shorts/7aF0f9z6nXI",
+      "description": "Listen to the full interview here: https://pfot.riverside.com/ \n\n#brain #science #psychology #philosophy",
+      "date": "2026-12-20",
+      "thumbnail": "https://i4.ytimg.com/vi/7aF0f9z6nXI/hqdefault.jpg",
+      "videoId": "7aF0f9z6nXI",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {

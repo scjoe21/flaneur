@@ -1,8 +1,40 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-19T19:54:01.449609+00:00",
+  "fetchedAt": "2026-12-20T20:34:31.334041+00:00",
   "items": [
+    {
+      "title": "北極では緑化が進み、火災が激しさを増し、海は酸性化している",
+      "url": "https://wired.jp/article/arctic-report-card-greening-wildfire-acidification/",
+      "description": "北極の環境を毎年まとめる「北極レポートカード」の2026年版が、米国政府の支援打ち切りを経て公表された。そこには陸から海まで、急速に変貌しつつある北極の姿が記録されている。",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "ビットコインは数学を信じた。半値になったいま、何を信じるのか｜Crypto Matters",
+      "url": "https://wired.jp/article/sz-crypto-matters-bitcoin-crash/",
+      "description": "ビットコインの暗号は破られたのか？ だとしたら「凍結」するべきなのか？ それを誰が決めるのか？ ビットコインの存在証明がいまこそ問われている。",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
     {
       "title": "天問2号　カモオアレワ",
       "url": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
@@ -52,19 +84,51 @@
       }
     },
     {
-      "title": "デジタルウォーの最前線・東南アジアが生み出す〈新現実〉──「アメリカン・ドッペルゲンガー」by 池田純一#23",
-      "url": "https://wired.jp/article/american-doppelganger-23/",
-      "description": "休眠状態のゲーム会社を買い取り、改名しただけの新興企業が、なぜ行列のできるNVIDIA製GPUを大量に手にできたのか。フアン事件の「もう一方の当事者」Megaspeedをたどると、米中印がしのぎを削る東南アジアの新しい現実に行き着く。",
-      "date": "Wed, 16 Dec 2026",
+      "title": "サウナに入ると寿命は延びるのか？",
+      "url": "https://wired.jp/article/can-sitting-in-a-sauna-help-you-live-longer/",
+      "description": "フィンランドの研究では、サウナの利用頻度と死亡リスクの低さとの関連が報告されている。長寿やデトックスなど、サウナに期待される健康効果には、どこまで科学的な裏づけがあるのだろうか。",
+      "date": "Sun, 20 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "メタの大規模データセンター計画、波乱の幕開け",
+      "url": "https://wired.jp/article/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "description": "メタはデータセンターの新規稼働容量に関する年内目標のひとつを達成できない見通しだ。アマゾン出身の幹部の相次ぐ登用に一部の従業員からは戸惑いの声も上がるが、メタは計画が順調に進んでいると強調する。",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "わたしのニーズを先読みし始めたAIエージェント。正直言って怖い",
+      "url": "https://wired.jp/article/my-ai-agents-are-anticipating-my-needs-help/",
+      "description": "指示を出さなくても自ら情報を集め、さまざまな作業をこなすAIエージェントが登場している。大手テック企業の製品や、ユーザー自身の裁量を重視する「Hermes」を試しながら、AIはいったい誰のために働くのかを考えた。",
+      "date": "Sat, 19 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -168,70 +232,6 @@
       "url": "https://wired.jp/article/sz-kate-tolo-says-her-quest-to-be-the-female-bryan-johnson-is-for-women/",
       "description": "夜間の陰核勃起を記録し、月経中に極度の高温に身を晒す──「女性版ブライアン・ジョンソン」を目指すトロが過酷な検査を自らに課すのは、すべて「世界中の女性」のためだという。",
       "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "BodySharingが当たり前になる未来とは──H2L × 乃村工藝社が取り組むWIRED Sci-Fiプロトタイピング",
-      "url": "https://wired.jp/article/bodysharing-for-business/",
-      "description": "WIRED Sci-Fiプロトタイピング研究所は、BodySharingのさらなる未来での利活用の可能性を見出すため、SF作家の藤井太洋を迎え、乃村工藝社とH2L, Inc.の2社とワークショップを行なった。",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "生命のいない惑星にも「生命の兆候」が現れる？ 鍵を握る恒星の紫外線",
-      "url": "https://wired.jp/article/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
-      "description": "生命活動と関連づけられるガスは、地球外生命を探る重要な手がかりだ。しかし、太古の地球に似た大気を想定したシミュレーションでは、恒星の紫外線が見せかけの生命の兆候を生み出しうることが示された。",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "世界最古、約260万年前の「ゾウ類解体」の現場が発見される",
-      "url": "https://wired.jp/article/oldest-known-elephant-butchery-site-found-in-ethiopia/",
-      "description": "エチオピアの遺跡で約260万年前のゾウの死骸と、その周囲でつくられたとみられる大量の石器が見つかった。人類進化の歴史における初期の石器づくりが、ゾウの解体と直結していたことを示す最古の証拠だという。",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AIツールを束ねる「ハーネス」の開発競争が加速している",
-      "url": "https://wired.jp/article/flora-ai-ivy-agent/",
-      "description": "ニューヨークを拠点とするスタートアップFloraが新たに開発したAIエージェント「Ivy」。デジタルホワイトボードを軸に、PhotoshopやFigmaなど複数の制作ツールを操作できるのが特徴だ。",
-      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

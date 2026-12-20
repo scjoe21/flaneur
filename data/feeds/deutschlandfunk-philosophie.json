@@ -1,24 +1,8 @@
 {
   "sourceId": "deutschlandfunk-philosophie",
   "sourceName": "Sein und Streit (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-19T19:53:16.642086+00:00",
+  "fetchedAt": "2026-12-20T20:33:55.626092+00:00",
   "items": [
-    {
-      "title": "Digitale neue Welt: Smartphones zielen auf das Kind in uns",
-      "url": "https://www.deutschlandfunkkultur.de/digitale-neue-welt-smartphones-zielen-auf-das-kind-in-uns-100.html",
-      "description": "Dass Kinder durch zu viel Zeit an Bildschirmen geschädigt werden können, ist mittlerweile auch in der Politik angekommen – Stichwort Social-Media-Verbot. Der Philosoph Jörg Noller analysiert, warum smarte Geräte so viel Macht über uns haben. Newmark, Catherine; Noller, Jörg www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 15 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 40,
-      "scoreDetail": {
-        "daily": 40,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 40
-      }
-    },
     {
       "title": "Der Anti-Life-Hack: Warum Philosophie mehr ist als Ratgeberliteratur",
       "url": "https://www.deutschlandfunkkultur.de/der-anti-life-hack-warum-philosophie-mehr-ist-als-ratgeberliteratur-102.html",
@@ -68,6 +52,38 @@
       }
     },
     {
+      "title": "\"Outsourced Emancipation\": Warum wir andere für uns frei sein lassen",
+      "url": "https://www.deutschlandfunkkultur.de/outsourced-emancipation-warum-wir-andere-fuer-uns-frei-sein-lassen-100.html",
+      "description": "Hühn, Constantin www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
+      "title": "Indigene Kosmologien: Ein Fluss als Person",
+      "url": "https://www.deutschlandfunkkultur.de/indigene-kosmologien-wenn-der-fluss-eine-person-ist-100.html",
+      "description": "Waldschweine mit Häuptlingen, leidende Flüsse, Berge mit Interessen: Animistische Weltbilder kennen keine stumme Umwelt, nur Verhandlungspartner. Der Philosoph Oliver Precht geht der Frage nach, was der Westen aus indigenem Denken lernen kann. Precht, Oliver; Miller, Simone www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
+    {
       "title": "Philosoph: Demokratie heißt, dass Freiheit stets auf dem Spiel steht",
       "url": "https://www.deutschlandfunkkultur.de/demokratie-als-spiel-mit-der-freiheit-100.html",
       "description": "In Sachsen-Anhalt sei nun eine \"faschistisch gesinnte\" Regierung an der Macht, sagt der Philosoph Günter Fröhlich. Die Demokratie könne sich nicht vollständig gegen ihre eigene Abschaffung immunisieren: \"Aber das Pendel wird wieder zurückschlagen.\" Fröhlich, Günter; Eilenberger, Wolfram www.deutschlandfunkkultur.de, Sein und Streit",
@@ -104,22 +120,6 @@
       "url": "https://www.deutschlandfunkkultur.de/aigner-und-die-politik-der-umgangsformen-zivilitaet-statt-wertegemeinschaft-100.html",
       "description": "Lauer, David www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 15 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Religionsfreiheit: Welche Grenzen gelten für den Glauben?",
-      "url": "https://www.deutschlandfunkkultur.de/sein-und-streit-08-11-2026-100.html",
-      "description": "Die Religionsfreiheit ist ein Menschenrecht, aber ihre Ausdeutung hoch umstritten. Ob nun ein Kruzifix im Klassenzimmer, eine Richterin mit Kopftuch oder Gebetswachen gegen Schwangerschaftsabbrüche: Wir diskutieren über aktuelle Konfliktlinien. Miller, Simone www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 08 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,
@@ -180,6 +180,22 @@
       }
     },
     {
+      "title": "Adventskalender 2026: \"Poetenpost\"",
+      "url": "https://www.deutschlandfunkkultur.de/adventskalender-2026-poetenpost-100.html",
+      "description": "Eikmann, Julia www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 20 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
       "title": "Adventskalender 2026: \"Fremde\" von Belle Burden",
       "url": "https://www.deutschlandfunkkultur.de/adventskalender-2026-fremde-von-belle-burden-100.html",
       "description": "Hruschka, Lynn www.deutschlandfunkkultur.de, Sein und Streit",
@@ -216,22 +232,6 @@
       "url": "https://www.deutschlandfunkkultur.de/adorno-vorlesungen-melinda-cooper-ueber-die-anachronismen-in-unserer-zeit-100.html",
       "description": "Rehse-Knauf, Luca www.deutschlandfunkkultur.de, Sein und Streit",
       "date": "Sun, 29 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Philosophische Flaschenpost: Zhuangzi und der Schmetterling",
-      "url": "https://www.deutschlandfunkkultur.de/philosophische-flaschenpost-zhuangzi-und-der-schmetterling-100.html",
-      "description": "Scobel, Gert www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 01 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

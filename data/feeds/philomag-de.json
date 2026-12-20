@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-19T19:53:18.981601+00:00",
+  "fetchedAt": "2026-12-20T20:33:57.506266+00:00",
   "items": [
     {
       "title": "Weihnachten als Atmosphärenfest",
@@ -132,19 +132,19 @@
       }
     },
     {
-      "title": "Die undeutsche Partei",
-      "url": "https://www.philomag.de/artikel/die-undeutsche-partei",
-      "description": "Die AfD gibt sich gern superdeutsch – verkennt aber, dass echte Superdeutsche wie Goethe, Nietzsche und Adorno mit dem Deutschen fremdelten.",
-      "date": "Wed, 09 Dec 2026",
+      "title": "Alexander Kluge über das Glück",
+      "url": "https://www.philomag.de/artikel/alexander-kluge-ueber-das-glueck",
+      "description": "",
+      "date": "Sun, 20 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
+        "daily": 5,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
