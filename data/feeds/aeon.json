@@ -1,7 +1,7 @@
 {
   "sourceId": "aeon",
   "sourceName": "Aeon Magazine",
-  "fetchedAt": "2026-12-20T20:34:10.763507+00:00",
+  "fetchedAt": "2026-12-25T11:16:30.620720+00:00",
   "items": [
     {
       "title": "Structural limits",
@@ -20,42 +20,26 @@
       }
     },
     {
+      "title": "The hominin in the mirror",
+      "url": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+      "description": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "The afterlife of certainty",
       "url": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
       "description": "In 1997, 39 members of Heaven’s Gate killed themselves to board a spacecraft. Two ex-members still believe they made it. Why? - by Henrick Karoliszyn Read on Aeon",
       "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "The mystery of ‘Green Arabia’",
-      "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "description": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Permission to belong",
-      "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative",
-      "description": "From Mullaitivu to Vancouver Island, refugees are welcomed by people and detained by states. Who should get to decide? - by Ambihai Akilan Read on Aeon",
-      "date": "Mon, 07 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -116,22 +100,6 @@
       }
     },
     {
-      "title": "When I vanished",
-      "url": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-      "description": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed - by Webb Wright Read on Aeon",
-      "date": "Fri, 04 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
       "title": "Doulas at the threshold",
       "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
       "description": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
@@ -164,19 +132,19 @@
       }
     },
     {
-      "title": "The roots weaver",
-      "url": "https://aeon.co/videos/dexterity-yields-beauty-in-the-ancient-indigenous-art-of-grass-weaving",
-      "description": "Ordinary blades of grass are transformed into works of art in the patient and skilled hands of this Indigenous artist - by Aeon Video Watch on Aeon",
-      "date": "Mon, 07 Dec 2026",
+      "title": "Gatorville",
+      "url": "https://aeon.co/videos/on-an-alligator-sanctuary-two-siblings-feel-the-pangs-of-growing-up",
+      "description": "As Lily enters her teens, she and her little brother Bodhi ponder their shifting bond and life beyond Colorado’s high desert - by Aeon Video Watch on Aeon",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 4,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 5
+        "total": 4
       }
     },
     {
@@ -196,42 +164,74 @@
       }
     },
     {
+      "title": "What is a non-foolish risk?",
+      "url": "https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk",
+      "description": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Penny, here",
+      "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "description": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+      "date": "Wed, 23 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Mapping our dynamic minds",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "description": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Lost and found",
+      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "description": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
       "title": "Plato’s ship of state",
       "url": "https://aeon.co/videos/why-plato-believed-charisma-would-steer-democracy-into-tyranny",
       "description": "For Plato, the state was a ship ruled by the power of persuasion rather than the art of navigation – sound familiar? - by Aeon Video Watch on Aeon",
       "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Our vital systems",
-      "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-      "description": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The whole of capitalism",
-      "url": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "description": "The economic order that made the modern world is as much Asian as European. Only its full history can explain the present - by Sven Beckert Read on Aeon",
-      "date": "Tue, 08 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

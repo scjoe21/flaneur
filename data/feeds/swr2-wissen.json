@@ -1,19 +1,19 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-20T20:34:20.751718+00:00",
+  "fetchedAt": "2026-12-25T11:16:39.429611+00:00",
   "items": [
     {
-      "title": "Mitgefühl (2/2) – Warum wir auch mit uns selbst milde sein sollten",
-      "url": "https://www.swr.de/swrkultur/wissen/mitgefuehl-warum-wir-auch-mit-uns-selbst-milde-sein-sollten-100.html",
-      "description": "Oft sind wir sehr kritisch mit uns selbst. Doch die Forschung zeigt: Selbstmitgefühl fördert Motivation, Lernbereitschaft nach Rückschlägen und schützt vor Depression und Burnout.",
-      "date": "Fri, 4 Dec 2026 ",
+      "title": "Ein erfülltes Leben – Wie wir Sinn finden",
+      "url": "https://www.swr.de/swrkultur/wissen/ein-erfuelltes-leben-wie-wir-sinn-finden-100.html",
+      "description": "Ein erfülltes Leben wird oft mit Wohlstand und Gesundheit gleichgesetzt. Aber es ist viel mehr als das. Und das Beste: Man kann es lernen!\nVon Jeanette Schindler (SWR 2026)\nManuskript und mehr zu Sendung:\nhttp://swr.li/ein-erfuelltes-leben\nHörtipp:\nDankbar sein – Ein gesundes Gefühl\nhttps://www.ardsounds.de/episode/urn:ard:episode:38debcfd0abd0286/\nPodcast-Tipp:\nDanke, gut. Der COSMO Podcast über Pop und Psyche\nhttps://1.ard.de/danke_gut?=pdw\nBei Fragen und Anregungen schreibt uns:\ndaswissen@swr",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 30,
       "scoreDetail": {
-        "daily": 30,
-        "phil": 0,
+        "daily": 15,
+        "phil": 15,
         "flaneur": 0,
         "novelty": 0,
         "total": 30
@@ -72,22 +72,6 @@
       "url": "https://www.swr.de/swrkultur/wissen/psyche-pickel-perfektion-was-hirn-und-haut-verbindet-100.html",
       "description": "Warum reagiert die Haut auf seelische Belastungen mit Juckreiz, Rötungen oder Entzündungen? Und wie kann die Verbindung von Psyche und Haut in der Therapie berücksichtigt werden?",
       "date": "Sun, 13 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Kinderdörfer – Vom Familienmodell zur Wohngruppe",
-      "url": "https://www.swr.de/swrkultur/wissen/kinderdoerfer-vom-familienmodell-zur-wohngruppe-100.html",
-      "description": "Das erste Kinderdorf entstand 1946, um Kriegswaisen an Familien zu vermitteln. Später haben Fachkräfte und Wohngruppen das Modell abgelöst. Wie funktionieren Kinderdörfer heute?",
-      "date": "Mon, 7 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
@@ -180,19 +164,19 @@
       }
     },
     {
-      "title": "Was KI und Roboter mit uns machen – Die psychologische Seite der Technik",
-      "url": "https://www.swr.de/swrkultur/wissen/was-ki-und-roboter-mit-uns-machen-die-psychologische-seite-der-technik-100.html",
-      "description": "Ist es gut oder eher kontraproduktiv, wenn Roboter menschenähnlich designt sind? Wohin führt es, wenn mich die KI lobt und bestätigt? Und verlieren wir durch KI eigene Fähigkeiten?",
-      "date": "Sun, 6 Dec 2026 ",
+      "title": "Wissenschaft 2026 – Der Jahresrückblick",
+      "url": "https://www.swr.de/swrkultur/wissen/wissenschaft-2026-der-jahresrueckblick-100.html",
+      "description": "Durchbruch für die Hirnforschung durch Optogenetik, der Start der Spectrum-Rakete, KI-Chatbots in der Psychotherapie, KI in der Mathematik und die Verleihung des Ig-Nobelpreises.",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
@@ -228,19 +212,35 @@
       }
     },
     {
-      "title": "Mitgefühl (1/2) – Wann es uns guttut und wann es uns erschöpft",
-      "url": "https://www.swr.de/swrkultur/wissen/mitgefuehl-wann-es-uns-guttut-und-wann-es-uns-erschoepft-100.html",
-      "description": "Studien zeigen: Wer mitfühlt, ist zufriedener. Doch wer ständig für andere da ist, riskiert die sogenannte Compassion Fatigue – emotionale Erschöpfung.",
-      "date": "Fri, 4 Dec 2026 ",
+      "title": "Biblische Archäologie – Von Gaza bis zum See Genezareth",
+      "url": "https://www.swr.de/swrkultur/wissen/biblische-archaeologie-von-gaza-bis-zum-see-genezareth-100.html",
+      "description": "Was sagt die Archäologie über den Auszug aus Ägypten? Über David und Salomon? Welche Rolle spielte der heutige Gaza-Streifen in biblischer Zeit?",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
+      }
+    },
+    {
+      "title": "Nostalgie – Was junge Menschen an früheren Jahrzehnten fasziniert",
+      "url": "https://www.swr.de/swrkultur/wissen/nostalgie-was-junge-menschen-an-frueheren-jahrzehnten-fasziniert-104.html",
+      "description": "Musik aus den 1980ern, Mode aus den 1990ern: Manche junge Menschen sehnen sich zurück in eine Zeit, die sie selbst nicht erlebt haben. Was fasziniert sie daran?",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     }
   ]

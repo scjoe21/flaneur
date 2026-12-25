@@ -1,54 +1,198 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-20T20:34:13.655784+00:00",
+  "fetchedAt": "2026-12-25T11:16:33.245371+00:00",
   "items": [
     {
-      "title": "Can We Live Without Encryption?",
-      "url": "https://www.theatlantic.com/ideas/2026/12/encryption-ai-cryptography-cybersecurity/689788/?utm_source=feed",
+      "title": "How to Make Free Health Care Make Sense",
+      "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/?utm_source=feed",
       "description": "",
-      "date": "2026-12-17",
+      "date": "2026-12-23",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 20,
       "scoreDetail": {
         "daily": 15,
-        "phil": 0,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 20
       }
     },
     {
-      "title": "Speaking Power to Truth",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-dialect-washington-spread/689824/?utm_source=feed",
+      "title": "The Baseball Owners Are Right, Actually",
+      "url": "https://www.theatlantic.com/ideas/2026/12/baseball-owners-are-right-actually/689873/?utm_source=feed",
       "description": "",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 10,
+        "total": 10
+      }
+    },
+    {
+      "title": "The Demographic Crisis Comes for Colleges",
+      "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-22",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
       }
     },
     {
-      "title": "Evangelicals Suddenly Discover That Trump Might Not Be Perfect",
-      "url": "https://www.theatlantic.com/ideas/2026/12/evangelicals-trump/689767/?utm_source=feed",
+      "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
+      "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
       "description": "",
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "Trump’s Time Tax",
+      "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-24",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Christianity Is Becoming a Minority Religion",
+      "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-24",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Trusting God Through the Fire",
+      "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-24",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Shame of the Christian Right",
+      "url": "https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-23",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Second Second Amendment",
+      "url": "https://www.theatlantic.com/ideas/2026/12/milwaukee-shooting-gun-control/689915/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-23",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "The Booing of J. D. Vance Wasn’t Funny",
+      "url": "https://www.theatlantic.com/ideas/2026/12/jd-vance-mcentee-2028-republican/689923/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-22",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Security Clearances Aren’t What They Used to Be",
+      "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-21",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "At the Funeral of Jacky Liang",
+      "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-21",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -88,150 +232,6 @@
       "url": "https://www.theatlantic.com/ideas/2026/12/musk-trump-maga-democracy/689814/?utm_source=feed",
       "description": "",
       "date": "2026-12-18",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Federal Government Tried to Avoid This Prosecution",
-      "url": "https://www.theatlantic.com/ideas/2026/12/minnesota-alex-pretti-prosecution/689798/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-16",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Trump Is Just Reading Putin’s Lines",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-putin-russia-ukraine/689794/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-16",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Don’t Eliminate the Filibuster—Fix It",
-      "url": "https://www.theatlantic.com/ideas/2026/12/us-senate-filibuster-legislation/689792/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-16",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Literary Industry Is Destroying Its Own Credibility",
-      "url": "https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-16",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Trump’s 15-Foot Golden Idol Is an International Embarrassment",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-gold-statue-g20/689793/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-16",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Least Heroic Form of Government",
-      "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-15",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Power of the Tongue",
-      "url": "https://www.theatlantic.com/ideas/2026/12/israel-new-government-eisenkot/689777/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-15",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Canada Will Not Be Bullied",
-      "url": "https://www.theatlantic.com/ideas/2026/12/hegseth-trump-canada-alienation/689769/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-14",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "The Austerity Economy Is Coming",
-      "url": "https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-12",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

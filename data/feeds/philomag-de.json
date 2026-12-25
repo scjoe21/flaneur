@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-20T20:33:57.506266+00:00",
+  "fetchedAt": "2026-12-25T11:16:20.298544+00:00",
   "items": [
     {
       "title": "Weihnachten als Atmosphärenfest",
@@ -20,67 +20,35 @@
       }
     },
     {
-      "title": "Vincent Valentin: „Für David Lisnard ist Freiheit die Lösung aller Probleme“",
-      "url": "https://www.philomag.de/artikel/vincent-valentin-fuer-david-lisnard-ist-freiheit-die-loesung-aller-probleme",
-      "description": "Im kommenden April finden in Frankreich Präsidentschaftswahlen statt. Seit mehreren Wochen klettert David Lisnard, ein offen liberaler Präsidentschaftskandidat, in den Umfragen unaufhörlich nach oben. Aber auf welchen Liberalismus kann er sich wirklich berufen? Ein Gespräch mit dem Politikwissenschaftler Vincent Valentin.",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 30
-      }
-    },
-    {
-      "title": "Parodie des Lebens",
-      "url": "https://www.philomag.de/artikel/parodie-des-lebens",
-      "description": "In ihrem Werk  Das Alter  problematisiert Beauvoir den gesellschaftlichen Umgang mit der letzten Lebensphase. Doch auch für die existenzialistische Philosophie und ihr Ideal des Selbstentwurfs stellt das Alter eine Herausforderung dar. Was heißt es, in Würde zu altern?",
-      "date": "Mon, 14 Dec 2026",
+      "title": "Die Kraft des Weihnachtsglücks",
+      "url": "https://www.philomag.de/artikel/die-kraft-des-weihnachtsgluecks",
+      "description": "Weihnachten wird häufig kritisiert, auch für verklärende Appelle an Nächstenliebe und Solidarität. Doch sollte man dabei nicht übersehen, dass an Weihnachten die Möglichkeit anderer Gesellschaftsverhältnisse aufzuscheinen vermag – wenn wir uns an die kindliche Freude über elterliche Geschenke erinnern.",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 25,
+        "daily": 15,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 25
       }
     },
     {
-      "title": "Den Tag meistern",
-      "url": "https://www.philomag.de/artikel/den-tag-meistern",
-      "description": "Die meisten Philosophinnen und Philosophen sind keine Stimmungskanonen. Und dennoch haben einige von ihnen Mittel gefunden, um guten Mutes durch schwierige Tage zu kommen. Seneca, Nietzsche und Germaine de Staël begleiten Sie vom Aufstehen bis zum Einschlafen.",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Svenja Flaßpöhler.",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 19,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Streitet euch!",
-      "url": "https://www.philomag.de/artikel/streitet-euch",
-      "description": "Nach der Wahl Ulrich Siegmunds zum ersten AfD-Ministerpräsidenten stellt sich die Frage: Wie verhindern, dass sich der Trend fortsetzt? Nur eine Demokratie, die die hohe Kunst des Streits kultiviert, ist gewappnet.",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
+        "total": 19
       }
     },
     {
@@ -129,6 +97,38 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Müde vom Sein",
+      "url": "https://www.philomag.de/artikel/muede-vom-sein",
+      "description": "Wir sind erschöpft von der Welt, und nicht nur das: Das Sein selbst, die Natur ist es ebenfalls. Ein Gespräch über ontologisch-existenzielle Erschöpfung, das Unbehagen an der Zivilisation und die Suche nach einer neuen Lebensweise.",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "Lori Jo Marso: „Beauvoir eröffnet das Potenzial für kollektiven Widerstand“",
+      "url": "https://www.philomag.de/artikel/lori-jo-marso-beauvoir-eroeffnet-das-potenzial-fuer-kollektiven-widerstand",
+      "description": "Bisweilen wird Beauvoir als weiße und bürgerliche Theoretikerin abgetan. Im Gespräch erläutert Lori Marso, dass ihr politisches Denken umfassender war. Es trägt zum Verständnis verschiedener Formen der Unterdrückung bei – auch heute.",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
@@ -212,26 +212,26 @@
       }
     },
     {
-      "title": "Wir wissen, was du dir wünschst",
-      "url": "https://www.philomag.de/artikel/wir-wissen-was-du-dir-wuenschst",
-      "description": "Wenn es dunkel wird: Die Redaktion empfiehlt acht Bücher zu Weihnachten, die erhellen, zu denken geben, trösten oder wachrütteln.",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Jesus, Hegel und Marx: Über die befreiende Kraft der Unterlegenen",
+      "url": "https://www.philomag.de/artikel/jesus-hegel-und-marx-ueber-die-befreiende-kraft-der-unterlegenen",
+      "description": "Weihnachten führt vor, dass emanzipatorische Theorien stärker von religiösen Motiven beeinflusst sind, als ihnen bewusst ist. Sie sind die säkulare Fortführung eines Jahrtausende alten Glaubens an eine Überlegenheit der Unterlegenen.",
+      "date": "Tue, 22 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
-      "title": "Simone Weil über die Verwurzelung",
-      "url": "https://www.philomag.de/artikel/simone-weil-ueber-die-verwurzelung",
-      "description": "",
-      "date": "Sun, 13 Dec 2026",
+      "title": "Gaberil – Eine Sprache ohne Sprecher",
+      "url": "https://www.philomag.de/artikel/gaberil-eine-sprache-ohne-sprecher",
+      "description": "Die unveröffentlichte Version 4.0 des Chatbots Claude von Anthropic hat eine neue Sprache erfunden und die Welt fragt sich, was diese 22 Wörter in sogenanntem „Gaberil“ bedeuten sollen.",
+      "date": "Mon, 21 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

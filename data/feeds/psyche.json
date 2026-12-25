@@ -1,22 +1,38 @@
 {
   "sourceId": "psyche",
   "sourceName": "Psyche",
-  "fetchedAt": "2026-12-20T20:34:11.592953+00:00",
+  "fetchedAt": "2026-12-25T11:16:31.126630+00:00",
   "items": [
     {
-      "title": "The ride of his life",
-      "url": "https://psyche.co/portraits/big-wave-surfer-andrew-cotton-on-chasing-the-perfect-ride",
-      "description": "The big wave surfer Andrew Cotton says you get one good ride and then it’s gone. You come up to the surface, catch your breath, and paddle back out - by M M Owen Read on Psyche",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Grinding is making you worse",
+      "url": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+      "description": "We’re told that to achieve greatness, we have to work harder – but research shows that it’s actually ‘no play, no gain’ - Video by Daniel Pink Watch on Psyche",
+      "date": "Tue, 22 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
       "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 10,
+        "total": 25
+      }
+    },
+    {
+      "title": "Afterimages",
+      "url": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "description": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
         "daily": 20,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 25
+        "total": 20
       }
     },
     {
@@ -49,6 +65,38 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 20
+      }
+    },
+    {
+      "title": "There is a transformative power in learning how to pause",
+      "url": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
+      "description": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman Read on Psyche",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "What does it take to see the world with a skater’s eye?",
+      "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+      "description": "The way skateboarders see plazas and handrails reveals how perception is shaped by the body, its environment – and risk - by Andrei A Buckareff & Brian Glenney Read on Psyche",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {
@@ -100,67 +148,19 @@
       }
     },
     {
-      "title": "How to find your way through a cancer diagnosis",
-      "url": "https://psyche.co/guides/how-to-find-your-way-through-a-cancer-diagnosis",
-      "description": "Amid the shock and uncertainty, there are ways you can steady yourself and support those close to you - by Jane Clark Read on Psyche",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Still attached",
+      "url": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
+      "description": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
+      "date": "Mon, 21 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 15,
+        "daily": 10,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Karl Ove Knausgård: writing for myself",
-      "url": "https://psyche.co/videos/shame-is-a-source-of-beauty-in-the-work-of-karl-ove-knausgard",
-      "description": "‘The rule is go where it burns’: how Karl Ove Knausgård mined his vulnerabilities to write, and how it set him free - Video by BBC Global Watch on Psyche",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "What an ancient Chinese parable tells us about caring well",
-      "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
-      "description": "From infants to animals, many of those we care for can’t tell us what they need. So we need a ‘know-how of not-knowing’ - by Lucas Tse Read on Psyche",
-      "date": "Wed, 09 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Your daydreams are stranger than you think",
-      "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
-      "description": "Research on mind wandering challenges the ideas of Descartes and others about what makes dreams different from waking life - by Jennifer M Windt & Manuela Kirberg Read on Psyche",
-      "date": "Tue, 08 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 14,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 14
+        "total": 10
       }
     },
     {
@@ -196,35 +196,35 @@
       }
     },
     {
-      "title": "Someone else’s war",
-      "url": "https://psyche.co/turning-points/i-survived-the-russian-army-then-i-fought-for-myself",
-      "description": "Like many young Nepalis, I went abroad for work. Mine happened to be Russia’s war - by Sunita Neupane Read on Psyche",
-      "date": "Tue, 08 Dec 2026",
+      "title": "Understanding seasonal affective disorder",
+      "url": "https://psyche.co/videos/the-elusive-causes-of-seasonal-depression-and-how-to-treat-it",
+      "description": "As the days shorten, about one per cent of people fall into depression. A psychologist explains what scientists know so far - Video by TED-Ed Watch on Psyche",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {
-      "title": "Matrescence",
-      "url": "https://psyche.co/videos/matrescence-in-a-word-the-profound-ways-motherhood-reshapes-the-self",
-      "description": "A meditation on ‘matrescence’, the profound biological, psychological and social transformations of motherhood - Directed by Elizabeth Laferrière Watch on Psyche",
-      "date": "Fri, 11 Dec 2026",
+      "title": "The last heresy",
+      "url": "https://psyche.co/turning-points/my-fiance-doesnt-like-dogs-the-red-flag-was-my-reaction",
+      "description": "When my fiancé pulled away from the new puppy, I saw a red flag. But I’m the one with the problem - by Olivia Richter Read on Psyche",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 5,
       "scoreDetail": {
         "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
+        "phil": 5,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 5
       }
     },
     {

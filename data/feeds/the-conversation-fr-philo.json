@@ -1,7 +1,7 @@
 {
   "sourceId": "the-conversation-fr-philo",
   "sourceName": "The Conversation France — Philosophie",
-  "fetchedAt": "2026-12-20T20:34:15.127928+00:00",
+  "fetchedAt": "2026-12-25T11:16:34.726065+00:00",
   "items": [
     {
       "title": "GTA VI : pourquoi tuer des piétons dans un jeu vidéo choque moins qu’une agression sexuelle virtuelle ?",
@@ -65,6 +65,38 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 14
+      }
+    },
+    {
+      "title": "Avoir des amis et se connaître soi-même : les clés d’une vie épanouie selon la philosophie d’Aristote",
+      "url": "https://theconversation.com/avoir-des-amis-et-se-connaitre-soi-meme-les-cles-dune-vie-epanouie-selon-la-philosophie-daristote-298021",
+      "description": "",
+      "date": "2026-12-24",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "L’hospitalité, une valeur à réaffirmer face aux « entrepreneurs de la peur »",
+      "url": "https://theconversation.com/lhospitalite-une-valeur-a-reaffirmer-face-aux-entrepreneurs-de-la-peur-299478",
+      "description": "",
+      "date": "2026-12-23",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
@@ -200,38 +232,6 @@
       "url": "https://theconversation.com/michel-foucault-penseur-de-lactualite-294133",
       "description": "",
       "date": "2026-10-14",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Non, le stoïcisme n'est pas ce « truc de mecs » revendiqué par les masculinistes",
-      "url": "https://theconversation.com/non-le-sto-cisme-nest-pas-ce-truc-de-mecs-revendique-par-les-masculinistes-293412",
-      "description": "",
-      "date": "2026-10-04",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Relire Edgar Morin pour comprendre la complexe expérience canadienne",
-      "url": "https://theconversation.com/relire-edgar-morin-pour-comprendre-la-complexe-experience-canadienne-284252",
-      "description": "",
-      "date": "2026-08-18",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

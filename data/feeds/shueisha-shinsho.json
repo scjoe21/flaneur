@@ -1,29 +1,45 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-12-20T20:34:29.012225+00:00",
+  "fetchedAt": "2026-12-25T11:16:47.651426+00:00",
   "items": [
     {
-      "title": "日本と文字への問い—地域神話から「神代文字」へ",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38024",
-      "description": "死後世界を明らかにした主著『霊能真柱たまのみはしら』を上梓して、国学者としての最初の理論的仕事をこなした篤胤は、一八一六年（文化一三年）と、三年後の一八一九年（文政二年）の二度にわたって、常陸ひたち・下総しもうさ・上総 […]",
-      "date": "Mon, 07 Dec 2026",
+      "title": "「未来が見える」と「その未来を望む」は別の話——構造を知ることは、なぜ希望になるのか",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/ootuka_yasukawa/38135",
+      "description": "構成／井尾淳子　撮影／織田桂子 ——安川さんの著書『未来思考2045』はAIや地政学、環境問題、資本主義、民主主義など複雑に絡み合う世界の変化を読み解きながら、2045年までの未来を考える思考法を提示する内容ですが、その […]",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 10,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 15
       }
     },
     {
-      "title": "あがき続ける球界の盟主—2010〜2011年編",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/hara_giants/37957",
-      "description": "「巨人にとって2位以下は意味がない。ファンの期待に応えるためにも来年は勝つしかない」 　2010年12月5日、巨人のOB総会が行われ、王貞治会長はそう古巣の奮起を促した。前年は球団7年ぶりの日本一に輝き、WBCでは日本代 […]",
-      "date": "Wed, 02 Dec 2026",
+      "title": "３Ｋから３Ｃへ　シブヤのライバルに昇格した池袋【後編】",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/makaizou_tokyo/38178",
+      "description": "ここで池袋の過去からいったん離れ、「今」の池袋を眺めてみよう。街を周遊するのに最適な乗り物が、池袋には走っている。車体が真っ赤（真っ黄色もある）に塗られた、カラフルで可愛らしい小型EVバス「IKEBUS（イケバス）」だ […]",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 9,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 9
+      }
+    },
+    {
+      "title": "私たちは「どう考えるか」を教わっていない",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/mogi_ssm/38310",
+      "description": "何かわからないことがあったとき、自分の頭で考えることが推奨される。 「自分の頭で考えよう」「自分の意見を持とう」「考える力を鍛えよう」。 　本連載では、あえて逆のことを提案してみたい。「他人の頭で考えよう」「自分の意見 […]",
+      "date": "Tue, 22 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -36,10 +52,26 @@
       }
     },
     {
-      "title": "天狗少年現る！―脱魂・憑霊する「仙童寅吉」",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38246",
-      "description": "一九九二年、小説家・大江健三郎はシカゴ大学の講演で、天狗に師事していた少年の話をした。大江いわく、幼いころ祖母から。文政年間に大江の先祖が生涯にただ一度、江戸を訪れたときの話を聞いたそうだ。大江の先祖が江戸のある料理屋 […]",
-      "date": "Sat, 19 Dec 2026",
+      "title": "３Ｋから３Ｃへ　シブヤのライバルに昇格した池袋【前編】",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/makaizou_tokyo/38169",
+      "description": "ロンドン、パリ、ニューヨークは、鉄道の発達が都市の発展に直結したものである。東京もしかりだ。　しかし、それら欧米の都市と比べた時に、東京だけが持つ、極めてユニークな特徴がある。「渋谷」「新宿」「池袋」という私鉄三大ター […]",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 4,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 4
+      }
+    },
+    {
+      "title": "逆風のなかの黄金期—2012〜2013年編",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/hara_giants/38367",
+      "description": "2012年春、通算9シーズン目を迎えた原体制は、最大の危機を迎えていた。 　開幕を目前に控えた3月15日に朝日新聞が、巨人の「契約金超過」問題を一面トップで報じた。1997年から2004年にかけて、球界で申し合わせた新 […]",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -52,10 +84,10 @@
       }
     },
     {
-      "title": "今度の旅はどこにする？【前編】",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/alex_kiyono_oosima/38036",
-      "description": "取材/集英社新書編集部　写真/大島淳之、アレックス・カー 清野由美（以下、清野）：アレックスさんの集英社新書ヴィジュアル版は『ニッポン景観論』（2014年）、『ニッポン巡礼』（20年）に続き、26年刊行の『ディープ・ニッ […]",
-      "date": "Thu, 10 Dec 2026",
+      "title": "第２回　編集を生きる：フラジャイルを抱えて自分が変わる",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38339",
+      "description": "吉村　９人のみなさんとの対話が少しずつ重なりながら、『松岡正剛論』は続いていくわけですが、康代学匠の章では、「フラジャイル」という松岡正剛のキーワードが出てきました。康代学匠が、松岡正剛の言葉の中でも、「フラジャイル」に […]",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -68,10 +100,10 @@
       }
     },
     {
-      "title": "第3回　松岡正剛をどう反復するか",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/38001",
-      "description": "大澤　小さなことというか、小さくはないけれど重要だと思うことがあります。それは、松岡さんの著作には英語の翻訳も若干あると思いますが、松岡さんのやり方がいかに魅力的なものであるかを、外に向けても表現していく。そうすると、僕 […]",
-      "date": "Wed, 09 Dec 2026",
+      "title": "囲い込まれていく好奇心・知識・注意",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/tadashi_tamura/38365",
+      "description": "この連載（『知ることはあなたの世界をどう変えるのか』）では、これまでさまざまなアプローチで「知ること」について考えてきた。 　なにかについて知る。それは一定の記憶容量を持った（自分という）容器のなかに情報を詰めこんでい […]",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -84,10 +116,10 @@
       }
     },
     {
-      "title": "第2回　ＡＩ、資本主義、対米従属をどう編集するか",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/37999",
-      "description": "大澤　この本（『松岡正剛論』）にも生成ＡＩの話は何度も出てきますが、人によって評価が違いますね。著者の一人である宇川直宏さん（現“在”美術家、DOMMUNE主宰）が圧倒的にＡＩ推しで、同じく共著者の今福龍太さん（文化人類 […]",
-      "date": "Tue, 08 Dec 2026",
+      "title": "第１回　編集とは何か：主体性、震災、日本語をめぐって",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38337",
+      "description": "吉村　まずは田中優子さんに伺いたいと思います。この『松岡正剛論』の田中優子さんによる序論および第一章は、松岡正剛の核心は「主体性を超えることだ」というところから話が始まるんですよね。優子さんがその点を特に強調されていると […]",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -100,10 +132,10 @@
       }
     },
     {
-      "title": "第1回　松岡正剛の「編集」とは何だったのか",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/osawa_tanaka/37997",
-      "description": "田中　このたび『松岡正剛論　共鳴する９人との対話』という新書が出ました。題名のとおり、編者である吉村堅樹さん（編集工学研究所主任研究員、イシス編集学校林頭）が９人と対話し、合わせて10人が松岡正剛を語っている本です。最初 […]",
-      "date": "Tue, 08 Dec 2026",
+      "title": "「長女だから継ぐ」を経済学はどう説明するか〜日本のファミリービジネスにある「家」という構造",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/ootuka_yasukawa/38110",
+      "description": "構成／井尾淳子　撮影／織田桂子 ——お二人は、一橋大学経済学部の同級生だったと聞いています。当時から交流があったのでしょうか。 安川　いえ、当時、交流はなかったんです。一橋の経済学部は、たしか一学年250人くらいでしたか […]",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,42 +148,10 @@
       }
     },
     {
-      "title": "人類の未来",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/nahanni_mogiken/37977",
-      "description": "旅の終わりはいつもさびしい。 　カナダのノースウエスト準州にある世界自然遺産、ナハニ国立公園を訪れて、５泊６日の川下りの旅をした。カナダ観光局にお世話になった。 　たくさんの驚くべき景色を見て、いろいろな心や身体の […]",
-      "date": "Mon, 07 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "変容（トランスフォーメーション）",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/nahanni_mogiken/37961",
-      "description": "人間は、それまでに経験したことがないことに出会うと、言葉を失う。そして、脳の記憶、情動、認知などの回路を総動員して、なんとか深く適応しようとする。 　それは、自身の変容（トランスフォーメーション）につながることもある。 […]",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "題名のつけ方とインスマスの「影」について（続き）",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/cthulhu_mythos_maker/37801",
-      "description": "「The Colour out of Space」と「The Shadow out of Time」は、どちらも題名をどう訳すべきか迷う作品だ。 　既訳の題名を見ると、前者に「異次元の色彩」（荒俣宏訳、山中清子訳）、「 […]",
-      "date": "Tue, 01 Dec 2026",
+      "title": "小山美砂×鈴木裕貴×西岡孔貴　『ルポ 被爆二世』刊行記念鼎談【後編】",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/koyama_suzuki_nishioka/38223",
+      "description": "小山　「あの日」を私たちにつながるものとして捉えるために、「見落とされてきた原爆」というテーマでお話を進めてきました。ここで西岡さんから、大阪と原爆の関わりについて、最新の発見も含めてご紹介いただけますか？ 西岡　先ほど […]",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

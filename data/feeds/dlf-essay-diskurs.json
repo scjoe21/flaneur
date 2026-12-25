@@ -1,7 +1,7 @@
 {
   "sourceId": "dlf-essay-diskurs",
   "sourceName": "Essay und Diskurs (Deutschlandfunk)",
-  "fetchedAt": "2026-12-20T20:34:17.806308+00:00",
+  "fetchedAt": "2026-12-25T11:16:37.253787+00:00",
   "items": [
     {
       "title": "Wer sind wir, und wenn ja, wie viele? Über die Möglichkeit kollektiver Identität in pluralen Gesellschaften",
@@ -40,22 +40,6 @@
       "url": "https://www.deutschlandfunk.de/recht-der-staerkeren-leistungsprinzip-sozialstaat-kuerzungen-de-gregorio-100.html",
       "description": "Der Sozialstaat steht unter Druck: Kürzungen bei Gesundheit, Pflege und Inklusion folgen einer alten Logik – der Macht des Stärkeren. Woher kommt dieses Denken, und welche Gesellschaft entsteht, wenn Leistungsfähigkeit über Teilhabe entscheidet? Von Lea De Gregorio www.deutschlandfunk.de, Essay und Diskurs",
       "date": "Sun, 18 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Aller guten Dinge sind …? - Vom Zauber einer Zahl",
-      "url": "https://www.deutschlandfunk.de/vom-zauber-einer-zahl-100.html",
-      "description": "Die Zahl Drei fasziniert Philosophen und Musiker, Schriftsteller, Religionsstifter und Künstler. Zwischen Rhythmus, Triangulation und „drittem Weg“ öffnet sie Räume jenseits starrer Gegensätze und zeigt, wie Bewegung ins Denken kommt. Von Andrea Roedig www.deutschlandfunk.de, Essay und Diskurs",
-      "date": "Sun, 20 Sep 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 25,
@@ -209,6 +193,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Hinter dem Gürteltier links: Die Natur und ihre museale Verwandlung",
+      "url": "https://www.deutschlandfunk.de/hinter-dem-guerteltier-links-die-natur-und-ihre-museale-verwandlung-100.html",
+      "description": "Dinosaurierskelette und Millionen akkurat genadelter Insekten: Naturkundemuseen sind Schatzkammern biologischer Vielfalt, wissenschaftliche Archive und Orte des Staunens. Sehen wir in den Ausstellungen die Natur selbst oder nur unsere Vorstellungen von ihr? Von Michael Ohl und Daniela Linde www.deutschlandfunk.de, Essay und Diskurs",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {

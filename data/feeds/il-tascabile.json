@@ -1,22 +1,22 @@
 {
   "sourceId": "il-tascabile",
   "sourceName": "Il Tascabile",
-  "fetchedAt": "2026-12-20T20:34:04.463579+00:00",
+  "fetchedAt": "2026-12-25T11:16:24.720633+00:00",
   "items": [
     {
-      "title": "Il toyotismo: agli albori del semiocapitale",
-      "url": "https://www.iltascabile.com/societa/toyotismo-albori-semiocapitale/",
-      "description": "Come la rivoluzione introdotta dall’ingegner Ohno alla Toyota ha messo al lavoro le facoltà linguistico-relazionali dei lavoratori e li ha resi “cittadini di fabbrica”. \n L'articolo  Il toyotismo: agli albori del semiocapitale  proviene da  Il Tascabile .",
-      "date": "Tue, 08 Dec 2026",
+      "title": "Deus ex machina",
+      "url": "https://www.iltascabile.com/societa/deus-ex-machina/",
+      "description": "Come la definizione di “intelligenza artificiale” costruisce una teologia del potere e della conoscenza che prepara la strumentalizzazione dell'essere umano. \n L'articolo  Deus ex machina  proviene da  Il Tascabile .",
+      "date": "Tue, 22 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 20,
+        "daily": 15,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
       }
     },
     {
@@ -84,6 +84,22 @@
       }
     },
     {
+      "title": "Privilegio relazionale",
+      "url": "https://www.iltascabile.com/scienze/privilegio-relazionale/",
+      "description": "Coltivare legami solidi fa bene sia al corpo sia alla psiche, eppure ci incontriamo sempre meno. Anche le relazioni hanno un costo, e non tutti possono permetterselo. \n L'articolo  Privilegio relazionale  proviene da  Il Tascabile .",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "Occidente e giustizia di Gustavo Gozzi",
       "url": "https://www.iltascabile.com/recensioni/occidente-giustizia-gustavo-gozzi/",
       "description": "L'articolo  Occidente e giustizia di Gustavo Gozzi  proviene da  Il Tascabile .",
@@ -116,26 +132,10 @@
       }
     },
     {
-      "title": "Il matematico riluttante",
-      "url": "https://www.iltascabile.com/scienze/matematico-riluttante/",
-      "description": "A vent’anni dal rifiuto della Medaglia Fields, la vicenda di Grigorij Perel´man torna d’attualità con l’IA e le equazioni di Navier-Stokes. Il suo silenzio, più che una protesta, sembra una scelta di coerenza. \n L'articolo  Il matematico riluttante  proviene da  Il Tascabile .",
-      "date": "Mon, 07 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 4,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 4
-      }
-    },
-    {
-      "title": "Il manganello sparito",
-      "url": "https://www.iltascabile.com/letterature/manganello-sparito/",
-      "description": "L’ultima battaglia di Thomas Pynchon, l’ultima polifonia per svitati, l’ultimo tentativo di ripercorrere la storia americana ed europea  senza  cadere vittima della malinconia. \n L'articolo  Il manganello sparito  proviene da  Il Tascabile .",
-      "date": "Wed, 16 Dec 2026",
+      "title": "Fantasia canaglia",
+      "url": "https://www.iltascabile.com/letterature/fantasia-canaglia/",
+      "description": "L’industria dei libri nell’epoca della scrittura infinita. \n L'articolo  Fantasia canaglia  proviene da  Il Tascabile .",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +148,10 @@
       }
     },
     {
-      "title": "La prossimità di questi pericoli",
-      "url": "https://www.iltascabile.com/letterature/prossimita-questi-pericoli/",
-      "description": "Ritratto di Alessandra Saugo. \n L'articolo  La prossimità di questi pericoli  proviene da  Il Tascabile .",
-      "date": "Wed, 09 Dec 2026",
+      "title": "Il manganello sparito",
+      "url": "https://www.iltascabile.com/letterature/manganello-sparito/",
+      "description": "L’ultima battaglia di Thomas Pynchon, l’ultima polifonia per svitati, l’ultimo tentativo di ripercorrere la storia americana ed europea  senza  cadere vittima della malinconia. \n L'articolo  Il manganello sparito  proviene da  Il Tascabile .",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

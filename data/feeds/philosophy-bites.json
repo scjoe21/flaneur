@@ -1,7 +1,7 @@
 {
   "sourceId": "philosophy-bites",
   "sourceName": "Philosophy Bites",
-  "fetchedAt": "2026-12-20T20:34:11.442345+00:00",
+  "fetchedAt": "2026-12-25T11:16:31.052798+00:00",
   "items": [
     {
       "title": "Lani Watson on the Power of Questions",
@@ -68,22 +68,6 @@
       }
     },
     {
-      "title": "Janet Radcliffe Richards on What is Philosophy?",
-      "url": "https://philosophybites.libsyn.com/janet-radcliffe-richards-on-what-is-philosophy",
-      "description": "Philosophers argue endlessly about what philosophy is. Janet Radcliffe Richards suggests that a simple way to approach this question is to examine what we think about inconsistencies.  She uses an example from medical ethics, the question of whether selling of organs should be permitted, to make her point.",
-      "date": "Sat, 24 Jan 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
       "title": "Jing Hu on Songzi on Insults and Shame",
       "url": "https://philosophybites.libsyn.com/jing-hu-on-songzi-on-insults-and-shame",
       "description": "The Chinese philosopher Songzi (382 BCE – 305 BCE) maintained that the appropriate response to insults was indifference, not aggression. Jing Hu, a philosopher at Concordia University, Montreal puts his thinking about insults and about the related concept of shame in context, and explains his ideas about the ethics of interpersonal relations.     This episode was supported by the Ideas Workshop, part of the Open Society Foundations",
@@ -116,6 +100,22 @@
       }
     },
     {
+      "title": "Quassim Cassam on What is Terrorism?",
+      "url": "https://philosophybites.libsyn.com/quassim-cassam-on-what-is-terrorism",
+      "description": "In this episode of the Philosophy Bites podcast Cassim Quassam explores the question of whether a meaningful definition of terrorism can be given. He is in converation with David Edmonds.",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
       "title": "Carlo Rovelli on the Nature of Reality",
       "url": "https://philosophybites.libsyn.com/carlo-rovelli-on-the-nature-of-reality",
       "description": "Philosophers and physicists have historically tried to get an accurate picture of reality. But is there some ultimate reality that we're gradually getting a better grasp of? Physicist-philosopher Carlo Rovelli, author of  On the Equality of All Things , discusses this question with Nigel Warburton in this episode of the Philosophy Bites podcast.",
@@ -136,22 +136,6 @@
       "url": "https://philosophybites.libsyn.com/nilanjan-das-on-buddhist-philosophy-and-caste",
       "description": "There is a long tradition of caste in South Asia. In this episode of the Philosophy Bites podcast Nilanjan Das discusses a pre-modern philosophical critic of the whole system, and particularly of its underlying metaphysical assumptions.   This episode was supported by the Ideas Workshop, part of the Open Society Foundations",
       "date": "Thu, 10 Sep 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Tarun Khaitan on Decolonising Institutions",
-      "url": "https://philosophybites.libsyn.com/tarun-khaitan-on-decolonising-institutions",
-      "description": "Narendra Modi has spoken of \"decolonising\" India including its post-colonial constitution Are philosophical criticisms of this constitution well-founded? Tarun Khaitan of the London School of Economics discusses.   This episode of the Philosophy Bites podcast was supported by the Ideas Workshop, part of the Open Society Foundations.",
-      "date": "Thu, 26 Feb 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -209,6 +193,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "Donald Gillies on Wittgenstein and AI",
+      "url": "https://philosophybites.libsyn.com/donald-gillies-on-wittgenstein-and-ai",
+      "description": "Ludwig Wittgenstein made a big impact on 20th Century Philosophy and continues to exert a significant influence on the subject. Accoridng to Donald Gillies, he also exerted an influence on AI, something that is not widely recognised.",
+      "date": "Mon, 21 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

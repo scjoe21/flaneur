@@ -1,7 +1,7 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-20T20:34:18.704229+00:00",
+  "fetchedAt": "2026-12-25T11:16:37.747090+00:00",
   "items": [
     {
       "title": "Analoge Schule in digitalen Zeiten",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 39
+      }
+    },
+    {
+      "title": "Der neue Goldrausch - Sicherer Hafen oder riskante Wette?",
+      "url": "https://www.deutschlandfunkkultur.de/gold-anlage-stabil-finanzen-100.html",
+      "description": "Der Goldrausch machte einst auch vor der Kirchentür nicht halt. Und wird jetzt überflügelt von den Käufen verunsicherter Groß- und Kleinanleger und von den Verschiebungen staatlicher Goldreserven. Doch wie sicher ist die Krisenwährung wirklich? Land, Ulrich www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 34,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 5,
+        "total": 34
       }
     },
     {
@@ -116,22 +132,6 @@
       }
     },
     {
-      "title": "Meinungsfreiheit und die Justiz - Was ist sagbar, was ist strafbar?",
-      "url": "https://www.deutschlandfunkkultur.de/meinungsfreiheit-und-die-justiz-was-ist-sagbar-was-ist-strafbar-100.html",
-      "description": "Darf man Soldaten als \"Mörder\" und Politiker als \"Lackaffen\" oder \"Schwachkopf\" bezeichnen? Einiges ist schnell gesagt - aus dem Affekt oder von langer Hand geplant. Doch was ist sagbar, und was ist strafbar? Elfering, Marius www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 23 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
       "title": "Babel gegen Bullerbü? Der ewige Konflikt zwischen Stadt und Land",
       "url": "https://www.deutschlandfunkkultur.de/babel-gegen-bullerbue-der-ewige-konflikt-zwischen-stadt-und-land-100.html",
       "description": "Stadt gegen Land: Ein Streit mit langer Tradition, bei dem es um mehr als Vorurteile und Lebensstile geht – schon immer. Es ist auch ein Konflikt um die Anerkennung von Lebensentwürfen, und einer, der immer wieder politisch instrumentalisiert wird. Wessel, Günther www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -196,26 +196,26 @@
       }
     },
     {
-      "title": "Arbeitsmarkt - Ohne Job trotz offener Stellen",
-      "url": "https://www.deutschlandfunkkultur.de/keine-arbeit-keine-arbeitskraefte-mismatch-in-deutschland-100.html",
-      "description": "Viele junge Menschen in Deutschland finden keinen Ausbildungsplatz. Gleichzeitig fehlt Unternehmen der Nachwuchs. Was passt da nicht zusammen? Unter dem \"Mismatch\" von Bedarf und Qualifikation am Arbeitsmarkt leidet die gesamte Wirtschaft. (Erstendung am 10.02.2026) Hildebrandt, Paul www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Tue, 24 Nov 2026",
+      "title": "Familiengrundschulzentren machen aus Eltern Vorbilder",
+      "url": "https://www.deutschlandfunkkultur.de/eltern-in-die-schule-familiengrundschulzentren-machen-eltern-zu-vorbildern-100.html",
+      "description": "In sogenannten Familiengrundschulzentren können Eltern vielerorts Deutsch lernen, Behördentermine wahrnehmen und sich bei der Wohnungs- oder Arbeitssuche helfen lassen. Manche Eltern erreichen die FGZ jedoch nicht. Was muss sich ändern? Elsner, Katherina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Mon, 21 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 19,
+      "priority": 20,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 15,
         "phil": 5,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 19
+        "total": 20
       }
     },
     {
-      "title": "Bahnhöfe: Neuer Glanz für alte Bauten",
-      "url": "https://www.deutschlandfunkkultur.de/bahnhoefe-neuer-glanz-fuer-alte-bauten-100.html",
-      "description": "Einst galten Bahnhöfe als Kathedralen der Moderne – doch mit dem Siegeszug des Autos gerieten sie in die Krise. Neue Konzepte sollen helfen, sie attraktiver zu machen, um mehr Reisende auf die Schiene zu locken. Reischke, Martin www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 14 Dec 2026",
+      "title": "Von Dylan bis KI: Die Geschichte der Künstlichkeit in der Musik",
+      "url": "https://www.deutschlandfunkkultur.de/musikmaschinen-und-maschinenmusik-100.html",
+      "description": "Von Bob Dylans Auftritt mit E-Gitarre über den Synthesizer bis zu Drumcomputer und Sampling: Immer wenn elektronische Elemente in die Musik Einzug halten, hagelt es Kritik. KI-generierte Musik ist nur das vorläufige Ende einer langen Entwicklung. Brose, Maximilian www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,
@@ -228,10 +228,10 @@
       }
     },
     {
-      "title": "Graphic Medicine - Wenn Comics heilen helfen",
-      "url": "https://www.deutschlandfunkkultur.de/comics-graphic-novels-heilen-100.html",
-      "description": "Comics erzählen oft ehrlicher von Krankheiten als Patientenakten. Das Forschungsfeld Graphic Medicine bringt Medizin, Kunst und persönliche Erfahrung zusammen. Denn gezeichnete Geschichten können bei der Heilung helfen. (Erstsendung am 15.5.2025) Alegiani, Assunta www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 19 Nov 2026",
+      "title": "Bahnhöfe: Neuer Glanz für alte Bauten",
+      "url": "https://www.deutschlandfunkkultur.de/bahnhoefe-neuer-glanz-fuer-alte-bauten-100.html",
+      "description": "Einst galten Bahnhöfe als Kathedralen der Moderne – doch mit dem Siegeszug des Autos gerieten sie in die Krise. Neue Konzepte sollen helfen, sie attraktiver zu machen, um mehr Reisende auf die Schiene zu locken. Reischke, Martin www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Mon, 14 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 10,

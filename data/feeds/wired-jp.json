@@ -1,13 +1,45 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-20T20:34:31.334041+00:00",
+  "fetchedAt": "2026-12-25T11:16:49.889350+00:00",
   "items": [
     {
-      "title": "北極では緑化が進み、火災が激しさを増し、海は酸性化している",
-      "url": "https://wired.jp/article/arctic-report-card-greening-wildfire-acidification/",
-      "description": "北極の環境を毎年まとめる「北極レポートカード」の2026年版が、米国政府の支援打ち切りを経て公表された。そこには陸から海まで、急速に変貌しつつある北極の姿が記録されている。",
-      "date": "Sun, 20 Dec 2026",
+      "title": "40歳以上の女性にこそAIを。米国で広がる実践的な学びの場",
+      "url": "https://wired.jp/article/aged-intelligence-society-interview/",
+      "description": "親の介護や子育て、仕事など、さまざまな負担を抱える中年期の女性たちに、AIの実践的な活用法を学ぶ場を提供する急成長中のスタートアップ「Aged Intelligence Society」。『WIRED』は、その共同創業者たちに話を聞いた。",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "CREATIVE HACK AWARD 2026準グランプリ作品──何梓羽の《リアリストの占い》",
+      "url": "https://wired.jp/article/creative-hack-awards-2026-second-grand-prix/",
+      "description": "「CREATIVE HACK AWARD 2026」で準グランプリを受賞した何梓羽（KASHIU）の《リアリストの占い》は、観客が装置を手で回して『易経』の卦を導き、その卦をもとにAIが映像を生成するインスタレーションだ。",
+      "date": "Wed, 23 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "【特集】「ソブリンAI／AI主権」国家とテクノロジーの未来",
+      "url": "https://wired.jp/article/featuring-sovereign-ai/",
+      "description": "AIが国家の判断と行動を左右するインフラとなったいま、その主権をめぐる各国の競争が本格化している。日本のAI開発を牽引するリーダーたちの戦略から、パランティアが目指すもの、AIとドローンが書き換える戦争の未来、地経学から見た技術覇権まで、国家とテクノロジーの現在地と未来を描く。",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -20,10 +52,10 @@
       }
     },
     {
-      "title": "ビットコインは数学を信じた。半値になったいま、何を信じるのか｜Crypto Matters",
-      "url": "https://wired.jp/article/sz-crypto-matters-bitcoin-crash/",
-      "description": "ビットコインの暗号は破られたのか？ だとしたら「凍結」するべきなのか？ それを誰が決めるのか？ ビットコインの存在証明がいまこそ問われている。",
-      "date": "Sat, 19 Dec 2026",
+      "title": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで",
+      "url": "https://wired.jp/article/vol60-the-anatomy-of-sovereign-ai/",
+      "description": "いま世界各国が関心を寄せる「ソブリンAI」の基礎を押さえながら、日本がAI主権を確保するための道筋を考える。",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -36,26 +68,10 @@
       }
     },
     {
-      "title": "天問2号　カモオアレワ",
-      "url": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
-      "description": "中国の探査機「天問2号」が12月5日、地球の準衛星「カモオアレワ」で試料を採取した。日本と米国に続く3カ国目の成果で、中国国家航天局は採取を実施した天体として最小だとしている。この小さな天体は、本当に月のかけらなのだろうか。",
-      "date": "Sat, 19 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 5
-      }
-    },
-    {
-      "title": "「Commodore Callback 8020」レビュー：90年代の懐かしさと不便さが詰まった折り畳み式携帯電話",
-      "url": "https://wired.jp/review/commodore-callback-8020/",
-      "description": "かつてPCで一世を風靡したコモドールが、懐かしのガラケーを思わせる「Commodore Callback 8020」を発売した。Androidアプリも使えるが、操作の煩わしさやバッテリーのもちの悪さには忍耐力が試される。",
-      "date": "Fri, 18 Dec 2026",
+      "title": "数学者たちが20年かけてつくり上げた「サンドイッチ」の正体",
+      "url": "https://wired.jp/article/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
+      "description": "数学の難問「サンドイッチ予想」が、20年以上の研究を経て証明された。この成果により、これまで解析が極めて困難だった複雑なネットワークの性質を、より単純なグラフを用いて解き明かす道が開かれた。",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -68,10 +84,26 @@
       }
     },
     {
-      "title": "OpenAIの報告書で判明、ヘビーユーザーが水と電力の平均消費量を押し上げている",
-      "url": "https://wired.jp/article/openai-power-users-water-and-energy-use/",
-      "description": "OpenAIの報告書によると、プログラミングなどの複雑な作業にAIを使う場合、簡単な質問に比べて指示1件あたりにはるかに多くの水と電力が必要になる。ただし、今回も事業全体の消費量は明らかにされていない。",
-      "date": "Thu, 17 Dec 2026",
+      "title": "AIモデルは学習した写真の“コピー”なのか？ Getty対Stability AIの裁判、英控訴院の判断が意味すること",
+      "url": "https://wired.jp/article/getty-stability-ai-appeal-model-weights/",
+      "description": "画像生成AI「Stable Diffusion」をめぐる英国の裁判で、控訴院はGetty Imagesの上訴を全員一致で退けた。写真の複製を含まない重みの輸入や頒布は著作権の二次侵害に当たらないという判断だが、この結果は何を意味するのか。",
+      "date": "Wed, 23 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "米中二極の先にある、「AI生態系」によるコントロールへ：神保謙 × 髙橋恒一対談",
+      "url": "https://wired.jp/article/sz-vol60-from-bipolarity-to-ecosystem-koichi-takahashi-ken-jimbo/",
+      "description": "自律型兵器、ソブリンAI、国家とイノベーションをめぐって、AIと安全保障の専門家である国際政治学者・神保謙と、「日本AGI基盤構想」を提唱するAGI研究者の髙橋恒一が議論した。",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -84,10 +116,26 @@
       }
     },
     {
-      "title": "サウナに入ると寿命は延びるのか？",
-      "url": "https://wired.jp/article/can-sitting-in-a-sauna-help-you-live-longer/",
-      "description": "フィンランドの研究では、サウナの利用頻度と死亡リスクの低さとの関連が報告されている。長寿やデトックスなど、サウナに期待される健康効果には、どこまで科学的な裏づけがあるのだろうか。",
-      "date": "Sun, 20 Dec 2026",
+      "title": "日本の月着陸機「SLIM」が発見、月のマントル由来とみられる“かけら”が意味すること",
+      "url": "https://wired.jp/article/japan-slim-lander-finds-possible-fragments-of-lunar-mantle/",
+      "description": "日本の小型月着陸実証機「SLIM」が月面で観測した岩石に、月のマントル由来とみられるかんらん石が含まれていた。マントルから直接来たとわかっている月の試料はこれまでなく、月の形成と進化を知る手がかりになりそうだ。",
+      "date": "Wed, 23 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "90年代の懐かしいスクリーンセーバーを、最新のMacで楽しむ方法",
+      "url": "https://wired.jp/article/how-to-run-vintage-1990s-screensavers-on-your-mac/",
+      "description": "1990年代に人気を博したスクリーンセーバーの数々が、最新のMacによみがえる。無料アプリ「Afterglow」は、往年のソフトウェアを当時の姿のまま楽しめるエミュレーターだ。",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -100,10 +148,10 @@
       }
     },
     {
-      "title": "メタの大規模データセンター計画、波乱の幕開け",
-      "url": "https://wired.jp/article/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "description": "メタはデータセンターの新規稼働容量に関する年内目標のひとつを達成できない見通しだ。アマゾン出身の幹部の相次ぐ登用に一部の従業員からは戸惑いの声も上がるが、メタは計画が順調に進んでいると強調する。",
-      "date": "Sun, 20 Dec 2026",
+      "title": "【2026年12月】U-NEXTでいま観るべきおすすめ映画35選｜ジャンル別・シーン別で紹介",
+      "url": "https://wired.jp/article/u-next-best-shows-2026/",
+      "description": "新作から独占配信、アート映画、SF、邦画まで、U-NEXTで観るべきおすすめ映画をピックアップ。映画をより深く楽しむための活用法もあわせて紹介する。",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +164,10 @@
       }
     },
     {
-      "title": "わたしのニーズを先読みし始めたAIエージェント。正直言って怖い",
-      "url": "https://wired.jp/article/my-ai-agents-are-anticipating-my-needs-help/",
-      "description": "指示を出さなくても自ら情報を集め、さまざまな作業をこなすAIエージェントが登場している。大手テック企業の製品や、ユーザー自身の裁量を重視する「Hermes」を試しながら、AIはいったい誰のために働くのかを考えた。",
-      "date": "Sat, 19 Dec 2026",
+      "title": "AKAI professional「MPC Sample」レビュー：思いついたビートをすぐかたちに",
+      "url": "https://wired.jp/review/akai-mpc-sample/",
+      "description": "ヒップホップや電子音楽の発展を支えてきた「MPC」シリーズに、手ごろな小型サンプラー「MPC Sample」が加わった。2カ月間使ってみたが、ノートPCに頼らず手軽にビートをつくりたい人に、真っ先におすすめしたい。",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +180,10 @@
       }
     },
     {
-      "title": "チームラボ 浜離宮、ルノーの新型EVほか──編集部が注目する5つのトピック【WIRED INSIDER】",
-      "url": "https://wired.jp/article/insider-teamlab-renault-cledepeaubeaute-ai-siaf/",
-      "description": "最新のプロダクトから思考を揺さぶるイベントまで、編集部がいま注目するアレコレを紹介！",
-      "date": "Sat, 19 Dec 2026",
+      "title": "アニメの中の宇宙人：第3回_1975年の亡国の王子──宇宙人は「外国人」としてやってきた",
+      "url": "https://wired.jp/article/ryota-fujitsu-aliens-in-anime-3/",
+      "description": "20世紀後半、アニメは、さまざまな設定＆デザインの「宇宙人」を描いてきた。その“系譜”をアニメ評論家・藤津亮太が読み解く「アニメの中の宇宙人」論。第3回の舞台は、UFOブームに沸いた1970年代。",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +196,10 @@
       }
     },
     {
-      "title": "山崎貴は『ゴジラ-0.0』を世界のリーダーたちに観てもらいたい",
-      "url": "https://wired.jp/article/how-takashi-yamazaki-brought-godzilla-back-to-life/",
-      "description": "日本の映画監督が『ゴジラ-1.0』で予想外のオスカーを受賞してから2年。最新作『ゴジラ-0.0』が前作を超える作品になるために、山崎監督はいかに挑んだのか。",
-      "date": "Sat, 19 Dec 2026",
+      "title": "パランティアは「プログレッシブ」なのか？──アレックス・カープの発言を検証",
+      "url": "https://wired.jp/article/alex-karp-said-hes-a-progressive-ok-heres-some-other-stuff-hes-said-recently/",
+      "description": "パランティアのCEOアレックス・カープは、自分もパランティアも常に「プログレッシブ」だと宣言する。だが、決算説明会での発言と照らし合わせると、その矛盾が見えてくる。",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +212,10 @@
       }
     },
     {
-      "title": "記憶は「移植」できるのか？ プラナリアをめぐる60年越しの謎",
-      "url": "https://wired.jp/article/are-memories-transferable-meet-the-scientists-replicating-an-infamous-study-to-find-out/",
-      "description": "1960年代。真っぷたつに切ると2匹に再生するプラナリアは、共食いによって記憶を受け継ぐことができると発表した異色の科学者がいた。科学界を騒がせた奇妙な実験が残した謎を、60年を経たいまも研究者たちが追い続けている。",
-      "date": "Sat, 19 Dec 2026",
+      "title": "想像力が“彼方”と交信をはじめるとき：「ヨシロットン展 彼方との交信／BEYOND EARTH」",
+      "url": "https://wired.jp/article/yoshirotten-beyondearth/",
+      "description": "TOKYO NODEで過去最大規模の個展「ヨシロットン展 彼方との交信／BEYOND EARTH」を開催中のYOSHIROTTENと、その制作を技術面で支えるアーティストのアスカ・アカガワ。ふたりの言葉から、まだ見ぬ何かがかたちを帯びていくまでの想像／創造の軌跡をたどる。",
+      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,58 +228,10 @@
       }
     },
     {
-      "title": "AIブームを支える中国バイブコーディングの中心地",
-      "url": "https://wired.jp/article/sz-what-chinas-vibe-coding-capital-can-tell-us-about-the-ai-boom/",
-      "description": "中国の企業文化にとらわれず、AIで未来を切り開こうとするテックワーカーたちが、杭州郊外の小さな町、良渚に集まっている。",
-      "date": "Fri, 18 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "映画『デューン 砂の惑星PART3』レビュー｜思索から五感へと舵を切ることで形勢を逆転した",
-      "url": "https://wired.jp/article/dune-part-three-movie-review/",
-      "description": "手に汗握るアクション満載。ドゥニ・ヴィルヌーヴによるフランク・ハーバート作品の映画化第3弾は、「デューン」映画のなかで最も優れた作品だ。『The New Yorker』のレビュー。",
-      "date": "Fri, 18 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "生きた神経細胞を組み込んだ脳インプラント、ニューラリンク共同創業者の企業が開発中",
-      "url": "https://wired.jp/article/science-corp-living-brain-implant/",
-      "description": "米スタートアップのScience Corporationが、神経細胞と電子部品を融合したバイオハイブリッド型のデバイスを開発している。脳内のドーパミン放出を精密に制御し、パーキンソン病の新たな治療法の確立を目指す。",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "世界で最も身体を測定されている女性、ケイト・トロの本音",
-      "url": "https://wired.jp/article/sz-kate-tolo-says-her-quest-to-be-the-female-bryan-johnson-is-for-women/",
-      "description": "夜間の陰核勃起を記録し、月経中に極度の高温に身を晒す──「女性版ブライアン・ジョンソン」を目指すトロが過酷な検査を自らに課すのは、すべて「世界中の女性」のためだという。",
-      "date": "Thu, 17 Dec 2026",
+      "title": "Amazonプライム・ビデオで見逃せない映画30選【2026年最新】",
+      "url": "https://wired.jp/article/best-amazon-prime-movies-2026/",
+      "description": "『フォールガイ』や『流転の地球－太陽系脱出計画－』、『THE WITCH／魔女 ー増殖―』など、Amazonプライム・ビデオで観るべきおすすめ映画を紹介する。",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

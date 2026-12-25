@@ -1,22 +1,22 @@
 {
   "sourceId": "keisobiblio",
   "sourceName": "Keiso Bibliophile (Keiso Shobo)",
-  "fetchedAt": "2026-12-20T20:34:30.973256+00:00",
+  "fetchedAt": "2026-12-25T11:16:49.514484+00:00",
   "items": [
     {
-      "title": "コヨーテ歩き撮り#261",
-      "url": "https://keisobiblio.com/2026/11/09/coyote261/",
-      "description": "今年は夏においてけぼりにされたので、秋になってから沖縄の離島を訪ねた。うるま市にある浜比嘉島。見るとなんとも不思議なきのこ状の岩が海にぽつんとある。いったいどうやってできたんだろう。\n\nAs I was left behind by summer this year,  I visited a remote island off the coast of Okinawa in October. This is called Hamahiga Island. By the shore I saw a strange, mushroom-shaped rock sitting all alone in the ocean. I wonder how on earth it was formed!",
-      "date": "Mon, 09 Nov 2026",
+      "title": "コヨーテ歩き撮り#264",
+      "url": "https://keisobiblio.com/2026/12/21/coyote264/",
+      "description": "意味はなんとなくわかる。ここで花火をするな、だろうね。しかしこの文字の強烈さはどうだ。台湾、文字の島。\n\nYou know, I kind of get what it means. I guess it’s saying, “Don’t set off fireworks here.” But just look how striking this image can be with those characters!  Taiwan to me is an island of characters.",
+      "date": "Mon, 21 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 24,
+      "priority": 25,
       "scoreDetail": {
         "daily": 20,
-        "phil": 0,
-        "flaneur": 4,
+        "phil": 5,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 24
+        "total": 25
       }
     },
     {
@@ -33,6 +33,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "あとがきたちよみ『もっと気になる社会保障　第2版――流れに反して』",
+      "url": "https://keisobiblio.com/2026/12/24/atogakitachiyomi_mottokininarushakaihoshou2/",
+      "description": "「第2版のおわりに」を公開しました。",
+      "date": "Thu, 24 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {
@@ -65,6 +81,38 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "あとがきたちよみ『AI時代を生き抜くための経済学』",
+      "url": "https://keisobiblio.com/2026/12/23/atogakitachiyomi_aijidaiwoikinukutamenokeizaigaku/",
+      "description": "「はじめに」を公開しました。",
+      "date": "Wed, 23 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "あとがきたちよみ『分業と競争――アダム・スミスへのゲーム論的研究』",
+      "url": "https://keisobiblio.com/2026/12/22/atogakitachiyomi_bungyotokyoso/",
+      "description": "「はじめに」「第1章　アダム・スミスの生きた時代」を公開しました。",
+      "date": "Tue, 22 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -104,54 +152,6 @@
       "url": "https://keisobiblio.com/2026/12/01/atogakitachiyomi_kagakunorecipe/",
       "description": "「日本語版序文」「本書について」「はじめに」「訳者あとがき」を公開しました。",
       "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "あとがきたちよみ『密売人と聖職者――利害関係者による規制政策の功罪』",
-      "url": "https://keisobiblio.com/2026/11/30/atogakitachiyomi_mitsubainintoseishokusha/",
-      "description": "「第1章　密売人と聖職者：勝利をもたらす結託」「第4章　罪深い嗜好品：本当の密売人と聖職者は誰か？」を公開しました。",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "あとがきたちよみ『ドキュメント年金改革――2025年制度改正はどこへ向かうのか』",
-      "url": "https://keisobiblio.com/2026/11/25/atogakitachiyomi_nenkinkaikaku/",
-      "description": "「あとがき」を公開しました。",
-      "date": "Wed, 25 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "コヨーテ歩き撮り#262",
-      "url": "https://keisobiblio.com/2026/11/24/coyote262/",
-      "description": "大阪駅周辺もずいぶん変わったが、こんな方が池でなごんでおられた。彫刻作品かな。移動してやまないニンゲンたちより、ずっとリアルにそこにいる。\n\nOh, it has changed a lot around Osaka station! It’s been a while since I came last. Then I came across this relaxing sculpture by the pond. It feels much more real than the humans who are constantly on the move around it.",
-      "date": "Tue, 24 Nov 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
