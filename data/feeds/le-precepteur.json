@@ -1,8 +1,24 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-25T11:16:15.644650+00:00",
+  "fetchedAt": "2026-12-25T18:40:12.500606+00:00",
   "items": [
+    {
+      "title": "4H DE PLATON",
+      "url": "https://www.youtube.com/watch?v=DI1GRr_luwI",
+      "description": "Qu'est-ce que la vérité ? Le monde que nous percevons est-il réel ? Pourquoi la démocratie risque-t-elle de se transformer en tyrannie ? Cette compilation de 4 heures rassemble six épisodes consacrés à Platon.\n\nElle aborde le monde des Idées, l'allégorie de la caverne, la distinction entre le sensible et l'intelligible, la corruption, le mythe de l'Atlantide, l'amour et la critique de la démocratie.\n\nSommaire :\n\n00:00:00 - La vérité n'est pas de ce monde\n\n00:24:33 - L'allégorie de la caverne\n\n01",
+      "date": "2026-12-25",
+      "thumbnail": "https://i1.ytimg.com/vi/DI1GRr_luwI/hqdefault.jpg",
+      "videoId": "DI1GRr_luwI",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 35
+      }
+    },
     {
       "title": "[BAC PHILO] Tu ne comprends rien à la philo ?",
       "url": "https://www.youtube.com/shorts/-N2wd4Zusck",
@@ -80,22 +96,6 @@
         "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "[BAC PHILO] Comment avoir une bonne note en philo ?",
-      "url": "https://www.youtube.com/shorts/YJityTJkABI",
-      "description": "Qu'est-ce qu'un correcteur attend vraiment de ta copie de philo ? Mon avatar IA t'explique ce qui fait la différence le jour du bac.\n\n👉 7 jours d'essai gratuit sur Learning Frontier : https://learningfrontier.ai/fr/bac-philo\n\n📚 Mes fiches de révision pour le bac de philo : https://www.le-precepteur.fr/bac-philo\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\n#philosophie #précepteur #bacdephilo #bac2027 #méthode #copie",
-      "date": "2026-12-05",
-      "thumbnail": "https://i2.ytimg.com/vi/YJityTJkABI/hqdefault.jpg",
-      "videoId": "YJityTJkABI",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
         "total": 30
       }
     },

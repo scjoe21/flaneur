@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-25T11:16:20.298544+00:00",
+  "fetchedAt": "2026-12-25T18:40:24.826862+00:00",
   "items": [
     {
       "title": "Weihnachten als Atmosphärenfest",
@@ -33,6 +33,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-1",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Moritz Rudolph.",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
       }
     },
     {
@@ -148,22 +164,6 @@
       }
     },
     {
-      "title": "Der Übergangsberater",
-      "url": "https://www.philomag.de/artikel/der-uebergangsberater",
-      "description": "Eine Ordnung im Fluss, Zivilisationen statt Nationalstaaten, Weltpolitik als großer Bauwettbewerb – wer dem Geopolitik-Analysten Bruno Maçães zuhört, bekommt den Eindruck, in einer völlig neuen Welt zu leben. Und dass unser größtes Problem darin besteht, dass wir das Neuartige noch gar nicht begriffen haben.",
-      "date": "Mon, 14 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
       "title": "Dune 3 – Gespiegelte Sehnsüchte",
       "url": "https://www.philomag.de/artikel/dune-3-gespiegelte-sehnsuechte",
       "description": "Mit  Dune  hat Regisseur Denis Villeneuve eine monumentale Trilogie geschaffen. Mit dem letzten, heute erscheinenden Teil nimmt Villeneuve die Erwartungen und Sehnsüchte in den Blick, die messianische Führerfiguren erfüllen, und fragt im gleichen Zuge danach, was es heißt, ein Mensch zu sein.",
@@ -180,10 +180,10 @@
       }
     },
     {
-      "title": "Die Lücken des Archivs",
-      "url": "https://www.philomag.de/artikel/die-luecken-des-archivs",
-      "description": "Das Museum Ludwig in Köln setzt sich anlässlich seines 50-jährigen Bestehens mit den Leerstellen der eigenen Sammlung kritisch auseinander und entwickelt mit Werken afroamerikanischer Künstler der Harlem Renaissance eine Gegenerzählung zur europäischen Kunstgeschichte.",
-      "date": "Wed, 16 Dec 2026",
+      "title": "2026 in Begriffen",
+      "url": "https://www.philomag.de/artikel/2026-begriffen",
+      "description": "Einige Begriffe haben in dem nun endenden Jahr Aufmerksamkeit auf sich gezogen. Sechs davon haben wir für unsere Hefte ausgewählt und jeweils mit Deutungen versehen. Ein Rückblick.",
+      "date": "Wed, 30 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -196,10 +196,10 @@
       }
     },
     {
-      "title": "bell hooks und der Widerstand",
-      "url": "https://www.philomag.de/artikel/bell-hooks-und-der-widerstand",
-      "description": "Widerstand, so die Überzeugung der Theoretikerin und Aktivistin bell hooks, erschöpft sich nicht im Dagegensein. Vielmehr ist seine Grundlage die Liebe – verstanden als Entscheidung für Verbundenheit und Fürsorge. Ein Essay über leidvolle Erfahrungen als Quelle von Erkenntnis und die subversive Kraft des Dafürseins.",
-      "date": "Tue, 15 Dec 2026",
+      "title": "Die Lücken des Archivs",
+      "url": "https://www.philomag.de/artikel/die-luecken-des-archivs",
+      "description": "Das Museum Ludwig in Köln setzt sich anlässlich seines 50-jährigen Bestehens mit den Leerstellen der eigenen Sammlung kritisch auseinander und entwickelt mit Werken afroamerikanischer Künstler der Harlem Renaissance eine Gegenerzählung zur europäischen Kunstgeschichte.",
+      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,

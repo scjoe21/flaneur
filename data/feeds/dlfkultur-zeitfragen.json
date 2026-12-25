@@ -1,7 +1,7 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-25T11:16:37.747090+00:00",
+  "fetchedAt": "2026-12-25T18:41:53.882339+00:00",
   "items": [
     {
       "title": "Analoge Schule in digitalen Zeiten",
@@ -116,22 +116,6 @@
       }
     },
     {
-      "title": "Kugelblitz: Das Geheimnis eines mysteriösen Naturphänomens",
-      "url": "https://www.deutschlandfunkkultur.de/der-kugelblitz-das-geheimnis-eines-myserioesen-naturphaenomens-100.html",
-      "description": "Als Achtjähriger erlebt Axel Wittmann an einem gewittrigen Sommerabend ein faszinierendes Naturschauspiel. Der Physiker ist sich mittlerweile sicher, es war ein Kugelblitz. Ein Phänomen, das die Wissenschaft bis heute vor Rätsel stellt. (Erstsendung am 24.4.2025) Reidt, Lutz www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 26 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
       "title": "Babel gegen Bullerbü? Der ewige Konflikt zwischen Stadt und Land",
       "url": "https://www.deutschlandfunkkultur.de/babel-gegen-bullerbue-der-ewige-konflikt-zwischen-stadt-und-land-100.html",
       "description": "Stadt gegen Land: Ein Streit mit langer Tradition, bei dem es um mehr als Vorurteile und Lebensstile geht – schon immer. Es ist auch ein Konflikt um die Anerkennung von Lebensentwürfen, und einer, der immer wieder politisch instrumentalisiert wird. Wessel, Günther www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -209,6 +193,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 20
+      }
+    },
+    {
+      "title": "Frieren, hungern, überleben – Deutschland im Winter 1946/47",
+      "url": "https://www.deutschlandfunkkultur.de/winter-1946-kaelte-hunger-nachkriegszeit-100.html",
+      "description": "Im zweiten Nachkriegswinter traf in Deutschland große Kälte auf eine geschwächte Bevölkerung: die Städte zerbombt, die Verkehrswege zerstört, kaum Kohle und Lebensmitteln. Dieser Winter 1946/47 brannte sich tief ein ins kollektive Gedächtnis. Gerstenberg, Ralph www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
       }
     },
     {

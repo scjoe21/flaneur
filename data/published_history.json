@@ -1,291 +1,6 @@
 {
   "weeks": [
     {
-      "week": "2026-W27",
-      "tags": [
-        "기후 불평등",
-        "공간과 계층",
-        "기후정의",
-        "전달과 세대",
-        "언어의 한계",
-        "기억과 침묵",
-        "테크노퍼런스",
-        "주의의 윤리",
-        "디지털 부재",
-        "탈식민주의",
-        "보편성",
-        "세계질서",
-        "남성성",
-        "젠더 규범",
-        "수행성",
-        "현재",
-        "시간의 철학",
-        "가속사회",
-        "과학적 문맹",
-        "반지성주의",
-        "인식론",
-        "군사화",
-        "헤게모니",
-        "교육과 권력",
-        "브렉시트",
-        "자기결정",
-        "민주주의의 역설",
-        "속임수",
-        "게임 규칙",
-        "경쟁 윤리",
-        "민간 치유",
-        "몸과 의미",
-        "돌봄의 언어",
-        "폭력의 노동화",
-        "국가 정당성",
-        "베버",
-        "리더십",
-        "노자",
-        "무위",
-        "정치언어",
-        "이데올로기",
-        "프랑스혁명",
-        "자기인식",
-        "판단편향",
-        "공정한관찰자"
-      ],
-      "articles": [
-        {
-          "title": "폭염은 왜 모두에게 같지 않은가",
-          "summary": "같은 도시, 같은 여름 — 그런데 누군가는 죽고 누군가는 수영장에 있다",
-          "philosopher": "부르디외 (Pierre Bourdieu)",
-          "philosophers": [
-            "부르디외 (Pierre Bourdieu)"
-          ],
-          "tags": [
-            "기후 불평등",
-            "공간과 계층",
-            "기후정의"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/les-canicules-catastrophiques-revelatrices-des-inegalites-sociales-et-spatiales",
-          "originalTitle": "Les canicules catastrophiques, révélatrices des inégalités sociales et spatiales"
-        },
-        {
-          "title": "우리는 무엇을 전달할 수 있는가",
-          "summary": "말로 전할 수 없는 것들 — 그래도 우리는 왜 계속 전달하려 하는가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "전달과 세대",
-            "언어의 한계",
-            "기억과 침묵"
-          ],
-          "sourceUrl": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-transmet-on-quelque-chose-a-quelqu-un-6398468",
-          "originalTitle": "Comment transmet-on quelque chose à quelqu'un ?"
-        },
-        {
-          "title": "부모의 스마트폰이 아이를 지운다",
-          "summary": "아이와 함께 있으면서도 함께 없는 부모—화면이 만드는 보이지 않는 단절",
-          "philosopher": "시몬 베유 (Simone Weil)",
-          "philosophers": [
-            "시몬 베유 (Simone Weil)"
-          ],
-          "tags": [
-            "테크노퍼런스",
-            "주의의 윤리",
-            "디지털 부재"
-          ],
-          "sourceUrl": "https://usbeketrica.com/fr/article/technoference-comment-decrocher-de-son-telephone-face-a-son-enfant",
-          "originalTitle": "« Technoférence » : comment décrocher de son téléphone face à son enfant ?"
-        },
-        {
-          "title": "서구는 다시 지방이 되는가",
-          "summary": "인도 역사학자가 던진 선언, 보편이라 믿었던 것이 사실은 지역적이었다면",
-          "philosopher": "헤겔 (Hegel)",
-          "philosophers": [
-            "헤겔 (Hegel)",
-            "칸트 (Immanuel Kant)",
-            "마르크스 (Karl Marx)",
-            "하이데거 (Martin Heidegger)",
-            "하버마스 (Jurgen Habermas)",
-            "막스 베버 (Max Weber)"
-          ],
-          "tags": [
-            "탈식민주의",
-            "보편성",
-            "세계질서"
-          ],
-          "sourceUrl": "https://www.deutschlandfunkkultur.de/historiker-dipesh-chakrabarty-vom-globus-zum-planeten-100.html",
-          "originalTitle": "Dipesh Chakrabarty - Vom Globus zum Planeten"
-        },
-        {
-          "title": "남자다움은 언제 독이 되는가",
-          "summary": "젊은 남성들에게 쏟아지는 성과 압박, 그 안에 숨겨진 구조를 철학은 어떻게 보는가",
-          "philosopher": "주디스 버틀러 (Judith Butler)",
-          "philosophers": [
-            "주디스 버틀러 (Judith Butler)"
-          ],
-          "tags": [
-            "남성성",
-            "젠더 규범",
-            "수행성"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=EKWSw38qvrs",
-          "originalTitle": "Wann ist ein Mann ein Mann? Über Rollenbilder und Leistungsdruck | NANO"
-        },
-        {
-          "title": "지금 이 순간은 누구의 것인가",
-          "summary": "시간에 쫓기는 현대인이 정작 '지금'을 살지 못하는 역설",
-          "philosopher": "아우구스티누스 (Augustine)",
-          "philosophers": [
-            "아우구스티누스 (Augustine)",
-            "하이데거 (Martin Heidegger)"
-          ],
-          "tags": [
-            "현재",
-            "시간의 철학",
-            "가속사회"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=tHLhqbmfGkg",
-          "originalTitle": "Jetzt! – Die Zeit als Schlüssel zum guten Leben | Sternstunde Philosophie | SRF Kultur"
-        },
-        {
-          "title": "수학 모른다는 게 왜 자랑이 됐는가",
-          "summary": "문과 감성은 멋지고 이과 지식은 어렵다는 통념, 그 뒤에 숨은 것은 무엇인가",
-          "philosopher": "플라톤 (Plato)",
-          "philosophers": [
-            "플라톤 (Plato)"
-          ],
-          "tags": [
-            "과학적 문맹",
-            "반지성주의",
-            "인식론"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=cEniiHcMt5k",
-          "originalTitle": "\"Non capisco la matematica\": perché l'ignoranza scientifica è diventata un VANTO? | Con Licia Troisi"
-        },
-        {
-          "title": "사회는 어떻게 전쟁을 위해 마음을 준비시키는가",
-          "summary": "군비증강의 시대, 무기보다 먼저 동원되는 것은 우리의 생각이다",
-          "philosopher": "푸코 (Michel Foucault)",
-          "philosophers": [
-            "푸코 (Michel Foucault)"
-          ],
-          "tags": [
-            "군사화",
-            "헤게모니",
-            "교육과 권력"
-          ],
-          "sourceUrl": "https://www.iltascabile.com/societa/riarmo-coscienze/",
-          "originalTitle": "Il riarmo delle coscienze"
-        },
-        {
-          "title": "브렉시트 10년, 주권이라는 환상",
-          "summary": "더 자유로워지려 했던 선택이 왜 더 큰 무력감을 낳았는가?",
-          "philosopher": "루소 (Jean-Jacques Rousseau)",
-          "philosophers": [
-            "루소 (Jean-Jacques Rousseau)",
-            "장자 (Zhuangzi)"
-          ],
-          "tags": [
-            "브렉시트",
-            "자기결정",
-            "민주주의의 역설"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=9aM-TWY0OsE",
-          "originalTitle": "10 Anni di BREXIT: Cronaca di un Suicidio Geopolitico (e non solo)"
-        },
-        {
-          "title": "우리는 왜 규칙을 어기고 싶어 하는가",
-          "summary": "커닝, 도핑, 연인 사이의 배신—속임수는 왜 이렇게 흔한가?",
-          "philosopher": "한나 아렌트 (Hannah Arendt)",
-          "philosophers": [
-            "한나 아렌트 (Hannah Arendt)"
-          ],
-          "tags": [
-            "속임수",
-            "게임 규칙",
-            "경쟁 윤리"
-          ],
-          "sourceUrl": "",
-          "originalTitle": "Cheating"
-        },
-        {
-          "title": "불을 다스리는 사람들",
-          "summary": "병원 옆에 비밀 치유사가 있다—현대 의학이 채우지 못한 빈자리",
-          "philosopher": "가다머 (Gadamer)",
-          "philosophers": [
-            "가다머 (Gadamer)",
-            "루만 (Niklas Luhmann)"
-          ],
-          "tags": [
-            "민간 치유",
-            "몸과 의미",
-            "돌봄의 언어"
-          ],
-          "sourceUrl": "https://aeon.co/essays/who-are-the-fire-taming-healers-of-modern-france",
-          "originalTitle": "Who are the fire-tamers?"
-        },
-        {
-          "title": "폭력은 왜 하나의 직업이 되는가",
-          "summary": "군인도 갱단원도 같은 노동시장에 속한다면, 폭력의 윤리는 어디서 갈리는가",
-          "philosopher": "한나 아렌트 (Hannah Arendt)",
-          "philosophers": [
-            "한나 아렌트 (Hannah Arendt)",
-            "막스 베버 (Max Weber)"
-          ],
-          "tags": [
-            "폭력의 노동화",
-            "국가 정당성",
-            "베버"
-          ],
-          "sourceUrl": "https://aeon.co/essays/organised-violence-is-a-trade-whether-legal-or-illegal",
-          "originalTitle": "The violence specialists"
-        },
-        {
-          "title": "최고의 리더는 왜 보이지 않는가",
-          "summary": "존재감이 없는 상사가 가장 탁월한 리더일 수 있다는 역설",
-          "philosopher": "노자 (Laozi)",
-          "philosophers": [
-            "노자 (Laozi)"
-          ],
-          "tags": [
-            "리더십",
-            "노자",
-            "무위"
-          ],
-          "sourceUrl": "https://bigthink.com/business/laozis-leadership/",
-          "originalTitle": "Laozi’s 4 types of leaders, and why the best one is barely noticed"
-        },
-        {
-          "title": "좌파와 우파는 어디서 왔는가",
-          "summary": "정치를 가르는 좌우 언어, 그것은 1789년 프랑스 의회의 자리 배치에서 시작됐다",
-          "philosopher": "바르트 (Roland Barthes)",
-          "philosophers": [
-            "바르트 (Roland Barthes)",
-            "비트겐슈타인 (Ludwig Wittgenstein)"
-          ],
-          "tags": [
-            "정치언어",
-            "이데올로기",
-            "프랑스혁명"
-          ],
-          "sourceUrl": "https://bigthink.com/strange-maps/origins-of-left-versus-right/",
-          "originalTitle": "Why do we divide politics into left vs. right? Blame France."
-        },
-        {
-          "title": "우리는 왜 자신에게만 나쁜 조언을 하는가",
-          "summary": "남의 고민엔 명쾌한 답을 내리면서 정작 내 문제 앞에선 왜 무너지는가",
-          "philosopher": "에픽테토스 (Epictetus)",
-          "philosophers": [
-            "에픽테토스 (Epictetus)"
-          ],
-          "tags": [
-            "자기인식",
-            "판단편향",
-            "공정한관찰자"
-          ],
-          "sourceUrl": "https://bigthink.com/work-wise/you-give-great-advice-to-everyone-except-yourself-heres-how-to-change-that/",
-          "originalTitle": "You give great advice to everyone except yourself. Here’s how to change that."
-        }
-      ]
-    },
-    {
       "week": "2026-W28",
       "tags": [
         "어리석음",
@@ -7278,6 +6993,268 @@
           ],
           "sourceUrl": "https://gendai.media/articles/-/173290",
           "originalTitle": "「今日なにをしてたんだっけ？」——解離症とは何か。自分を取り巻く空間が「あたりまえ」ではなくなる時"
+        }
+      ]
+    },
+    {
+      "week": "2026-W53",
+      "tags": [
+        "사랑",
+        "집착",
+        "실존주의",
+        "고독",
+        "여성",
+        "해방",
+        "유산",
+        "불평등",
+        "능력주의",
+        "애니미즘",
+        "자연의 권리",
+        "존재론",
+        "자급자족",
+        "공급망",
+        "경제적 의존",
+        "대리만족",
+        "자유와 책임",
+        "욕망의 위탁",
+        "관계의 불평등",
+        "사회적 고립",
+        "신자유주의",
+        "취약성",
+        "감정 차단",
+        "세대 문화",
+        "인공지능",
+        "기술신화",
+        "명명의 권력",
+        "신체 자율성",
+        "출산",
+        "돌봄의 정치학",
+        "그라인드",
+        "놀이",
+        "내재적 동기",
+        "식물 의식",
+        "생명의 경계",
+        "자연 윤리",
+        "경계",
+        "전문화",
+        "창의성",
+        "스프레차투라",
+        "숙련",
+        "자연스러움",
+        "디지털 불평등",
+        "돌봄 노동",
+        "역량 접근법",
+        "음식철학",
+        "문화적 기억",
+        "공동체",
+        "야성",
+        "길들임",
+        "감각"
+      ],
+      "articles": [
+        {
+          "title": "사랑인가 집착인가, 그 경계를 묻다",
+          "summary": "키르케고르는 왜 진정한 사랑과 강박적 욕망을 같은 이름으로 부르면 안 된다고 했는가",
+          "philosopher": "쇠렌 키르케고르 (Søren Kierkegaard)",
+          "tags": [
+            "사랑",
+            "집착",
+            "실존주의"
+          ],
+          "sourceUrl": "https://theconversation.com/amour-veritable-ou-passion-obsessionnelle-kierkegaard-le-pere-de-lexistentialisme-nous-aide-a-faire-la-difference-297244",
+          "originalTitle": "Amour véritable ou passion obsessionnelle ? Kierkegaard, le père de l’existentialisme, nous aide à faire la différence"
+        },
+        {
+          "title": "혼자라는 것이 여성에게 해방이 될 때",
+          "summary": "고독을 선택한 여성들이 발견하는 것은 외로움이 아니라 자기 자신이다",
+          "philosopher": "조프루아 드 라가스네리 (Geoffroy de Lagasnerie)",
+          "tags": [
+            "고독",
+            "여성",
+            "해방"
+          ],
+          "sourceUrl": "https://www.philomag.com/node/51979",
+          "originalTitle": "La solitude : voie d’émancipation pour les femmes ?"
+        },
+        {
+          "title": "유산은 정의로울 수 있는가",
+          "summary": "아무것도 하지 않고 받는 부는 왜 가장 적게 과세되고 가장 당연하게 여겨지는가?",
+          "philosopher": "멜라니 플루비에 (Mélanie Plouviez)",
+          "tags": [
+            "유산",
+            "불평등",
+            "능력주의"
+          ],
+          "sourceUrl": "https://www.radiofrance.fr/franceinter/podcasts/sous-le-soleil-de-platon/melanie-plouviez-l-heritage-peut-il-etre-juste-7573743",
+          "originalTitle": "Mélanie Plouviez : l’héritage peut-il être juste ?"
+        },
+        {
+          "title": "강도 흐른다는 것의 의미",
+          "summary": "강과 나무에도 권리가 있다면, 우리는 자연을 어떻게 다시 봐야 하는가?",
+          "philosopher": "올리버 프레히트 (Oliver Precht)",
+          "tags": [
+            "애니미즘",
+            "자연의 권리",
+            "존재론"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/indigene-kosmologien-wenn-der-fluss-eine-person-ist-100.html",
+          "originalTitle": "Indigene Kosmologien: Ein Fluss als Person"
+        },
+        {
+          "title": "자급자족의 귀환, 그 이면의 철학",
+          "summary": "공급망이 무너질 때, 독립을 꿈꾸는 국가들이 마주치는 역설은 무엇인가?",
+          "philosopher": "아론 사르 (Aaron Sahr)",
+          "tags": [
+            "자급자족",
+            "공급망",
+            "경제적 의존"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/neue-sehnsucht-nach-autarkie-wie-globale-krisen-eine-alte-idee-wiederbeleben-100.html",
+          "originalTitle": "Autarkie - Wie globale Krisen eine alte Idee wiederbeleben"
+        },
+        {
+          "title": "자유를 대신 살아주는 사람들",
+          "summary": "누군가가 금기를 깨줄 때 우리는 왜 안도감을 느끼는가?",
+          "philosopher": "콘스탄틴 휜 (Constantin Hühn)",
+          "tags": [
+            "대리만족",
+            "자유와 책임",
+            "욕망의 위탁"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/outsourced-emancipation-warum-wir-andere-fuer-uns-frei-sein-lassen-100.html",
+          "originalTitle": "\"Outsourced Emancipation\": Warum wir andere für uns frei sein lassen"
+        },
+        {
+          "title": "관계도 특권이 되는 시대",
+          "summary": "건강한 관계가 몸과 마음을 지킨다는데, 그 관계조차 불평등하게 분배된다",
+          "philosopher": "피에르 다르도 (Pierre Dardot)",
+          "tags": [
+            "관계의 불평등",
+            "사회적 고립",
+            "신자유주의"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/scienze/privilegio-relazionale/",
+          "originalTitle": "Privilegio relazionale"
+        },
+        {
+          "title": "중국 Z세대의 '포스트 취약성'",
+          "summary": "상처받지 않겠다고 결심한 세대, 그 단단함 뒤에 무엇이 숨어 있는가?",
+          "philosopher": "에르네스토 데 마르티노 (Ernesto de Martino)",
+          "tags": [
+            "취약성",
+            "감정 차단",
+            "세대 문화"
+          ],
+          "sourceUrl": "https://not.neroeditions.com/la-post-vulnerabilita-della-gen-z-cinese/",
+          "originalTitle": "La post-vulnerabilità della Gen Z cinese"
+        },
+        {
+          "title": "AI는 왜 신이 되려 하는가",
+          "summary": "인공지능에 붙여진 이름 하나가 어떻게 권력과 지식의 신학을 만들어내는가",
+          "philosopher": "질베르 시몽동 (Gilbert Simondon)",
+          "tags": [
+            "인공지능",
+            "기술신화",
+            "명명의 권력"
+          ],
+          "sourceUrl": "https://www.iltascabile.com/societa/deus-ex-machina/",
+          "originalTitle": "Deus ex machina"
+        },
+        {
+          "title": "출산의 경계에 선 목격자",
+          "summary": "의사도 산모도 아닌 둘라, 그 역할이 드러내는 신체 자율성의 철학",
+          "philosopher": "아이리스 마리온 영 (Iris Marion Young)",
+          "tags": [
+            "신체 자율성",
+            "출산",
+            "돌봄의 정치학"
+          ],
+          "sourceUrl": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+          "originalTitle": "Doulas at the threshold"
+        },
+        {
+          "title": "그라인드를 멈출 때 비로소 성장한다",
+          "summary": "더 열심히 하라는 압박 속에서, 놀이가 오히려 더 나은 결과를 만든다는 역설",
+          "philosopher": "다니엘 핑크 (Daniel Pink)",
+          "tags": [
+            "그라인드",
+            "놀이",
+            "내재적 동기"
+          ],
+          "sourceUrl": "https://psyche.co/videos/to-achieve-a-major-goal-ditch-the-grindset-and-learn-how-to-play",
+          "originalTitle": "Grinding is making you worse"
+        },
+        {
+          "title": "숲은 무엇을 느끼는가",
+          "summary": "식물에게도 의식이 있다는 질문이 과학의 금기에서 진지한 연구로 바뀌고 있다",
+          "philosopher": "모니카 가글리아노 (Monica Gagliano)",
+          "tags": [
+            "식물 의식",
+            "생명의 경계",
+            "자연 윤리"
+          ],
+          "sourceUrl": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+          "originalTitle": "Do forests feel?"
+        },
+        {
+          "title": "경계에 사는 사람들이 세상을 바꾼다",
+          "summary": "노벨상 수상자의 대다수가 공유한 한 가지 습관, 그것은 두 세계 사이에 머무는 능력이었다.",
+          "philosopher": "이언 맥길크리스트 (Iain McGilchrist)",
+          "tags": [
+            "경계",
+            "전문화",
+            "창의성"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=AGb0tziZUKY",
+          "originalTitle": "The Edge Effect - Why the Most Interesting People Live Between Two Worlds"
+        },
+        {
+          "title": "스프레차투라: 힘을 숨기는 기술",
+          "summary": "16세기 이탈리아가 발명한 개념 하나가, 왜 노력을 감추는 것이 가장 세련된 능력인지를 묻는다.",
+          "philosopher": "발다사레 카스틸리오네 (Baldassare Castiglione)",
+          "tags": [
+            "스프레차투라",
+            "숙련",
+            "자연스러움"
+          ],
+          "sourceUrl": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+          "originalTitle": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder"
+        },
+        {
+          "title": "중년 여성에게 AI를 가르친다는 것",
+          "summary": "돌봄과 노동 사이에서 기술을 배우는 여성들이 드러내는 디지털 불평등의 민낯",
+          "philosopher": "마르타 누스바움 (Martha Nussbaum)",
+          "tags": [
+            "디지털 불평등",
+            "돌봄 노동",
+            "역량 접근법"
+          ],
+          "sourceUrl": "https://wired.jp/article/aged-intelligence-society-interview/",
+          "originalTitle": "40歳以上の女性にこそAIを。米国で広がる実践的な学びの場"
+        },
+        {
+          "title": "밀스는 무엇을 담고 있는가",
+          "summary": "남인도의 한 접시 위에서, 음식은 어떻게 하나의 세계가 되는가?",
+          "philosopher": "폴 프리드먼 (Paul Freedman)",
+          "tags": [
+            "음식철학",
+            "문화적 기억",
+            "공동체"
+          ],
+          "sourceUrl": "https://kangaeruhito.jp/article/764493",
+          "originalTitle": "16. ミールスとはそもそもいかなる存在なのか"
+        },
+        {
+          "title": "루꼴라의 야성이 말하는 것",
+          "summary": "겨울 밭에 납작 엎드린 풀 한 포기가 묻는다—야생성이란 무엇인가?",
+          "philosopher": "마이클 폴란 (Michael Pollan)",
+          "tags": [
+            "야성",
+            "길들임",
+            "감각"
+          ],
+          "sourceUrl": "https://kangaeruhito.jp/article/764588",
+          "originalTitle": "第６回　ルッコラの野性"
         }
       ]
     }
