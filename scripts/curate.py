@@ -72,19 +72,31 @@ MAX_PER_DAY = 3    # 한 요일에 허용하는 최대 편수 = PER_DAY.
 # 주차 정보
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-def get_week_info():
-    """토요일 실행 기준: 다음 주 월~토 날짜 반환"""
-    now = datetime.now(timezone.utc)
-    days_to_next_monday = (7 - now.weekday()) % 7
-    if days_to_next_monday == 0:
-        days_to_next_monday = 7
-    next_monday = (now + timedelta(days=days_to_next_monday)).date()
-    next_saturday = next_monday + timedelta(days=5)
-    year, week, _ = next_monday.isocalendar()
-    if next_monday.month != next_saturday.month:
-        label = f"{year}년 {next_monday.month}월 {next_monday.day}일 — {next_saturday.month}월 {next_saturday.day}일"
+def get_week_info(now: datetime = None):
+    """목표 주차의 (주차 ID, 월~토 날짜 라벨) 반환.
+
+    발행 주기는 '금요일 밤(UTC)에 다음 주 월~토 18편을 만들어 토요일 아침 KST에 공개'다.
+    → **금·토·일** 실행은 '다음 월요일'이 속한 주(= 아직 공개 안 된 다음 호).
+    → **월~목** 실행은 '이번 주'(= 지금 사이트에 걸려 있어야 하는 호).
+
+    월~목을 '다음 주'로 보면 안 된다(2026-12-14 사고). GitHub 예약은 몇 시간~반나절씩
+    밀리는데, 일요일 17:11 UTC 예약이 월요일 05:18 UTC에 뒤늦게 실행되자 '다음 월요일'
+    계산이 한 주 건너뛰어 **다음 호(W52)를 월요일에 미리 발행**해 버렸다. 그 결과
+    ① 독자가 읽던 이번 주(W51) 글이 월요일 낮에 사라지고
+    ② 정작 금·토 예약은 'W52 이미 18편'이라 멱등 건너뛰기 → **토요일 아침에 갱신 없음**.
+    월~목 실행이 '이번 주'를 가리키면 늦게 도착한 예약은 이미 채워진 주차를 보고 조용히
+    건너뛰고, 혹시 이번 주가 비어 있으면 그 주를 메우는 복구 동작이 된다.
+    """
+    now = now or datetime.now(timezone.utc)
+    # 금(4)·토(5)·일(6) → 다가오는 월요일 / 월(0)~목(3) → 이번 주 월요일
+    days_to_monday = (7 - now.weekday()) if now.weekday() >= 4 else -now.weekday()
+    monday = (now + timedelta(days=days_to_monday)).date()
+    saturday = monday + timedelta(days=5)
+    year, week, _ = monday.isocalendar()
+    if monday.month != saturday.month:
+        label = f"{year}년 {monday.month}월 {monday.day}일 — {saturday.month}월 {saturday.day}일"
     else:
-        label = f"{year}년 {next_monday.month}월 {next_monday.day}일 — {next_saturday.day}일"
+        label = f"{year}년 {monday.month}월 {monday.day}일 — {saturday.day}일"
     return f"{year}-W{week:02d}", label
 
 

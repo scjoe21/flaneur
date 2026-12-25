@@ -42,8 +42,12 @@ jobs:
       - name: 저장소 체크아웃
         uses: actions/checkout@v4
 
-      # curate.py의 get_week_info()/멱등성 판정과 같은 규칙으로 목표 주차를 계산한다.
-      # (언제 돌든 "다음 월요일"이 속한 ISO 주차, 목표 편수 18)
+      # curate.py의 get_week_info()/멱등성 판정과 **같은 규칙**으로 목표 주차를 계산한다.
+      # 금·토·일 실행 → 다음 월요일이 속한 주(아직 공개 안 된 다음 호)
+      # 월~목 실행    → 이번 주(지금 사이트에 걸려 있어야 하는 호)
+      # 월~목을 '다음 주'로 보면 안 된다: 일요일 17:41 UTC 예약이 월요일 새벽에 뒤늦게
+      # 실행되는 일이 있는데(2026-12-14: 05:18 UTC), 그때 다음 호를 미리 트리거해 버리면
+      # 이번 주 글이 월요일에 교체되고 정작 토요일 발행은 멱등 건너뛰기로 조용히 사라진다.
       - name: 목표 주차 대비 발행 상태 확인
         id: status
         run: |
@@ -54,9 +58,9 @@ jobs:
           WEEKLY_TARGET = 18
 
           now = datetime.now(timezone.utc)
-          days_to_next_monday = (7 - now.weekday()) % 7 or 7
-          next_monday = (now + timedelta(days=days_to_next_monday)).date()
-          year, week, _ = next_monday.isocalendar()
+          days_to_monday = (7 - now.weekday()) if now.weekday() >= 4 else -now.weekday()
+          monday = (now + timedelta(days=days_to_monday)).date()
+          year, week, _ = monday.isocalendar()
           target = f"{year}-W{week:02d}"
 
           try:
