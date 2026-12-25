@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-25T18:42:06.264505+00:00",
+  "lastRun": "2026-12-25T19:28:54.829034+00:00",
   "ok": [
     "monsieur-phi",
     "le-precepteur",
@@ -19,6 +19,7 @@
     "rai-radio3-filosofia",
     "il-tascabile",
     "doppiozero",
+    "leparoleelecose",
     "not-neroeditions",
     "philosophy-now",
     "overthink",
@@ -55,9 +56,8 @@
     "wired-jp"
   ],
   "fail": [
-    "philosophie-magazine",
-    "leparoleelecose"
+    "philosophie-magazine"
   ],
   "total": 54,
-  "fetched": 52
+  "fetched": 53
 }

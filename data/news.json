@@ -2,7 +2,7 @@
   "week": "2026-W53",
   "weekLabel": "2026년 12월 28일 — 1월 2일",
   "theme": "",
-  "curatedAt": "2026-12-25T19:13:35.294023+00:00",
+  "curatedAt": "2026-12-25T19:31:02.402330+00:00",
   "items": [
     {
       "day": "monday",
@@ -297,6 +297,27 @@
       ],
       "originalTitle": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
       "id": "fri-02"
+    },
+    {
+      "day": "friday",
+      "dayLabel": "금요일",
+      "country": "usa",
+      "countryLabel": "미국",
+      "source": "Big Think",
+      "sourceUrl": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach/",
+      "channelUrl": "https://bigthink.com",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/intellectual-humility.jpg?quality=85&w=640",
+      "title": "모른다고 말하는 법을 가르쳐야 한다",
+      "summary": "확실한 답을 요구하는 교실에서, 우리는 지적 겸손의 근육을 잃어가고 있다",
+      "philosopher": "조너선 베런 (Jonathan Baron)",
+      "detail": "[현상/질문] 수업 시간에 선생님이 질문을 던진다. 아이들은 재빨리 손을 든다. 정답을 아는 아이도 있지만, 모르면서도 손을 드는 아이도 있다. 반대로, 조금이라도 확신이 없으면 아예 침묵을 택하는 아이도 있다. 교실 밖에서는 어떤가. 토론 프로그램에서 패널이 '글쎄요, 잘 모르겠습니다'라고 말하는 순간 시청자들은 채널을 돌린다. 소셜미디어에서는 단호하고 확신에 찬 목소리가 알고리즘의 선택을 받는다. 정치인이 '제가 틀릴 수도 있습니다'라고 말하면 지지율이 떨어진다. 우리는 언제부터 '모른다'는 말을 무능의 고백으로 받아들이게 되었을까. 그리고 그 대가로 우리는 무엇을 잃고 있는가.\n\n[철학적 해석] 심리학자 조너선 베런은 '능동적 열린 사고(actively open-minded thinking)'라는 개념을 통해 이 문제를 오랫동안 탐구해 왔다. 그에 따르면, 좋은 사고란 단순히 많이 아는 것이 아니라 자신의 믿음을 반증할 증거를 기꺼이 찾으려는 태도, 즉 지적 겸손의 실천에 있다. 베런은 사람들이 흔히 '마이사이드 편향(myside bias)'에 빠진다는 것을 발견했다. 자신의 의견을 지지하는 증거는 적극적으로 수집하면서 반대 증거는 무의식적으로 외면하는 것이다. 문제는 이 편향이 지식의 부족이 아니라 사고 방식 자체에서 비롯된다는 점이다. 지적 겸손은 타고나는 덕목이 아니라 연습해야 하는 기술이다. 아이들이 교실에서 '저는 잘 모르겠는데, 왜 그럴까요?'라고 말하는 훈련을 받지 못하면, 성인이 되어서도 불확실성을 견디는 힘을 갖추지 못한다. AI와 소셜미디어가 우리의 기존 견해를 강화하는 방향으로 설계된 시대에, 스스로 '내가 틀렸을 수도 있다'고 묻는 습관은 그 어느 때보다 절실한 시민적 역량이 된다.\n\n[그 나라 맥락] Aux États-Unis, les écoles demandent souvent aux élèves de donner des réponses rapides et correctes. Les professeurs récompensent la confiance, pas le doute. Mais des chercheurs comme Jonathan Baron montrent que cette habitude crée un problème. Les élèves apprennent à cacher leur incertitude. Ils ont peur de dire «je ne sais pas». Dans les débats politiques américains, les candidats qui hésitent semblent faibles. Pourtant, penser avec humilité intellectuelle est une compétence très importante aujourd'hui.",
+      "tags": [
+        "지적 겸손",
+        "교육",
+        "불확실성"
+      ],
+      "originalTitle": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
+      "id": "fri-03"
     },
     {
       "day": "saturday",
