@@ -1,7 +1,7 @@
 {
   "sourceId": "gert-scobel",
   "sourceName": "Gert Scobel",
-  "fetchedAt": "2026-12-25T20:50:21.105015+00:00",
+  "fetchedAt": "2026-12-26T20:11:43.963056+00:00",
   "items": [
     {
       "title": "Die Kleinfamilien-Falle: Verlangen wir zu viel von Familie? | NANO Talk",
@@ -81,6 +81,22 @@
         "flaneur": 0,
         "novelty": 10,
         "total": 35
+      }
+    },
+    {
+      "title": "So wächst echtes Fleisch im Bioreaktor | NANO",
+      "url": "https://www.youtube.com/watch?v=CZE-ErTQV5o",
+      "description": "Ein saftiges Steak, Lachs oder Milchprodukte – aber ohne Massentierhaltung und ohne dafür Tiere zu schlachten: Wie realistisch ist das wirklich?  \n\n#NANO #fleisch #laborfleisch #tierschutz #tierwohl #vegan \n \nIn Kalifornien und Finnland arbeiten Start-ups und Forschende an radikalen Alternativen für unsere Ernährung: von Laborfleisch aus dem Bioreaktor über Proteine aus Bakterien bis hin zu Rindern, deren Erbgut mit der Genschere CRISPR verändert wurde. \n\nDoch wie weit ist die Technik tatsächlic",
+      "date": "2026-12-26",
+      "thumbnail": "https://i4.ytimg.com/vi/CZE-ErTQV5o/hqdefault.jpg",
+      "videoId": "CZE-ErTQV5o",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 30
       }
     },
     {
@@ -164,6 +180,22 @@
       }
     },
     {
+      "title": "Was unser Fleischkonsum wirklich kostet #Fleischkonsum #Tierhaltung #Klimawandel #NANO #3sat",
+      "url": "https://www.youtube.com/shorts/mWMPPbfLHIo",
+      "description": "Der Preis an der Kasse zeigt nicht, was Fleisch mit unserem Klima macht. Die Tierhaltung verursacht Treibhausgase und braucht dafür riesige Flächen für Weiden und den Anbau von Futtermitteln. Welche Folgen hat unser Fleischkonsum für Klima und Umwelt?",
+      "date": "2026-12-26",
+      "thumbnail": "https://i2.ytimg.com/vi/mWMPPbfLHIo/hqdefault.jpg",
+      "videoId": "mWMPPbfLHIo",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 25
+      }
+    },
+    {
       "title": "Wenn Impfgegner plötzlich Gesundheitspolitik machen #Masern #USA #Impfen #NANO #3sat",
       "url": "https://www.youtube.com/shorts/-0dHsgzCnZc",
       "description": "Die USA haben ihren Status als masernfreies Land verloren und ein berüchtigter Impfgegner steht jetzt an der Spitze des Gesundheitsministeriums. Weil Infektionsketten nicht mehr nachverfolgt werden können, breitet sich das Virus in ungeimpften Communitys wieder unkontrolliert aus. Wie Politik und Wissenschaftsfeindlichkeit die Lage zuspitzen, zeigen wir euch im neuen NANO-Beitrag 👉 https://youtu.be/6c2YYsLYWH4",
@@ -209,38 +241,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 20
-      }
-    },
-    {
-      "title": "Würdet ihr merken, wenn ein Song KI-generiert ist? #KIMusik #KI #Musikindustrie #NANO #3sat",
-      "url": "https://www.youtube.com/shorts/Pmf5OFg9blM",
-      "description": "Ein großer Auftritt, der kompletter Schwindel ist: KI schreibt längst Songs, die es auf Spotify und TikTok bis ganz nach oben schaffen. Wir haben das Experiment gewagt und geschaut, ob echte Musik überhaupt noch erkennbar ist. Wie das Experiment ausgeht und wie KI die Musikbranche umkrempelt, seht ihr im ganzen Video 👉 https://youtu.be/cyTjr8KDyrE",
-      "date": "2026-12-10",
-      "thumbnail": "https://i1.ytimg.com/vi/Pmf5OFg9blM/hqdefault.jpg",
-      "videoId": "Pmf5OFg9blM",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Gefahr für die Musikkultur? Was hinter den neuen KI-Hits steckt I NANO",
-      "url": "https://www.youtube.com/watch?v=cyTjr8KDyrE",
-      "description": "Kann Künstliche Intelligenz menschengemachte Musik ersetzen? Ein Selbstversuch auf einem Festival zeigt, wie leicht sich unser Gehör täuschen lässt und wann die Begeisterung kippt.\n\n#KIMusik #KünstlicheIntelligenz #Musikindustrie #KIArtists \n\nKI verändert die Musikindustrie rasant: Von viralen KI-Artists wie Sienna Rose bis hin zu neuen Produktionstools. Unser Reporter Eric macht den Praxistest: Er tritt mit drei vollständig von KI generierten Songs auf einer kleinen Festivalbühne auf. Unterstüt",
-      "date": "2026-12-10",
-      "thumbnail": "https://i4.ytimg.com/vi/cyTjr8KDyrE/hqdefault.jpg",
-      "videoId": "cyTjr8KDyrE",
-      "priority": 19,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 19
       }
     }
   ]

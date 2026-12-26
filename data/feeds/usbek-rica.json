@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-25T20:50:19.596435+00:00",
+  "fetchedAt": "2026-12-26T20:11:42.632851+00:00",
   "items": [
     {
       "title": "El Niño peut-il vraiment nous préparer à un monde qui se réchauffe ?",
@@ -30,22 +30,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Décarboner sans désindustrialiser : un éloge du pragmatisme",
-      "url": "https://usbeketrica.com/fr/article/decarboner-sans-desindustrialiser-un-eloge-du-pragmatisme",
-      "description": "Dans un contexte de fortes tensions géopolitiques, comment conjuguer décarbonation, souveraineté énergétique et compétitivité industrielle ? Le 17 novembre dernier, les premières « Rencontres des gaz pour la décarbonation industrielle », organisées par Aromates en partenariat avec France Industrie et NaTran, ont réuni industriels, énergéticiens, chercheurs et décideurs publics pour dessiner les contours d’un mix énergétique robuste, compétitif et décarboné.",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
@@ -193,6 +177,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "Notre top 10 des films qui ont exploré le futur en 2026",
+      "url": "https://usbeketrica.com/fr/article/notre-top-10-des-films-qui-ont-explore-le-futur-en-2026",
+      "description": "De la conclusion de la trilogie Dune à la comédie queer Jim Queen en passant par l’épopée végétale insolite Planètes, retour sur les dix films (plus ou moins) tournés vers le futur qui ont marqué la rédaction d’Usbek & Rica en 2026. Sans ordre hiérarchique particulier.",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

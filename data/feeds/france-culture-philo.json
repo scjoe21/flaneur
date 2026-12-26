@@ -1,7 +1,7 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-25T20:50:15.885047+00:00",
+  "fetchedAt": "2026-12-26T20:11:41.521355+00:00",
   "items": [
     {
       "title": "Réinventer l'amitié : L’amitié pour révolutionner la politique !",
@@ -100,9 +100,9 @@
       }
     },
     {
-      "title": "Comment gouverner dans les tempêtes ?",
+      "title": "Le gouvernement des humains 3/3 : Comment gouverner dans les tempêtes ?",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-gouverner-dans-les-tempetes-4070722",
-      "description": "durée : 00:04:00  - Le Pourquoi du comment : philo - par : Frédéric Worms - Nous sommes dans des vaisseaux démocratiques qui doivent décider ensemble des règles à observer pour leur direction, pour leur gouvernement, même dans les tempêtes \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "description": "durée : 00:04:00  - Le Pourquoi du comment : philo - par : Frédéric Worms - Nous sommes dans des vaisseaux démocratiques qui doivent décider ensemble des règles à observer pour leur gouvernement même dans les tempêtes \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
@@ -180,19 +180,19 @@
       }
     },
     {
-      "title": "Réinventer l'amitié : L’amitié queer : choisir sa famille",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/l-amitie-queer-choisir-sa-famille-7286017",
-      "description": "durée : 00:32:48  - Avec philosophie - par : Géraldine Mosna-Savoye - Peut-être à cause du rejet, familial ou sociétal, les amitiés queer, par la qualité de leurs liens, sont-elles des championnes toutes catégories ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Hélène Giannecchini Écrivaine, commissaire d’exposition et théoricienne de l’art, spécialiste des rapports entre texte et photographie \n",
-      "date": "Wed, 16 Dec 2026",
+      "title": "Platon au pouvoir : réinventons la république !",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:59:42  - Les Philosophes au pouvoir - par : Laurence Devillairs - Une plongée dans la pensée de Platon pour poser une question toujours brûlante : à quoi reconnaît-on un pouvoir juste, et que pourrait nous apprendre la philosophie pour imaginer l'avenir de la République ?  - équipe : Thierry Beauchamp, Souad Boukhorssa \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Sat, 26 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
+        "daily": 0,
+        "phil": 15,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
       }
     },
     {

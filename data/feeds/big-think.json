@@ -1,24 +1,8 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-25T20:50:44.435777+00:00",
+  "fetchedAt": "2026-12-26T20:11:59.905017+00:00",
   "items": [
-    {
-      "title": "America has spent generations teaching children to know the answers. New research asks if it’s time to teach them how to not know.",
-      "url": "https://bigthink.com/the-well/the-classroom-skill-were-forgetting-to-teach/",
-      "description": "Most of us would probably agree that intellectual humility is a good thing. Yet in public life, we tend to reward people who sound certain. When was the last time a politician earned praise for saying, “I might be wrong”? As social media and AI threaten to widen our divides, how can we make it more natural to consider someone else’s perspective and admit when it gives us reason to rethink our own? \n Tenelle Porter, PhD, an assistant professor of psychology at Rowan University, says the solution ",
-      "date": "Mon, 21 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/intellectual-humility.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 50,
-      "scoreDetail": {
-        "daily": 35,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 50
-      }
-    },
     {
       "title": "The paradox of choice ruining modern romance",
       "url": "https://bigthink.com/series/full-interview/modern-dating-emba/",
@@ -49,6 +33,22 @@
         "flaneur": 12,
         "novelty": 0,
         "total": 27
+      }
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
+      "description": "The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June,  it reported  receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It may be some consolation that these tunes attract only 1–3% of streams (and no royalties). But the raw numbers don’t fully capture the more insidious cultural effects. \n To explain why, consider that AI is not exactly an alien invasion. An in",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/ai-sound-same_compressed.jpg?quality=85&w=640",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {

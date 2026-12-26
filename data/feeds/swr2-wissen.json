@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-25T20:50:53.642212+00:00",
+  "fetchedAt": "2026-12-26T20:12:06.357690+00:00",
   "items": [
     {
       "title": "Ein erfülltes Leben – Wie wir Sinn finden",
@@ -84,6 +84,22 @@
       }
     },
     {
+      "title": "Intelligenz, Intuition, Rechenleistung? – Was zum Verstehen nötig ist",
+      "url": "https://www.swr.de/swrkultur/wissen/intelligenz-intuition-rechenleistung-was-zum-verstehen-noetig-ist-100.html",
+      "description": "KI löst Matheprobleme, die jahrhundertelang ungelöst blieben. In Chemie und Physik findet KI inzwischen Lösungen, die kein Mensch wirklich versteht. Doch was heißt \"verstehen\"?",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 20
+      }
+    },
+    {
       "title": "Verfassungskrise in Polen – Wie der Streit um die Justiz das Land lähmt",
       "url": "https://www.swr.de/swrkultur/wissen/verfassungskrise-in-polen-wie-der-streit-um-die-justiz-das-land-laehmt-100.html",
       "description": "Ende Oktober 2026 kam es in Warschau vor dem Verfassungsgericht zu Protesten und Tumulten. Die politischen Parteien sind über Gericht und Richter tief zerstritten und eine Lösung nicht in Sicht.",
@@ -120,22 +136,6 @@
       "url": "https://www.swr.de/swrkultur/wissen/style-status-selbstbild-wie-kleidung-unsere-identitaet-praegt-100.html",
       "description": "In Kostüm oder Anzug kompetent, in der Lederjacke rebellisch? Unser Kleidungsstil sendet Botschaften, die wir beeinflussen können.",
       "date": "Wed, 9 Dec 2026 ",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Wie Zugvögel ihre Routen anpassen – Langzeitstudien in der Ostsee",
-      "url": "https://www.swr.de/swrkultur/wissen/wie-zugvoegel-ihre-routen-anpassen-langzeitstudien-in-der-ostsee-100.html",
-      "description": "Über eine Milliarde Zugvögel queren jedes Jahr die Ostsee. Mit dem Klimawandel ändern sie ihre Zugzeiten und Routen. Das wird auf der Greifswalder Oie erforscht.",
-      "date": "Tue, 8 Dec 2026 ",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,

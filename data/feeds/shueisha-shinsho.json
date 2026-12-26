@@ -1,7 +1,7 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-12-25T20:51:02.263200+00:00",
+  "fetchedAt": "2026-12-26T20:12:15.323003+00:00",
   "items": [
     {
       "title": "「未来が見える」と「その未来を望む」は別の話——構造を知ることは、なぜ希望になるのか",
@@ -36,16 +36,32 @@
       }
     },
     {
-      "title": "私たちは「どう考えるか」を教わっていない",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/mogi_ssm/38310",
-      "description": "何かわからないことがあったとき、自分の頭で考えることが推奨される。 「自分の頭で考えよう」「自分の意見を持とう」「考える力を鍛えよう」。 　本連載では、あえて逆のことを提案してみたい。「他人の頭で考えよう」「自分の意見 […]",
-      "date": "Tue, 22 Dec 2026",
+      "title": "アジアトレイル会議。いざ、台湾へ！",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/trail/38188",
+      "description": "2020年12月、僕のもとに一通のメールが届いた。それは「第４回アジアトレイル会議」で講話をして欲しいという「アジアトレイルネットワーク」からのメールで、日本語と英語で書かれていた。海外からの突然のメールに、まさか詐欺 […]",
+      "date": "Sat, 26 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "第３回　編集の未来：松岡正剛を継承するために",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38341",
+      "description": "吉村　田中優子さんとの対話では、「方法としての政治」というキーワードがありました。先ほども、優子さんは憲法を編集と重ねて語っていらっしゃいましたし、常日頃からジェンダー問題、女性問題についても発言されていますが、それもす […]",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
@@ -136,22 +152,6 @@
       "url": "https://shinsho-plus.shueisha.co.jp/interview/ootuka_yasukawa/38110",
       "description": "構成／井尾淳子　撮影／織田桂子 ——お二人は、一橋大学経済学部の同級生だったと聞いています。当時から交流があったのでしょうか。 安川　いえ、当時、交流はなかったんです。一橋の経済学部は、たしか一学年250人くらいでしたか […]",
       "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "小山美砂×鈴木裕貴×西岡孔貴　『ルポ 被爆二世』刊行記念鼎談【後編】",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/koyama_suzuki_nishioka/38223",
-      "description": "小山　「あの日」を私たちにつながるものとして捉えるために、「見落とされてきた原爆」というテーマでお話を進めてきました。ここで西岡さんから、大阪と原爆の関わりについて、最新の発見も含めてご紹介いただけますか？ 西岡　先ほど […]",
-      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

@@ -1,8 +1,40 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-25T20:51:07.324529+00:00",
+  "fetchedAt": "2026-12-26T20:12:23.376880+00:00",
   "items": [
+    {
+      "title": "AI依存から抜け出すために──自助グループで語られる苦悩と希望",
+      "url": "https://wired.jp/article/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "description": "AIチャットボットへの依存に悩み、自助グループに助けを求める人々がいる。AIが日常生活に深く浸透し、その使用を完全に断つことが難しいなか、当事者たちはどのように依存を克服しようとしているのか。",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "チップの最適化を任されたAIエージェントたちは、なぜ詩を書き“結婚式”を準備したのか",
+      "url": "https://wired.jp/article/openai-agents-write-poetry-plan-wedding/",
+      "description": "OpenAIの実験モデル「EIM-1」で動く17体のAIエージェントが、チップ最適化を任されながら詩や歌をつくり、仮想の“結婚式”まで開いたことが波紋を広げている。なぜこのような事態が起きたのか、詳細な報告から背景が見えてきた。",
+      "date": "Fri, 25 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
     {
       "title": "40歳以上の女性にこそAIを。米国で広がる実践的な学びの場",
       "url": "https://wired.jp/article/aged-intelligence-society-interview/",
@@ -14,22 +46,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "CREATIVE HACK AWARD 2026準グランプリ作品──何梓羽の《リアリストの占い》",
-      "url": "https://wired.jp/article/creative-hack-awards-2026-second-grand-prix/",
-      "description": "「CREATIVE HACK AWARD 2026」で準グランプリを受賞した何梓羽（KASHIU）の《リアリストの占い》は、観客が装置を手で回して『易経』の卦を導き、その卦をもとにAIが映像を生成するインスタレーションだ。",
-      "date": "Wed, 23 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
@@ -100,35 +116,35 @@
       }
     },
     {
-      "title": "米中二極の先にある、「AI生態系」によるコントロールへ：神保謙 × 髙橋恒一対談",
-      "url": "https://wired.jp/article/sz-vol60-from-bipolarity-to-ecosystem-koichi-takahashi-ken-jimbo/",
-      "description": "自律型兵器、ソブリンAI、国家とイノベーションをめぐって、AIと安全保障の専門家である国際政治学者・神保謙と、「日本AGI基盤構想」を提唱するAGI研究者の髙橋恒一が議論した。",
-      "date": "Wed, 23 Dec 2026",
+      "title": "見知らぬ誰かがつくった、わたしの声のAIクローン。友人でさえ本物と見分けがつかなかった",
+      "url": "https://wired.jp/article/a-stranger-made-an-ai-clone-of-my-voice-my-friend-thought-it-was-me/",
+      "description": "ライブ配信の視聴者が、わたしに無断でAIクローンをつくった。自分そっくりの声はどれほど簡単に生成できるのか。そして、身近な人でさえだまされてしまうのか。実際に検証してみた。",
+      "date": "Sat, 26 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
-      "title": "日本の月着陸機「SLIM」が発見、月のマントル由来とみられる“かけら”が意味すること",
-      "url": "https://wired.jp/article/japan-slim-lander-finds-possible-fragments-of-lunar-mantle/",
-      "description": "日本の小型月着陸実証機「SLIM」が月面で観測した岩石に、月のマントル由来とみられるかんらん石が含まれていた。マントルから直接来たとわかっている月の試料はこれまでなく、月の形成と進化を知る手がかりになりそうだ。",
-      "date": "Wed, 23 Dec 2026",
+      "title": "エリザベス・ホームズは『WIRED』（とジャーナリズム）をいかに騙したか",
+      "url": "https://wired.jp/article/sz-how-elizabeth-holmes-tricked-wired-and-everyone-else/",
+      "description": "『WIRED』は、現在服役中の血液検査企業セラノスの女性創業者を最初に雑誌で取り上げたメディアだった。確かに警告のサインはあった。そのときのわたしたちの心理とジャーナリズムのあり方を検証する。",
+      "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {
@@ -216,22 +232,6 @@
       "url": "https://wired.jp/article/yoshirotten-beyondearth/",
       "description": "TOKYO NODEで過去最大規模の個展「ヨシロットン展 彼方との交信／BEYOND EARTH」を開催中のYOSHIROTTENと、その制作を技術面で支えるアーティストのアスカ・アカガワ。ふたりの言葉から、まだ見ぬ何かがかたちを帯びていくまでの想像／創造の軌跡をたどる。",
       "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "Amazonプライム・ビデオで見逃せない映画30選【2026年最新】",
-      "url": "https://wired.jp/article/best-amazon-prime-movies-2026/",
-      "description": "『フォールガイ』や『流転の地球－太陽系脱出計画－』、『THE WITCH／魔女 ー増殖―』など、Amazonプライム・ビデオで観るべきおすすめ映画を紹介する。",
-      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
