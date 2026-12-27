@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2026-12-26T20:11:59.905017+00:00",
+  "fetchedAt": "2026-12-27T21:25:45.362717+00:00",
   "items": [
     {
       "title": "The paradox of choice ruining modern romance",
@@ -20,6 +20,22 @@
       }
     },
     {
+      "title": "How the video essay became the internet’s favorite intellectual pastime",
+      "url": "https://bigthink.com/high-culture/the-video-essay/",
+      "description": "In 2015, the YouTube channel Every Frame a Painting uploaded a video titled “ How to Structure a Video Essay .” According to the channel’s editor, narrator, and co-creator Tony Zhou, the answer was to watch  F for Fake , a 1973 documentary by Orson Welles that broke all the rules and created something mesmerizing in the process. \n If Welles inspired Zhou, Zhou inspired other video essayists — lots of them. What was once a niche format has since become one of the most common and popular types of ",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/video-essay-new-compressed.gif?w=640",
+      "videoId": "",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 35,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 35
+      }
+    },
+    {
       "title": "Quantum computers: useless until quantum advantage arrives",
       "url": "https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/",
       "description": "In our everyday experience, the world is 100% measurable, deterministic, and independent of the observer. The glass is either on the table in an unbroken state, or it’s on the floor in a shattered state, regardless of when or even whether you measure or observe it. The three marbles in your bag are definitively colored red, green, and blue, and no matter how you shake that bag or for how long, the red marble remains red, the green marble remains green, and the blue marble remains blue. And if yo",
@@ -33,6 +49,22 @@
         "flaneur": 12,
         "novelty": 0,
         "total": 27
+      }
+    },
+    {
+      "title": "A 2027 Epicurean resolution: 3 questions to ask yourself every morning",
+      "url": "https://bigthink.com/mini-philosophy/a-2027-epicurean-resolution-3-questions-to-ask-yourself-every-morning/",
+      "description": "I am a virtue-magpie. \n If I meet someone who embodies a certain virtue, I will take note, try to compliment it, and then work hard at copying everything about it. If you’re honest, I’ll take it to my nest. If you’re witty, I’ll mimic what you say. If you’re resilient, I’ll think about you when I find myself in a fix. Here are two examples from my life. \n My father- and mother-in-law: Constancy \n When you’re younger, you often favor the loud, laughy types. A good night out, a ten-drink binge, st",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/TSE-6_lead.png?quality=80&w=640",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
       }
     },
     {
@@ -64,22 +96,6 @@
         "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Does it matter if Jesus actually existed?",
-      "url": "https://bigthink.com/mini-philosophy/does-it-matter-if-jesus-actually-existed/",
-      "description": "One of the most common topics in debates about Christianity is the historical accuracy of the Bible. \n “Aha! Look, there’s no evidence of a global flood.” \n “There’s no way Jericho could have been under siege anywhere around this time!” \n For Christians, the most important question, of course, is about Jesus. Did the man exist? Likely. Did he do a lot of the stuff in the Gospels? Likely, with some poetic license. Did he say all those things? Possibly, but everyone needs a good editor. Did he per",
-      "date": "Tue, 22 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/jesus-exist.gif?w=640",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 10,
         "total": 20
       }
     },
@@ -129,22 +145,6 @@
         "flaneur": 4,
         "novelty": 5,
         "total": 9
-      }
-    },
-    {
-      "title": "Will the most pristine galaxy finally lead us to the first stars?",
-      "url": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
-      "description": "Out there, deep in the cosmic past, neutral atoms were created for the first time. Back before any stars had formed, the only nuclear interactions that took place occurred during the first few minutes after the Big Bang. That led to a Universe whose atomic contents were composed mostly of hydrogen with a substantial fraction of helium (8% by number of atoms, but 25% by mass), and less than 0.0000001% of everything else combined. That was the “pristine” material that the Universe started off with",
-      "date": "Tue, 22 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/GN-z11.png?quality=80&w=640",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
       }
     },
     {

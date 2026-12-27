@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-26T20:11:42.632851+00:00",
+  "fetchedAt": "2026-12-27T21:25:28.292860+00:00",
   "items": [
     {
       "title": "El Niño peut-il vraiment nous préparer à un monde qui se réchauffe ?",
@@ -78,22 +78,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Les réseaux sociaux bientôt interdits aux adolescents britanniques ?",
-      "url": "https://usbeketrica.com/fr/article/les-reseaux-sociaux-bientot-interdits-aux-adolescents-britanniques",
-      "description": "Le premier ministre britannique Andy Burnham a déposé ce mardi 8 décembre un projet de loi à la Chambre des Communes pour rendre inaccessibles aux adolescents de moins de 16 ans près de 200 sites internet et réseaux sociaux.",
-      "date": "Thu, 10 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -177,6 +161,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 4
+      }
+    },
+    {
+      "title": "« Ce n’est pas le ski mais l’économie du ski qui va disparaître »",
+      "url": "https://usbeketrica.com/fr/article/ce-n-est-pas-le-ski-mais-l-economie-du-ski-qui-va-disparaitre",
+      "description": "Le ski a-t-il encore un avenir au XXIème siècle ? Entretien avec l’écrivain Guillaume Desmurs, qui vient de publier Quand le ski raconte le XXe siècle aux éditions Terre à terres.",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

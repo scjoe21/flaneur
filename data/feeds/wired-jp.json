@@ -1,7 +1,7 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-26T20:12:23.376880+00:00",
+  "fetchedAt": "2026-12-27T21:26:05.455385+00:00",
   "items": [
     {
       "title": "AI依存から抜け出すために──自助グループで語られる苦悩と希望",
@@ -52,6 +52,38 @@
       }
     },
     {
+      "title": "詐欺拠点の実態を命がけで告発。自由を取り戻した男性がいまも犯罪組織と闘い続ける理由",
+      "url": "https://wired.jp/article/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
+      "description": "東南アジアの詐欺拠点に監禁され、命がけでその実態を『WIRED』に告発したモハマド・ムザヒルが、国際的な内部告発者賞を受賞した。母国に戻った後も自身の経験をもとにしたゲームの共同開発など、詐欺撲滅に取り組んでいる。",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線",
+      "url": "https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/",
+      "description": "YouTubeが、すべてAIで生成された楽曲をサブスクリプションの収益分配から外すと発表した。Tidalは完全AI楽曲を受け入れず、削除する方針に12月9日から転じた。両社は人間とAIの境界線をどんな基準で引き、何を守ろうとしているのか。",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "【特集】「ソブリンAI／AI主権」国家とテクノロジーの未来",
       "url": "https://wired.jp/article/featuring-sovereign-ai/",
       "description": "AIが国家の判断と行動を左右するインフラとなったいま、その主権をめぐる各国の競争が本格化している。日本のAI開発を牽引するリーダーたちの戦略から、パランティアが目指すもの、AIとドローンが書き換える戦争の未来、地経学から見た技術覇権まで、国家とテクノロジーの現在地と未来を描く。",
@@ -68,51 +100,19 @@
       }
     },
     {
-      "title": "「ソブリンAI」とは何か？──AIスタックから各国の戦略、日本の安全保障まで",
-      "url": "https://wired.jp/article/vol60-the-anatomy-of-sovereign-ai/",
-      "description": "いま世界各国が関心を寄せる「ソブリンAI」の基礎を押さえながら、日本がAI主権を確保するための道筋を考える。",
-      "date": "Thu, 24 Dec 2026",
+      "title": "邦訳が待ちきれない！ 2026年に世界で刊行された注目の本10+1選｜WIRED BOOK GUIDE",
+      "url": "https://wired.jp/article/best-books-2026-world/",
+      "description": "年間100冊以上の英米の新刊を読むデジタルハリウッド大学教授の橋本大也による年末恒例企画。今年も翻訳が最も待ち望まれる10冊（+1）を『WIRED』読者のためにセレクトしてくれた。文末に晴れて邦訳された過去の紹介本一覧付き。",
+      "date": "Sun, 27 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "数学者たちが20年かけてつくり上げた「サンドイッチ」の正体",
-      "url": "https://wired.jp/article/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-      "description": "数学の難問「サンドイッチ予想」が、20年以上の研究を経て証明された。この成果により、これまで解析が極めて困難だった複雑なネットワークの性質を、より単純なグラフを用いて解き明かす道が開かれた。",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "AIモデルは学習した写真の“コピー”なのか？ Getty対Stability AIの裁判、英控訴院の判断が意味すること",
-      "url": "https://wired.jp/article/getty-stability-ai-appeal-model-weights/",
-      "description": "画像生成AI「Stable Diffusion」をめぐる英国の裁判で、控訴院はGetty Imagesの上訴を全員一致で退けた。写真の複製を含まない重みの輸入や頒布は著作権の二次侵害に当たらないという判断だが、この結果は何を意味するのか。",
-      "date": "Wed, 23 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
+        "total": 0
       }
     },
     {

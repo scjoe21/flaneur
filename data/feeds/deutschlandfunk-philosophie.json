@@ -1,8 +1,24 @@
 {
   "sourceId": "deutschlandfunk-philosophie",
   "sourceName": "Sein und Streit (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-26T20:11:45.479472+00:00",
+  "fetchedAt": "2026-12-27T21:25:30.332642+00:00",
   "items": [
+    {
+      "title": "Plädoyer für Menschlichkeit in amoralischen Zeiten",
+      "url": "https://www.deutschlandfunkkultur.de/aufmerksamkeit-mit-vivian-knopf-100.html",
+      "description": "Was verändert sich im Umgang mit anderen, wenn man Dinge nicht sofort nach eigenen Erwartungen bewertet? Die Philosophin Vivian Knopf betrachtet im Essay \"Aufmerksamkeit\" Wahrnehmung und Ethik aus der Perspektive von Denkerinnen wie Iris Murdoch. Newmark, Catherine www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 35
+      }
+    },
     {
       "title": "Der Anti-Life-Hack: Warum Philosophie mehr ist als Ratgeberliteratur",
       "url": "https://www.deutschlandfunkkultur.de/der-anti-life-hack-warum-philosophie-mehr-ist-als-ratgeberliteratur-102.html",
@@ -17,22 +33,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 30
-      }
-    },
-    {
-      "title": "Wo endet die Freiheit der Kunst?",
-      "url": "https://www.deutschlandfunkkultur.de/wo-endet-die-freiheit-der-kunst-100.html",
-      "description": "Die Kunstfreiheit ist bedroht: Durch politische Eingriffe von außen, aber auch Konvention und Selbstzensur. Aber wie frei kann und soll Kunst überhaupt sein? Darüber streiten Philosoph Markus Gabriel und Rechtswissenschaftler Christoph Möllers. Gabriel, Markus; Möllers, Christoph; Eilenberger, Wolfram www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 22 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
       }
     },
     {
@@ -116,22 +116,6 @@
       }
     },
     {
-      "title": "Aigner und die Politik der Umgangsformen: Zivilität statt Wertegemeinschaft",
-      "url": "https://www.deutschlandfunkkultur.de/aigner-und-die-politik-der-umgangsformen-zivilitaet-statt-wertegemeinschaft-100.html",
-      "description": "Lauer, David www.deutschlandfunkkultur.de, Sein und Streit",
-      "date": "Sun, 15 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
       "title": "Adventskalender 2026: \"Der kleine Herr Heimlich wartet auf Weihnachten\"",
       "url": "https://www.deutschlandfunkkultur.de/adventskalender-2026-der-kleine-herr-heimlich-wartet-auf-weihnachten-100.html",
       "description": "Kohlick, Anne www.deutschlandfunkkultur.de, Sein und Streit",
@@ -145,6 +129,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Husserl in Freiburg: Denken in Kurzschrift",
+      "url": "https://www.deutschlandfunkkultur.de/husserl-in-freiburg-denken-in-kurzschrift-100.html",
+      "description": "Roeder, Étienne www.deutschlandfunkkultur.de, Sein und Streit",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

@@ -1,7 +1,7 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-26T20:11:47.960710+00:00",
+  "fetchedAt": "2026-12-27T21:25:32.407315+00:00",
   "items": [
     {
       "title": "Weihnachten als Atmosphärenfest",
@@ -33,6 +33,38 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-2",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Theresa Schouwink.",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-0",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Christoph David Piorkowski.",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
       }
     },
     {
@@ -94,22 +126,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
-      }
-    },
-    {
-      "title": "Dialektik der Übermacht",
-      "url": "https://www.philomag.de/artikel/dialektik-der-uebermacht",
-      "description": "Der heute erscheinende Film „Avengers: Doomsday“ führt Dr. Doom ins Marvel Cinematic Universum ein. Ein Superschurke, der Menschen mal wieder von der Freiheit befreien will. Patrick Viol zeigt gegen bisherige Superheldenkritiken, welche Wahrheit in der Ideologie der steten Wiederkehr eines bösen Messias liegt.",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 15,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -184,22 +200,6 @@
       "url": "https://www.philomag.de/artikel/2026-begriffen",
       "description": "Einige Begriffe haben in dem nun endenden Jahr Aufmerksamkeit auf sich gezogen. Sechs davon haben wir für unsere Hefte ausgewählt und jeweils mit Deutungen versehen. Ein Rückblick.",
       "date": "Wed, 30 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Die Lücken des Archivs",
-      "url": "https://www.philomag.de/artikel/die-luecken-des-archivs",
-      "description": "Das Museum Ludwig in Köln setzt sich anlässlich seines 50-jährigen Bestehens mit den Leerstellen der eigenen Sammlung kritisch auseinander und entwickelt mit Werken afroamerikanischer Künstler der Harlem Renaissance eine Gegenerzählung zur europäischen Kunstgeschichte.",
-      "date": "Wed, 16 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,

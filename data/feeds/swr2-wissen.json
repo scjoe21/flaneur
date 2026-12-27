@@ -1,7 +1,7 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-26T20:12:06.357690+00:00",
+  "fetchedAt": "2026-12-27T21:25:52.750611+00:00",
   "items": [
     {
       "title": "Ein erfülltes Leben – Wie wir Sinn finden",
@@ -132,22 +132,6 @@
       }
     },
     {
-      "title": "Style, Status, Selbstbild – Wie Kleidung unsere Identität prägt",
-      "url": "https://www.swr.de/swrkultur/wissen/style-status-selbstbild-wie-kleidung-unsere-identitaet-praegt-100.html",
-      "description": "In Kostüm oder Anzug kompetent, in der Lederjacke rebellisch? Unser Kleidungsstil sendet Botschaften, die wir beeinflussen können.",
-      "date": "Wed, 9 Dec 2026 ",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
       "title": "Nation Branding – Wenn Staaten zu Marken werden",
       "url": "https://www.swr.de/swrkultur/wissen/nation-branding-wenn-staaten-zu-marken-werden-102.html",
       "description": "\"Deutschland\" ist – auch – eine Marke. Genauso wie die Schweiz oder Schweden. Mit all diesen Staaten verbinden wir etwas. Und das ist kein Zufall.",
@@ -209,6 +193,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 9
+      }
+    },
+    {
+      "title": "Schlafwandeln, Sexsomnia und andere Parasomnien",
+      "url": "https://www.swr.de/swrkultur/wissen/schlafwandeln-sexsomnia-und-andere-parasomnien-100.html",
+      "description": "Schlafwandeln ist eine von mehreren sonderbaren Verhaltensweisen, die die Wissenschaft als “Parasomnien” zusammenfasst. Manche kochen, fahren Auto oder bedrängen andere sexuell.",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

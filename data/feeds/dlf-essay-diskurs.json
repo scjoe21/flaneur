@@ -1,7 +1,7 @@
 {
   "sourceId": "dlf-essay-diskurs",
   "sourceName": "Essay und Diskurs (Deutschlandfunk)",
-  "fetchedAt": "2026-12-26T20:12:04.046813+00:00",
+  "fetchedAt": "2026-12-27T21:25:49.806128+00:00",
   "items": [
     {
       "title": "Wer sind wir, und wenn ja, wie viele? Über die Möglichkeit kollektiver Identität in pluralen Gesellschaften",
@@ -78,22 +78,6 @@
       "scoreDetail": {
         "daily": 20,
         "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "Die Freiheit des Geldes - und ihre Schattenseiten!",
-      "url": "https://www.deutschlandfunk.de/bitcoin-digitales-geld-utopie-freiheit-100.html",
-      "description": "Bitcoins, Bargeld, Dollar: Für den Soziologe Aaron Sahr ist Geld eine zutiefst gesellschaftspolitische Angelegenheit mit Auswirkungen auf andere politische Felder – ob Rente, Rüstung oder Klimaschutz. Trotzdem werde nur selten darüber diskutiert. Jantschek, Thorsten www.deutschlandfunk.de, Essay und Diskurs",
-      "date": "Sun, 27 Sep 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 20,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
@@ -225,6 +209,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "Wird die Welt immer lauter - oder wir empfindlicher?",
+      "url": "https://www.deutschlandfunk.de/lautstaerke-laermbelaestigung-wahrnehmung-empfindlichkeit-ewert-essay-100.html",
+      "description": "Laubbläser, Klingeltöne, Nachbarn, aufheulende Motoren vor dem Fenster - die Welt um uns herum scheint immer lauter zu werden. Oder nehmen wir ihre Lautstärke nur wahr, wenn uns ihr Erzeuger missfällt? Von Laura Ewert www.deutschlandfunk.de, Essay und Diskurs",
+      "date": "Sun, 27 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     },
     {

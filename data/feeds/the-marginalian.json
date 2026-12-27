@@ -1,7 +1,7 @@
 {
   "sourceId": "the-marginalian",
   "sourceName": "The Marginalian",
-  "fetchedAt": "2026-12-26T20:12:00.914983+00:00",
+  "fetchedAt": "2026-12-27T21:25:46.505928+00:00",
   "items": [
     {
       "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
@@ -17,22 +17,6 @@
         "flaneur": 8,
         "novelty": 0,
         "total": 63
-      }
-    },
-    {
-      "title": "How to Hold Yourself",
-      "url": "https://www.themarginalian.org/2026/12/16/wood/",
-      "description": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. All fairy tales deal in enchantment, but the Grimms’ are especially powerful cautionary tales about the treacherous line between true and false enchantment in love — something Rackham’s art captured e",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 33,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 33
       }
     },
     {
@@ -132,22 +116,6 @@
       }
     },
     {
-      "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
-      "url": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-      "description": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. “Always appear what you are, and you will not pass through existence without enjoying its genuine blessings, love and respect.” In late 1791, as important men were sitting down in America to make ten amendments to the young country’s constitution, which they called a Unive",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 24,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 24
-      }
-    },
-    {
       "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
       "url": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
       "description": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and using that to explain, always painfully, the actions and motives of others, the course and causality of events. As this cognitive corkscrew of rumination burrows deeper and deeper into the inner world, the outer — the world of clouds and crocuses and flickering spring light — recedes further and further pas",
@@ -196,19 +164,35 @@
       }
     },
     {
-      "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-      "url": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
-      "description": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with",
-      "date": "Thu, 17 Dec 2026",
+      "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+      "url": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+      "description": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason. This is so because, in strumming our neurophysi",
+      "date": "Sat, 26 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
+        "daily": 15,
+        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "The Third Self: Mary Oliver on Creativity and Time",
+      "url": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
+      "description": "\"The most regretful people on earth are those who felt the call to creative work, who felt their own creative power restive and uprising, and gave to it neither power nor time.\"",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 10,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
       }
     },
     {
@@ -241,6 +225,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+      "url": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+      "description": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it. It doesn’t matter what route one travels.\"",
+      "date": "Sat, 26 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     }
   ]

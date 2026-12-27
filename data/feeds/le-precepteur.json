@@ -1,7 +1,7 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2026-12-26T20:11:40.782031+00:00",
+  "fetchedAt": "2026-12-27T21:25:26.826245+00:00",
   "items": [
     {
       "title": "4H DE PLATON",
@@ -49,6 +49,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 34
+      }
+    },
+    {
+      "title": "La leçon de Mandela",
+      "url": "https://www.youtube.com/shorts/ES2moQ3YN7A",
+      "description": "En 1990, Nelson Mandela sort de prison après 27 ans d'incarcération. Quatre ans plus tard, il est élu président, et tout semble réuni pour qu'il se venge. Dans cette vidéo, je vous explique pourquoi il a choisi la réconciliation, et pourquoi, quand tout nous pousse à la colère, c'est toujours nous qui décidons.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LE STOÏCISME - Perdre sa colère » : https://youtu.be/RkiZ88orTIo\n\n#philosophie #précepteur #stoïcisme #colère #ma",
+      "date": "2026-12-27",
+      "thumbnail": "https://i2.ytimg.com/vi/ES2moQ3YN7A/hqdefault.jpg",
+      "videoId": "ES2moQ3YN7A",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
       }
     },
     {
@@ -122,22 +138,6 @@
       "date": "2026-12-16",
       "thumbnail": "https://i1.ytimg.com/vi/XoZtVg9j6nA/hqdefault.jpg",
       "videoId": "XoZtVg9j6nA",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 15,
-        "phil": 10,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "La Terre plate",
-      "url": "https://www.youtube.com/shorts/55sSHzBFKJ0",
-      "description": "Pour la plupart d'entre nous, dire que la Terre est ronde, c'est une évidence. Mais êtes-vous capable de le prouver ? Dans cette vidéo, je vous explique pourquoi ce qu'on appelle une évidence n'est souvent qu'une information à laquelle on est habitué, et pourquoi celui qui pense que la Terre est plate n'est pas stupide.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LES LOIS DE LA STUPIDITÉ » : https://youtu.be/g7LyRp_KJ8c\n\n#philosophie #précepteur #terreplate #évidenc",
-      "date": "2026-12-06",
-      "thumbnail": "https://i2.ytimg.com/vi/55sSHzBFKJ0/hqdefault.jpg",
-      "videoId": "55sSHzBFKJ0",
       "priority": 25,
       "scoreDetail": {
         "daily": 15,
