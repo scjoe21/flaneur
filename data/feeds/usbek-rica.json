@@ -1,7 +1,7 @@
 {
   "sourceId": "usbek-rica",
   "sourceName": "Usbek & Rica",
-  "fetchedAt": "2026-12-27T21:25:28.292860+00:00",
+  "fetchedAt": "2027-01-01T12:02:43.549893+00:00",
   "items": [
     {
       "title": "El Niño peut-il vraiment nous préparer à un monde qui se réchauffe ?",
@@ -52,35 +52,35 @@
       }
     },
     {
-      "title": "Qui veut la peau de l’Histoire ? On en parle avec Patrick Boucheron et Nota Bene",
-      "url": "https://usbeketrica.com/fr/article/qui-veut-la-peau-de-l-histoire-on-en-parle-avec-patrick-boucheron-et-nota-bene",
-      "description": "Mardi 3 novembre, l’historien Patrick Boucheron et le Youtubeur Benjamin Brillaud (alias Nota Bene) ont débattu de sujet sensible de « l’effacement de l’histoire », thème du nouveau numéro de notre magazine FUTUR. Une rencontre organisée à la Bibliothèque nationale de France par Usbek & Rica, en partenariat avec RetroNews, le service de presse en ligne de la BNF.",
-      "date": "Tue, 15 Dec 2026",
+      "title": "3 œuvres de SF qui imaginaient l’état du monde en 2027",
+      "url": "https://usbeketrica.com/fr/article/3-oeuvres-de-sf-qui-imaginaient-l-etat-du-monde-en-2027",
+      "description": "Que nous réserve 2027 ? Bien avant nous, des auteurs de science-fiction se sont posé la question et ont choisi cette année pour y projeter leur vision du futur de l'humanité. Visionnaires ou à côté de la plaque ? Pour en juger, nous avons confronté trois de ces récits, nés à des époques différentes, au monde dans lequel nous vivons aujourd'hui.",
+      "date": "Fri, 01 Jan 2027",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
-      "title": "Comment New York fait appel à l’IA pour identifier ses réglementations obsolètes",
-      "url": "https://usbeketrica.com/fr/article/comment-new-york-fait-appel-a-l-ia-pour-identifier-ses-reglementations-obsoletes",
-      "description": "Exit les lois redondantes et autres réglementations surannées. La gouverneure Kathy Hochul a soumis l'ensemble du corpus réglementaire qui régit l'État de New York à des outils d'intelligence artificielle pour identifier les textes devenus obsolètes. On vous explique.",
-      "date": "Mon, 14 Dec 2026",
+      "title": "Top 10 de nos articles les plus lus en 2026",
+      "url": "https://usbeketrica.com/fr/article/sf-predictive-ia-droguees-top-10-de-nos-articles-les-plus-lus-en-2026",
+      "description": "Des robots capricieux, une exoplanète prometteuse, des chatbots sous psychédéliques, un chercheur prêt à tout pour ne pas prendre l'avion... Le moins que l'on puisse dire, c'est que la liste des articles qui ont rencontré le plus de succès sur notre site en 2026 ne se caractérise pas par sa cohérence éditoriale. L'intelligence artificielle y a la part belle, certes, mais le climat, l'exploration spatiale et la science-fiction ne sont pas en reste.",
+      "date": "Wed, 30 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 15,
+        "daily": 10,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 15
+        "total": 10
       }
     },
     {
@@ -94,22 +94,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "À Chaillot, la scène se transforme à l’heure des algorithmes",
-      "url": "https://usbeketrica.com/fr/article/a-chaillot-la-scene-se-transforme-a-l-heure-des-algorithmes",
-      "description": "Intelligence artificielle, réalité virtuelle… Le numérique transforme les écritures scéniques et dessine de nouveaux territoires de création. À Chaillot - Théâtre national de la Danse, artistes et équipes expérimentent ces formes hybrides tout en interrogeant leur place dans le spectacle vivant.",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 10
@@ -148,19 +132,67 @@
       }
     },
     {
-      "title": "« Dune » ou « Avengers » ? Notre avis sur les deux blockbusters de science-fiction les plus attendus de l’année",
-      "url": "https://usbeketrica.com/fr/article/dune-ou-avengers-notre-avis-sur-les-deux-blockbusters-de-science-fiction-les-plus-attendus-de-l-annee",
-      "description": "Ce mercredi 16 décembre, sortent en salles simultanément Dune : Troisième partie, conclusion de l’adaptation de la saga culte de science-fiction signée Denis Villeneuve, et Avengers : Doomsday, nouvel affrontement épique entre les super-héros de l’univers Marvel. On a vu les deux, voici notre verdict.",
-      "date": "Wed, 16 Dec 2026",
+      "title": "Courses de spermatozoïdes, OnlyFans de marmottes… Les 10 actus les plus WTF de 2026",
+      "url": "https://usbeketrica.com/fr/article/courses-de-spermatozoides-onlyfans-de-marmottes-les-10-actus-les-plus-wtf-de-2026",
+      "description": "« Bars à IA », courses de spermatozoïdes, OnlyFans de marmottes... Cette année encore, l'actualité nous a offert son lot de surprises. Voici les actualités les plus improbables - mais véridiques - publiées en 2026 sur notre site.",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "Livres, ciné, musique... Les coups de cœur culturels 2026 de la rédac",
+      "url": "https://usbeketrica.com/fr/article/livres-cine-musique-les-coups-de-coeur-culturels-2026-de-la-redac",
+      "description": "2026, c'est (presque) terminé, alors pour finir en beauté, la rédaction d'Usbek & Rica vous partage les œuvres qu'elle a préférées cette année, tous genres confondus, et sans - une fois n'est pas coutume - les rapporter au futur.",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "« You Can See Everything » : on a vu le docu phénomène sur Elizabeth Holmes",
+      "url": "https://usbeketrica.com/fr/article/you-can-see-everything-on-a-vu-le-docu-phenomene-sur-elizabeth-holmes",
+      "description": "Véritable phénomène aux États-Unis, le documentaire consacré à Elizabeth Holmes, fondatrice de l’entreprise Theranos qui promettait de « révolutionner » les tests sanguins avant de se faire condamner pour escroquerie, sort en salles ce mercredi 30 décembre. Compte-rendu halluciné.",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Neurones, champignons, exoplanètes... Les 10 actus qui nous ont redonné le sourire en 2026",
+      "url": "https://usbeketrica.com/fr/article/les-10-actus-qui-nous-ont-redonne-le-sourire-en-2026",
+      "description": "Neurones éponges, champignons géants, exoplanètes accueillantes… La rédaction d’Usbek & Rica a sélectionné 10 actualités scientifiques et technologiques de ces derniers mois qui redonnent un peu foi en l’avenir.",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -200,38 +232,6 @@
       "url": "https://usbeketrica.com/fr/article/vampire-post-apo-crime-martien-bistouri-horrifique-5-bd-pour-un-noel-futuriste",
       "description": "Parce qu'une BD sur le futur est encore plus savoureuse au coin d'une cheminée ou entre deux repas trop copieux, la rédaction d'Usbek & Rica en a sélectionné cinq à glisser sous le sapin.",
       "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "10 essais à offrir pour redonner foi en l'avenir",
-      "url": "https://usbeketrica.com/fr/article/10-essais-a-offrir-pour-redonner-foi-en-l-avenir",
-      "description": "Après sa liste de romans à offrir, la rédaction d’Usbek & Rica vous a concocté une sélection de dix essais à mettre au pied du sapin pour redonner de l’espoir ou, à défaut, mieux vous armer pour appréhender le monde de demain.",
-      "date": "Sun, 13 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "10 romans qui explorent le futur à mettre sous le sapin",
-      "url": "https://usbeketrica.com/fr/article/10-romans-qui-explorent-le-futur-a-mettre-sous-le-sapin",
-      "description": "À quelques jours de Noël, la rédaction d’Usbek & Rica vous a concocté une sélection de dix romans à mettre au pied du sapin... ou à s'offrir à soi-même.",
-      "date": "Sat, 12 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

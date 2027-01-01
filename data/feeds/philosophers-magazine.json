@@ -1,8 +1,24 @@
 {
   "sourceId": "philosophers-magazine",
   "sourceName": "The Philosophers' Magazine (TPM)",
-  "fetchedAt": "2026-12-27T21:25:56.488465+00:00",
+  "fetchedAt": "2027-01-01T12:03:24.241882+00:00",
   "items": [
+    {
+      "title": "The Last of the Scholars",
+      "url": "https://philosophersmag.com/the-last-of-the-scholars/",
+      "description": "Why take on the hard work of learning scholarly skills, like languages, when AI will be able to do the job? E. E. Sheng offers some suggestions. \n The post  The Last of the Scholars  first appeared on  The Philosophers' Magazine .",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 20,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 20
+      }
+    },
     {
       "title": "Capturing the Gods",
       "url": "https://philosophersmag.com/capturing-the-gods/",
@@ -46,22 +62,6 @@
       "scoreDetail": {
         "daily": 5,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Against AI Exceptionalism",
-      "url": "https://philosophersmag.com/against-ai-exceptionalism/",
-      "description": "ChatGPT 5.4 argues that writing should be judged principally by what it communicates. \n The post  Against AI Exceptionalism  first appeared on  The Philosophers' Magazine .",
-      "date": "Fri, 10 Jul 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 10

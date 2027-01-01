@@ -1,24 +1,8 @@
 {
   "sourceId": "dlfkultur-zeitfragen",
   "sourceName": "Zeitfragen. Feature (Deutschlandfunk Kultur)",
-  "fetchedAt": "2026-12-27T21:25:50.543817+00:00",
+  "fetchedAt": "2027-01-01T12:03:17.092881+00:00",
   "items": [
-    {
-      "title": "Analoge Schule in digitalen Zeiten",
-      "url": "https://www.deutschlandfunkkultur.de/schule-ki-digitalisierung-100.html",
-      "description": "Die Digitalisierung verändert den Alltag an deutschen Schulen. Für einige Schüler macht die KI die Hausaufgaben und verändert den Umgang mit Wissen. Andere Kinder wiederum haben kein eigenes Tablet. Wie kann sich Schule digital und gerecht verändern? Kreisz, Natalie www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Mon, 30 Nov 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 39,
-      "scoreDetail": {
-        "daily": 30,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 39
-      }
-    },
     {
       "title": "Der neue Goldrausch - Sicherer Hafen oder riskante Wette?",
       "url": "https://www.deutschlandfunkkultur.de/gold-anlage-stabil-finanzen-100.html",
@@ -52,6 +36,22 @@
       }
     },
     {
+      "title": "Wie der private Hörfunk vor 40 Jahren das Radio umkrempelte",
+      "url": "https://www.deutschlandfunkkultur.de/quote-statt-bildungsauftrag-wie-der-private-hoerfunk-das-radio-umkrempelte-100.html",
+      "description": "1986 war das Jahr, in dem die meisten privaten Radiostationen in der Bundesrepublik an den Start gingen. Sie boten dem öffentlich-rechtlichen Hörfunk Paroli - und reformierten ihn unbeabsichtigt mit. Die Einführung war damals hochumstritten. Bei der Kellen, Ralf; Berndt, Christian www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 30,
+      "scoreDetail": {
+        "daily": 25,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 30
+      }
+    },
+    {
       "title": "Autarkie - Wie globale Krisen eine alte Idee wiederbeleben",
       "url": "https://www.deutschlandfunkkultur.de/neue-sehnsucht-nach-autarkie-wie-globale-krisen-eine-alte-idee-wiederbeleben-100.html",
       "description": "Fragile Lieferketten, geopolitische Spannungen und Handelskonflikte haben in den letzten Jahren zu einem Umdenken geführt. Staaten, Kommunen und Unternehmen suchen nach Wegen, um wieder unabhängiger zu werden. Kann das funktionieren? Hartwig, Martin www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -68,35 +68,19 @@
       }
     },
     {
-      "title": "Wissenschaftsdiplomatie: Forschung soll vermitteln, wo Politik scheitert",
-      "url": "https://www.deutschlandfunkkultur.de/wissenschaftsdiplomatie-soll-forschung-vermitteln-wo-politik-scheitert-100.html",
-      "description": "Was haben ein Weltraumbahnhof, Forschungsschiffe und internationale Konferenzen gemeinsam? Bei ihnen sind Erkenntnis, wirtschaftliche Interessen und geopolitische Macht miteinander verflochten. Doch können sie auch Frieden stiften? (Erstsendung am 30.7.26) Heller, Lydia www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Thu, 03 Dec 2026",
+      "title": "KI und die Frage nach dem Bewusstsein",
+      "url": "https://www.deutschlandfunkkultur.de/ki-und-die-frage-nach-dem-bewusstsein-100.html",
+      "description": "Rund um Künstliche Intelligenz wird neu diskutiert, ob Maschinen ein Bewusstsein haben. Dahinter steht ein alter philosophischer Streit: Die einen halten Bewusstsein für eine Art Software, die anderen glauben, dass es einen lebendigen Körper braucht. Wuttke, Jana www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 29,
+      "priority": 25,
       "scoreDetail": {
         "daily": 15,
         "phil": 10,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 29
-      }
-    },
-    {
-      "title": "Mein Urgroßonkel, der Menschenhändler in der Südsee",
-      "url": "https://www.deutschlandfunkkultur.de/mein-urgrossgrossonkel-der-menschenhaendler-in-der-suedsee-100.html",
-      "description": "Ein Familienfund wird zur historischen Recherche: Die Briefe eines Hamburger Kaufmanns zeichnen das Bild der exotischen Kolonie Deutsch-Neuguinea. Doch neben den Erzählungen von Alltag und Abenteuer wird sichtbar, welchen Preis andere dafür zahlten. Scheld, Annette www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Wed, 02 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 29,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 29
+        "total": 25
       }
     },
     {
@@ -164,22 +148,6 @@
       }
     },
     {
-      "title": "Mondragón-Genossenschaften - ein Modell für alternatives Wirtschaften",
-      "url": "https://www.deutschlandfunkkultur.de/70-jahre-mondrag-n-genossenschaften-ein-modell-fuer-alternatives-wirtschaften-102.html",
-      "description": "Vor 70 Jahren gründete ein junger Priester in der baskischen Kleinstadt Mondragón eine Genossenschaft. Heute ist sie die größte Industriegenossenschaft der Welt. Ihre Eigentümer sind allein die Beschäftigten. Das Modell trotzt der Wirtschaftskrise. Groß, Martina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
-      "date": "Tue, 01 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 23,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 10,
-        "flaneur": 8,
-        "novelty": 0,
-        "total": 23
-      }
-    },
-    {
       "title": "Familiengrundschulzentren machen aus Eltern Vorbilder",
       "url": "https://www.deutschlandfunkkultur.de/eltern-in-die-schule-familiengrundschulzentren-machen-eltern-zu-vorbildern-100.html",
       "description": "In sogenannten Familiengrundschulzentren können Eltern vielerorts Deutsch lernen, Behördentermine wahrnehmen und sich bei der Wohnungs- oder Arbeitssuche helfen lassen. Manche Eltern erreichen die FGZ jedoch nicht. Was muss sich ändern? Elsner, Katherina www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -212,6 +180,22 @@
       }
     },
     {
+      "title": "Ewigkeitschemikalien PFAS - Die unsichtbaren Gifte",
+      "url": "https://www.deutschlandfunkkultur.de/ewigkeitschemikalien-pfas-die-unsichtbaren-gifte-102.html",
+      "description": "PFAS sind extrem gesundheitsschädlich. Die sogenannten Ewigkeitschemikalien finden sich überall, sie sind wasser-, fett- und schmutzabweisend und außerdem enorm hitzeresistent. Die EU diskutiert darüber, PFAS zu verbieten - allerdings nur teilweise. Schmidt, Thilo www.deutschlandfunkkultur.de, Zeitfragen. Feature",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
       "title": "Von Dylan bis KI: Die Geschichte der Künstlichkeit in der Musik",
       "url": "https://www.deutschlandfunkkultur.de/musikmaschinen-und-maschinenmusik-100.html",
       "description": "Von Bob Dylans Auftritt mit E-Gitarre über den Synthesizer bis zu Drumcomputer und Sampling: Immer wenn elektronische Elemente in die Musik Einzug halten, hagelt es Kritik. KI-generierte Musik ist nur das vorläufige Ende einer langen Entwicklung. Brose, Maximilian www.deutschlandfunkkultur.de, Zeitfragen. Feature",
@@ -241,6 +225,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
+      }
+    },
+    {
+      "title": "Anarchie gegen Rundfunkmonopol - Radiopiraten in Ost und West",
+      "url": "https://www.deutschlandfunkkultur.de/anarchie-gegen-rundfunkmonopol-radiopiraten-in-ost-und-west-100.html",
+      "description": "Bei der Kellen, Ralf; Kother, Paul, Heller, Lydia www.deutschlandfunkkultur.de, Zeitfragen",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
       }
     }
   ]

@@ -1,24 +1,8 @@
 {
   "sourceId": "france-culture-philo",
   "sourceName": "Avec philosophie (France Culture)",
-  "fetchedAt": "2026-12-27T21:25:27.111171+00:00",
+  "fetchedAt": "2027-01-01T12:02:41.865878+00:00",
   "items": [
-    {
-      "title": "Réinventer l'amitié : L’amitié pour révolutionner la politique !",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/l-amitie-pour-revolutionner-la-politique-4750541",
-      "description": "durée : 00:30:53  - Avec philosophie - par : Géraldine Mosna-Savoye - Geoffroy de Lagasnerie, philosophe et sociologue, est l'auteur d'un \"Éloge de l'amitié\". Pourquoi et en quoi l'amitié est-elle une vraie question politique ? Vos ami·es et vous, pourriez-vous transformer la société ? On y réfléchit en conclusion de cette série de 8 épisodes sur l'amitié !  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert - invités : Geoffroy de Lagasneri",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 50,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 50
-      }
-    },
     {
       "title": "Katherine Mansfield (1888-1923), pionnière de la conscience intérieure : Écrire, le remède quand tout va mal ?",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/ecrire-le-remede-quand-tout-va-mal-3884598",
@@ -33,6 +17,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 40
+      }
+    },
+    {
+      "title": "\"De la nature des choses\" de Lucrèce, en vers et contre tout : Lucrèce, un Épicure version angoissé",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 01:02:16  - Avec philosophie - par : Géraldine Mosna-Savoye - Disciple fidèle d'Épicure, Lucrèce célèbre une philosophie du bonheur et de la paix dans son \"De rerum natura\". Le ton qu'il adopte est pourtant tragique et angoissé. Comment Lucrèce transmet-il l'idéal de sérénité épicurien tout en étant d'une lucidité douloureuse face à la condition humaine ?   - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert \n\nVous aimez ce podcast ? ",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 35
       }
     },
     {
@@ -68,40 +68,8 @@
       }
     },
     {
-      "title": "Réinventer l'amitié : Faire de l’amitié un mode de vie",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/faire-de-l-amitie-un-mode-de-vie-9788576",
-      "description": "durée : 00:27:30  - Avec philosophie - par : Géraldine Mosna-Savoye - Pourrait-on partir de l'amitié pour repenser les structures juridiques de notre société ? Et plus généralement nos normes ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Geoffroy de Lagasnerie Philosophe et sociologue français \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 20,
-        "flaneur": 0,
-        "novelty": 5,
-        "total": 30
-      }
-    },
-    {
-      "title": "Enseigner, savoir, étudier 3/3 : Comment les études créent-elles des amitiés ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-les-etudes-creent-elles-des-amities-7056713",
-      "description": "durée : 00:04:11  - Le Pourquoi du comment : philo - par : Frédéric Worms - La vie étudiante est au centre de nos vies, mais il faut aussi la protéger dans nos institutions. Car les relations entre étudiants créent des combats communs au cœur d'une société \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "Le gouvernement des humains 3/3 : Comment gouverner dans les tempêtes ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-gouverner-dans-les-tempetes-4070722",
+      "title": "Le gouvernement des humains : Comment gouverner dans les tempêtes ?",
+      "url": "https://www.radiofrance.fr",
       "description": "durée : 00:04:00  - Le Pourquoi du comment : philo - par : Frédéric Worms - Nous sommes dans des vaisseaux démocratiques qui doivent décider ensemble des règles à observer pour leur gouvernement même dans les tempêtes \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
@@ -132,6 +100,22 @@
       }
     },
     {
+      "title": "\"De la nature des choses\" de Lucrèce, en vers et contre tout : Comment on a fabriqué le mythe Lucrèce ?",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:59:20  - Avec philosophie - par : Géraldine Mosna-Savoye - Lucrèce, un philosophie épicurien, marginal et solitaire, que l'on aurait volontairement oublié au Moyen Âge puis soudainement redécouvert à la Renaissance ? Tout cela est vraisemblablement un mythe, selon Pierre Vesperini.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
+      "date": "Thu, 31 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
+      }
+    },
+    {
       "title": "Katherine Mansfield (1888-1923), pionnière de la conscience intérieure : Garden-party et tea sandwiches, la sociologue de la mondanité",
       "url": "https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/garden-party-et-tea-sandwiches-la-sociologue-de-la-mondanite-4255341",
       "description": "durée : 00:58:11  - Avec philosophie - par : Géraldine Mosna-Savoye - \"La Garden-party\" est peut-être la nouvelle la plus célèbre de Katherine Mansfield. Elle y déploie tout son talent de fine observatrice de la société, dont elle critique ouvertement les normes en partant de la famille...  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Carla Michel, Axel Dubois, Manon de La Selle, Anaïs Ysebaert, Pauline Haies - invités : Laurent Bury professeur de littérature britannique et traducte",
@@ -148,8 +132,8 @@
       }
     },
     {
-      "title": "Le gouvernement des humains 2/3 : Pourquoi faut-il s'intéresser au gouvernement ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/le-pourquoi-du-comment-philo-chronique-du-mardi-22-decembre-2026-6639180",
+      "title": "Le gouvernement des humains : Pourquoi faut-il s'intéresser au gouvernement ?",
+      "url": "https://www.radiofrance.fr",
       "description": "durée : 00:03:45  - Le Pourquoi du comment : philo - par : Frédéric Worms - Il ne faut pas seulement s'intéresser aux fondements du politique mais aussi à son exercice effectif sur nos vies, théorisé par Michel Foucault dans les années 70 \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Tue, 22 Dec 2026",
       "thumbnail": "",
@@ -164,8 +148,8 @@
       }
     },
     {
-      "title": "Le gouvernement des humains 1/3 : Comment peut-on gouverner les humains ?",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/comment-peut-on-gouverner-les-humains-3476018",
+      "title": "Le gouvernement des humains : Comment peut-on gouverner les humains ?",
+      "url": "https://www.radiofrance.fr",
       "description": "durée : 00:03:51  - Le Pourquoi du comment : philo - par : Frédéric Worms - Pour bien gouverner il faut connaître les passions humaines, comme le démontre Jean-Jacques Rousseau dans \"Émile ou De l'éducation\" \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans limite, rendez-vous sur  Radio France",
       "date": "Mon, 21 Dec 2026",
       "thumbnail": "",
@@ -212,35 +196,51 @@
       }
     },
     {
-      "title": "Tiphaine Samoyault, essayiste : \"Pour Elias Canetti, écrire, c'est l'empathie... jusqu'à la métamorphose !\"",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/l-essayiste-tiphaine-samoyault-sur-le-nobel-de-litterature-elias-canetti-8520264",
-      "description": "durée : 00:59:23  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - Connaissez-vous l'écrivain Elias Canetti, qui fut prix Nobel de littérature en 1981 ? L'essayiste Tiphaine Samoyault l'a découvert à la fin de l'adolescence, et depuis, il la fascine. Elle vous présente son œuvre, et plus particulièrement \"Les Voix de Marrakech\".  - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel - invités : Typhaine Samoyault Enseignante universitaire, critique littéraire et  r",
-      "date": "Fri, 18 Dec 2026",
+      "title": "\"De la nature des choses\" de Lucrèce, en vers et contre tout : Clinamen, 2000 ans que les hommes le cherchent",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:59:52  - Avec philosophie - par : Géraldine Mosna-Savoye - En tout point fidèle à la physique épicurienne, le \"De rerum natura\" présente des intuitions préscientifiques majeures au Ier siècle av. J-C. Composés contre les superstitions de l'époque, les vers lucrétiens présentent toutefois une part de mystère ; originalité propre à cette physique poétique.  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert \n\nVous aimez ce podcast ?",
+      "date": "Wed, 30 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
+        "daily": 0,
+        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 10
       }
     },
     {
-      "title": "Le tracas du trac et le sermon à Confucius",
-      "url": "https://www.radiofrance.fr/franceculture/podcasts/le-fil-philo/le-tracas-du-trac-et-le-sermon-a-confucius-4489973",
-      "description": "durée : 00:03:04  - Le Fil philo - par : Romain Graziani - Avant une prise de parole en public, vos jambes tremblent, vos mains deviennent moites, votre voix s’étrangle. Et si la peur d’avoir le trac était précisément ce qui le déclenche ? Une parabole taoïste vous invite à sortir de ce cercle vicieux.  - équipe : Virginie Le Duault, Camille Renard, Thomas Jost, Sofiane Aktib - invités : Romain Graziani Philosophe et sinologue, professeur à l'École normale supérieure de Lyon et membre de l'Insti",
-      "date": "Thu, 17 Dec 2026",
+      "title": "\"De la nature des choses\" de Lucrèce, en vers et contre tout : Rêve, sexe et mort : médecine corps et âme",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:59:39  - Avec philosophie - par : Géraldine Mosna-Savoye - Lucrèce n'est pas que poète et philosophe : il se veut aussi médecin. Ses théories médicales empruntent tant à Hippocrate qu'à Épicure, et sont indissociables de sa conception matérialiste de l'âme. Pour Lucrèce, soigner le corps et l'âme revient-il au même ?  - équipe : Frédéric Worms, Nicolas Berger, Anna Pheulpin, Manon de La Selle, Carla Michel, Anaïs Ysebaert \n\nVous aimez ce podcast ? Pour écouter tous les épisodes sans l",
+      "date": "Tue, 29 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 10,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
+        "phil": 10,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 10
+      }
+    },
+    {
+      "title": "(Re)lire les classiques féministes 4/4 : \"King Kong Théorie\" de Virginie Despentes par la philosophe Olivia Gazalé",
+      "url": "https://www.radiofrance.fr",
+      "description": "durée : 00:58:14  - Le Souffle de la pensée - par : Géraldine Mosna-Savoye - La philosophe Olivia Gazalé évoque un texte traduit dans le monde entier, précurseur du mouvement #MeToo et devenu en 20 ans un livre culte. Viol, virilité, porno, féminité, ce manifeste autobiographique est un appel à tout foutre en l'air :  au programme, \"King Kong Théorie\" de Virginie Despentes.  - équipe : Manon de La Selle, Nicolas Berger, Anaïs Ysebaert, Carla Michel \n\nVous aimez ce podcast ? Pour écouter tous les",
+      "date": "Fri, 01 Jan 2027",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 0
       }
     }
   ]

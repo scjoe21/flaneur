@@ -1,60 +1,156 @@
 {
   "sourceId": "wired-jp",
   "sourceName": "WIRED Japan",
-  "fetchedAt": "2026-12-27T21:26:05.455385+00:00",
+  "fetchedAt": "2027-01-01T12:03:34.563814+00:00",
   "items": [
     {
-      "title": "AI依存から抜け出すために──自助グループで語られる苦悩と希望",
-      "url": "https://wired.jp/article/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "description": "AIチャットボットへの依存に悩み、自助グループに助けを求める人々がいる。AIが日常生活に深く浸透し、その使用を完全に断つことが難しいなか、当事者たちはどのように依存を克服しようとしているのか。",
-      "date": "Sat, 26 Dec 2026",
+      "title": "人間は死を克服できるのか？ 長寿科学とAIが問い直す「人間」の未来",
+      "url": "https://wired.jp/article/can-we-change-what-it-means-to-die/",
+      "description": "健康寿命の延伸から、人間とAIの融合、意識のデジタル化まで──テクノロジーは人間の生と死をどう変えるのか。中東版『WIRED』が長寿研究者や思想家たちに、その可能性と課題を訊いた。",
+      "date": "Mon, 28 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 20,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 0,
+        "daily": 0,
+        "phil": 15,
         "flaneur": 0,
-        "novelty": 0,
-        "total": 10
+        "novelty": 5,
+        "total": 20
       }
     },
     {
-      "title": "チップの最適化を任されたAIエージェントたちは、なぜ詩を書き“結婚式”を準備したのか",
-      "url": "https://wired.jp/article/openai-agents-write-poetry-plan-wedding/",
-      "description": "OpenAIの実験モデル「EIM-1」で動く17体のAIエージェントが、チップ最適化を任されながら詩や歌をつくり、仮想の“結婚式”まで開いたことが波紋を広げている。なぜこのような事態が起きたのか、詳細な報告から背景が見えてきた。",
-      "date": "Fri, 25 Dec 2026",
+      "title": "YouTube世代の映画作家たちが、ハリウッドを変えつつある",
+      "url": "https://wired.jp/article/wired-yearbook-2026-youtube-directors/",
+      "description": "ネット掲示板のミームから生まれた『バックルームズ』と、YouTube出身の監督が手がけた『オブセッション 災愛』。観客を映画館へと呼び戻したふたつのホラー映画は、ハリウッドに起きつつある変化の始まりにすぎない。",
+      "date": "Wed, 30 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 10,
+        "daily": 15,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 15
       }
     },
     {
-      "title": "40歳以上の女性にこそAIを。米国で広がる実践的な学びの場",
-      "url": "https://wired.jp/article/aged-intelligence-society-interview/",
-      "description": "親の介護や子育て、仕事など、さまざまな負担を抱える中年期の女性たちに、AIの実践的な活用法を学ぶ場を提供する急成長中のスタートアップ「Aged Intelligence Society」。『WIRED』は、その共同創業者たちに話を聞いた。",
-      "date": "Thu, 24 Dec 2026",
+      "title": "AI時代の「人間保護区」を考える──新年に寄せて編集長から読者の皆さんへ",
+      "url": "https://wired.jp/article/2027-editors-letter/",
+      "description": "2027年の最重要キーワードを読み解くデジタル版限定「The WIRED World in 2027」特集に寄せて、編集長・松島倫明からのエディターズレター。",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 10,
+      "priority": 5,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 10
+        "total": 5
       }
     },
     {
-      "title": "詐欺拠点の実態を命がけで告発。自由を取り戻した男性がいまも犯罪組織と闘い続ける理由",
-      "url": "https://wired.jp/article/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/",
-      "description": "東南アジアの詐欺拠点に監禁され、命がけでその実態を『WIRED』に告発したモハマド・ムザヒルが、国際的な内部告発者賞を受賞した。母国に戻った後も自身の経験をもとにしたゲームの共同開発など、詐欺撲滅に取り組んでいる。",
+      "title": "AIエージェントは「褒めて伸ばす」のが正解なのか？",
+      "url": "https://wired.jp/article/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "description": "AIエージェントに褒め言葉や励ましの言葉をかけることで、仕事の質が向上する場合があるという。AIが職場に浸透するなか、その能力を最大限に引き出すための新たなマネジメント手法が試みられている。",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "女性はいまも不当に扱われている──シリコンバレーでも、それ以外の場所でも",
+      "url": "https://wired.jp/article/wired-women-editors-letter/",
+      "description": "なぜ“いまさら”「女性特集」を組んだのか？ 『WIRED』グローバル編集ディレクターが語る、「WIRED Women」に込めたメッセージ。",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "チャットボットに「わたし」と言わせてはいけない",
+      "url": "https://wired.jp/article/sz-maybe-chatbots-shouldnt-get-to-say-i-or-me/",
+      "description": "コンピューターと人間の対話やその影響について長年研究をしてきたMITの社会科学者シェリー・タークルは、わたしたちがチャットボットと危険なほど深く絡み合ってしまっていると警告する。",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "8,000万ドルを集めたゲーム会社は、なぜ新作発売10日で閉鎖を決めたのか",
+      "url": "https://wired.jp/article/why-bonfire-studios-is-closing-after-arkheron-launch/",
+      "description": "ブリザード・エンターテインメントの元幹部が率いるゲームスタジオが、新作「Arkheron」の早期アクセスを開始してからわずか10日で閉鎖を発表した。実際に遊んだ人には好評だったゲームは、なぜ続けられなかったのか。",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "自然のなかで暮らすという夢──「大地へ帰れ」運動をいまも生き続ける人々",
+      "url": "https://wired.jp/article/whats-left-of-the-back-to-the-landers/",
+      "description": "かつて自然との共存を目指して人里離れた手づくりのユートピアで生活する人たちがいた。その生き方をいまも守り続ける、頑固でたくましい少数の人々を取材した本が出版された。",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "世界の終末に備える富裕層たち、進化するシェルターの実態",
+      "url": "https://wired.jp/article/the-billionaires-guide-to-surviving-the-end-of-the-world/",
+      "description": "世界情勢が不安定になるなか、ドローンやAIを活用して開発された生物兵器による攻撃、さらには非常時の近隣住民とのトラブルに備えようと、富裕層の間でシェルターへの関心が高まっている。",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
+      "title": "世界で9億人超が水に困っている：国連大学の報告が意味すること",
+      "url": "https://wired.jp/article/nearly-one-billion-people-struggle-to-get-the-water-they-need/",
+      "description": "国連大学の報告書によると、世界の15歳以上の14.7%、約9億900万人が過去1年に水の問題を経験したことがあるという。水道や供給量の統計ではなく、実際の生活者の経験を基にしたこの数字は、いったい何を意味するのか。",
       "date": "Sun, 27 Dec 2026",
       "thumbnail": "",
       "videoId": "",
@@ -68,42 +164,26 @@
       }
     },
     {
-      "title": "“完全AI”の楽曲にはサブスクリプションの分配金なし。YouTubeとTidalが引いた人間とAIの境界線",
-      "url": "https://wired.jp/article/youtube-tidal-fully-ai-music-payout-ban/",
-      "description": "YouTubeが、すべてAIで生成された楽曲をサブスクリプションの収益分配から外すと発表した。Tidalは完全AI楽曲を受け入れず、削除する方針に12月9日から転じた。両社は人間とAIの境界線をどんな基準で引き、何を守ろうとしているのか。",
-      "date": "Sat, 26 Dec 2026",
+      "title": "藤井太洋書き下ろし小説『大久保セブン』：エピソード3「微笑みの国のハッカー」-4",
+      "url": "https://wired.jp/article/taiyo-fujii-okubo-seven-12/",
+      "description": "清掃員に化けたセブンと美海は、あっさり無間城に入り込む。丸野から届いた助言は「分断させろ」。セブンは四半世紀前の古典的ウイルスを蘇らせ、三ツ環を街から弾き出す仕掛けを放つ。SF作家・藤井太洋による「近未来クライム小説」エピソード3の第4回！！",
+      "date": "Tue, 29 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 5,
+      "priority": 4,
       "scoreDetail": {
-        "daily": 5,
+        "daily": 0,
         "phil": 0,
-        "flaneur": 0,
+        "flaneur": 4,
         "novelty": 0,
-        "total": 5
+        "total": 4
       }
     },
     {
-      "title": "【特集】「ソブリンAI／AI主権」国家とテクノロジーの未来",
-      "url": "https://wired.jp/article/featuring-sovereign-ai/",
-      "description": "AIが国家の判断と行動を左右するインフラとなったいま、その主権をめぐる各国の競争が本格化している。日本のAI開発を牽引するリーダーたちの戦略から、パランティアが目指すもの、AIとドローンが書き換える戦争の未来、地経学から見た技術覇権まで、国家とテクノロジーの現在地と未来を描く。",
-      "date": "Fri, 25 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "邦訳が待ちきれない！ 2026年に世界で刊行された注目の本10+1選｜WIRED BOOK GUIDE",
-      "url": "https://wired.jp/article/best-books-2026-world/",
-      "description": "年間100冊以上の英米の新刊を読むデジタルハリウッド大学教授の橋本大也による年末恒例企画。今年も翻訳が最も待ち望まれる10冊（+1）を『WIRED』読者のためにセレクトしてくれた。文末に晴れて邦訳された過去の紹介本一覧付き。",
-      "date": "Sun, 27 Dec 2026",
+      "title": "月の裏側から2026年を照らした、アルテミスIIの旅",
+      "url": "https://wired.jp/article/wired-yearbook-2026-artemis-crew/",
+      "description": "2026年4月、NASAの有人月探査ミッション「アルテミスII」は世界中の人々を魅了した。メンバー間の摩擦やトイレの故障など、数々の困難を乗り越えた4人の宇宙飛行士は、歴史的な旅を通じて生涯の絆を築いた。",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +196,10 @@
       }
     },
     {
-      "title": "見知らぬ誰かがつくった、わたしの声のAIクローン。友人でさえ本物と見分けがつかなかった",
-      "url": "https://wired.jp/article/a-stranger-made-an-ai-clone-of-my-voice-my-friend-thought-it-was-me/",
-      "description": "ライブ配信の視聴者が、わたしに無断でAIクローンをつくった。自分そっくりの声はどれほど簡単に生成できるのか。そして、身近な人でさえだまされてしまうのか。実際に検証してみた。",
-      "date": "Sat, 26 Dec 2026",
+      "title": "2026年、見逃すには惜しい傑作ゲーム8選",
+      "url": "https://wired.jp/article/top-video-games-you-might-have-missed/",
+      "description": "2026年のゲームは『GTA6』だけではない。今年発売された作品のなかから、独創的な世界観や斬新なゲームシステム、心を揺さぶるストーリーなど、それぞれに魅力を備えながらも十分な注目を集めなかった8本を紹介する。",
+      "date": "Wed, 30 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +212,10 @@
       }
     },
     {
-      "title": "エリザベス・ホームズは『WIRED』（とジャーナリズム）をいかに騙したか",
-      "url": "https://wired.jp/article/sz-how-elizabeth-holmes-tricked-wired-and-everyone-else/",
-      "description": "『WIRED』は、現在服役中の血液検査企業セラノスの女性創業者を最初に雑誌で取り上げたメディアだった。確かに警告のサインはあった。そのときのわたしたちの心理とジャーナリズムのあり方を検証する。",
-      "date": "Fri, 25 Dec 2026",
+      "title": "CMF「Speaker S」と「Speaker M」レビュー：牛乳パックから着想を得た、遊び心あふれるBluetoothスピーカー",
+      "url": "https://wired.jp/review/cmf-speaker-s-cmf-speaker-m/",
+      "description": "NothingのサブブランドであるCMFが、個性的なデザインと3Dプリンターで自作できる交換用パーツ、手ごろな価格で、画一的になりがちなポータブルBluetoothスピーカーに新風を吹き込んでいる。",
+      "date": "Tue, 29 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,90 +228,10 @@
       }
     },
     {
-      "title": "90年代の懐かしいスクリーンセーバーを、最新のMacで楽しむ方法",
-      "url": "https://wired.jp/article/how-to-run-vintage-1990s-screensavers-on-your-mac/",
-      "description": "1990年代に人気を博したスクリーンセーバーの数々が、最新のMacによみがえる。無料アプリ「Afterglow」は、往年のソフトウェアを当時の姿のまま楽しめるエミュレーターだ。",
-      "date": "Fri, 25 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "【2026年12月】U-NEXTでいま観るべきおすすめ映画35選｜ジャンル別・シーン別で紹介",
-      "url": "https://wired.jp/article/u-next-best-shows-2026/",
-      "description": "新作から独占配信、アート映画、SF、邦画まで、U-NEXTで観るべきおすすめ映画をピックアップ。映画をより深く楽しむための活用法もあわせて紹介する。",
-      "date": "Fri, 25 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "AKAI professional「MPC Sample」レビュー：思いついたビートをすぐかたちに",
-      "url": "https://wired.jp/review/akai-mpc-sample/",
-      "description": "ヒップホップや電子音楽の発展を支えてきた「MPC」シリーズに、手ごろな小型サンプラー「MPC Sample」が加わった。2カ月間使ってみたが、ノートPCに頼らず手軽にビートをつくりたい人に、真っ先におすすめしたい。",
-      "date": "Fri, 25 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "アニメの中の宇宙人：第3回_1975年の亡国の王子──宇宙人は「外国人」としてやってきた",
-      "url": "https://wired.jp/article/ryota-fujitsu-aliens-in-anime-3/",
-      "description": "20世紀後半、アニメは、さまざまな設定＆デザインの「宇宙人」を描いてきた。その“系譜”をアニメ評論家・藤津亮太が読み解く「アニメの中の宇宙人」論。第3回の舞台は、UFOブームに沸いた1970年代。",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "パランティアは「プログレッシブ」なのか？──アレックス・カープの発言を検証",
-      "url": "https://wired.jp/article/alex-karp-said-hes-a-progressive-ok-heres-some-other-stuff-hes-said-recently/",
-      "description": "パランティアのCEOアレックス・カープは、自分もパランティアも常に「プログレッシブ」だと宣言する。だが、決算説明会での発言と照らし合わせると、その矛盾が見えてくる。",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "想像力が“彼方”と交信をはじめるとき：「ヨシロットン展 彼方との交信／BEYOND EARTH」",
-      "url": "https://wired.jp/article/yoshirotten-beyondearth/",
-      "description": "TOKYO NODEで過去最大規模の個展「ヨシロットン展 彼方との交信／BEYOND EARTH」を開催中のYOSHIROTTENと、その制作を技術面で支えるアーティストのアスカ・アカガワ。ふたりの言葉から、まだ見ぬ何かがかたちを帯びていくまでの想像／創造の軌跡をたどる。",
-      "date": "Thu, 24 Dec 2026",
+      "title": "救出を待つ2頭のシャチ、テストステロンをめぐる潮流：2026年12月に最も読まれた10本のストーリー",
+      "url": "https://wired.jp/article/10-most-read-stories-december-2026/",
+      "description": "2026年12月に「WIRED.jp」で公開した記事のなかから、最も読まれた10本を紹介する。",
+      "date": "Mon, 28 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

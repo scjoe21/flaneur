@@ -1,7 +1,7 @@
 {
   "sourceId": "dlf-essay-diskurs",
   "sourceName": "Essay und Diskurs (Deutschlandfunk)",
-  "fetchedAt": "2026-12-27T21:25:49.806128+00:00",
+  "fetchedAt": "2027-01-01T12:03:16.126487+00:00",
   "items": [
     {
       "title": "Wer sind wir, und wenn ja, wie viele? Über die Möglichkeit kollektiver Identität in pluralen Gesellschaften",
@@ -164,19 +164,19 @@
       }
     },
     {
-      "title": "Kommunikationsfreiheit - Das Recht, die Macht und die Bedingungen offener Diskurse",
-      "url": "https://www.deutschlandfunk.de/das-recht-die-macht-und-die-bedingungen-offener-diskurse-100.html",
-      "description": "Offene Diskurse sind die Bedingung gelingender Demokratie. Und das Recht hat die Aufgabe, Bedingungen herzustellen, die eine freie individuelle und öffentliche Meinungsbildung weitestgehend ermöglichen. Von Valerie Rhein www.deutschlandfunk.de, Essay und Diskurs",
-      "date": "Sat, 03 Oct 2026",
+      "title": "Schlanker Staat, mehr Verwaltung: Das Paradoxon des Bürokratieabbaus",
+      "url": "https://www.deutschlandfunk.de/schlanker-staat-mehr-verwaltung-das-paradox-des-buerokratieabbaus-102.html",
+      "description": "Privatisierung und Wettbewerb im öffentlichen Dienst schaffen oft mehr Bürokratie, als sie abbauen. Das sind die unbeabsichtigten Folgen einer Politik, die staatliche Leistungen stärker am Markt ausrichtet. Von Stefan Kühl",
+      "date": "Fri, 01 Jan 2027",
       "thumbnail": "",
       "videoId": "",
-      "priority": 15,
+      "priority": 14,
       "scoreDetail": {
-        "daily": 10,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 15
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 4,
+        "novelty": 5,
+        "total": 14
       }
     },
     {

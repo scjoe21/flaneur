@@ -1,7 +1,7 @@
 {
   "sourceId": "the-point",
   "sourceName": "The Point Magazine",
-  "fetchedAt": "2026-12-27T21:25:56.750550+00:00",
+  "fetchedAt": "2027-01-01T12:03:24.505271+00:00",
   "items": [
     {
       "title": "Good Alienation",
@@ -68,6 +68,22 @@
       }
     },
     {
+      "title": "The Top Ten of 2026",
+      "url": "https://thepointmag.com/general/the-top-ten-of-2026/",
+      "description": "As the year comes to a close, we’re pleased to present our most-read essays of the year. \n The post  The Top Ten of 2026  appeared first on  The Point Magazine .",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 5,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 5
+      }
+    },
+    {
       "title": "Mommy Magic Show",
       "url": "https://thepointmag.com/examined-life/mommy-magic-show/",
       "description": "Before Theranos is called Theranos, reports John Carreyrou, it is called Real-Time Cures, and early employees receive paychecks upon which there has been a misprint: their checks call their place of employment “Real-Time Curses.” \n The post  Mommy Magic Show  appeared first on  The Point Magazine .",
@@ -110,22 +126,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Flowers for Frank",
-      "url": "https://thepointmag.com/criticism/flowers-for-frank/",
-      "description": "The End of History and the Last Man  is famously talked about more than it is read; as a teenager, however, I did not know this, so after seeing it referenced on multiple blogs, I assumed I had to trudge through the thing. \n The post  Flowers for Frank  appeared first on  The Point Magazine .",
-      "date": "Fri, 02 Oct 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5

@@ -1,22 +1,22 @@
 {
   "sourceId": "swr2-wissen",
   "sourceName": "Das Wissen (SWR Kultur)",
-  "fetchedAt": "2026-12-27T21:25:52.750611+00:00",
+  "fetchedAt": "2027-01-01T12:03:19.527363+00:00",
   "items": [
     {
-      "title": "Ein erfülltes Leben – Wie wir Sinn finden",
-      "url": "https://www.swr.de/swrkultur/wissen/ein-erfuelltes-leben-wie-wir-sinn-finden-100.html",
-      "description": "Ein erfülltes Leben wird oft mit Wohlstand und Gesundheit gleichgesetzt. Aber es ist viel mehr als das. Und das Beste: Man kann es lernen!\nVon Jeanette Schindler (SWR 2026)\nManuskript und mehr zu Sendung:\nhttp://swr.li/ein-erfuelltes-leben\nHörtipp:\nDankbar sein – Ein gesundes Gefühl\nhttps://www.ardsounds.de/episode/urn:ard:episode:38debcfd0abd0286/\nPodcast-Tipp:\nDanke, gut. Der COSMO Podcast über Pop und Psyche\nhttps://1.ard.de/danke_gut?=pdw\nBei Fragen und Anregungen schreibt uns:\ndaswissen@swr",
-      "date": "Wed, 23 Dec 2026",
+      "title": "Die Geschichte des Ich – Von der Selbstbefreiung zur Selbstoptimierung",
+      "url": "https://www.swr.de/swrkultur/wissen/die-geschichte-des-ich-von-der-selbstbefreiung-zur-selbstoptimierung-100.html",
+      "description": "Die Idee, dass es so etwas gibt wie ein \"wahres\" Ich, ist weit verbreitet. Um glücklich zu sein, müssten wir das \"eigentliche\" Ich entdecken, verwirklichen, \"optimieren\".",
+      "date": "Fri, 1 Jan 2027 ",
       "thumbnail": "",
       "videoId": "",
-      "priority": 30,
+      "priority": 39,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 4,
+        "novelty": 10,
+        "total": 39
       }
     },
     {
@@ -52,38 +52,6 @@
       }
     },
     {
-      "title": "Kirche zu verkaufen – Wie leere Gotteshäuser umgenutzt werden",
-      "url": "https://www.swr.de/swrkultur/wissen/kirche-zu-verkaufen-wie-leere-gotteshaeuser-umgenutzt-werden-100.html",
-      "description": "Perfektionismus gilt oft als “positive Schwäche”, mit der manche sogar kokettieren. Dabei kann Perfektionismus belasten. Doch wir können lernen, \"gut genug\" zu sein.",
-      "date": "Wed, 16 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
-      "title": "Psyche, Pickel, Perfektion – Was Hirn und Haut verbindet",
-      "url": "https://www.swr.de/swrkultur/wissen/psyche-pickel-perfektion-was-hirn-und-haut-verbindet-100.html",
-      "description": "Warum reagiert die Haut auf seelische Belastungen mit Juckreiz, Rötungen oder Entzündungen? Und wie kann die Verbindung von Psyche und Haut in der Therapie berücksichtigt werden?",
-      "date": "Sun, 13 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 25,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 25
-      }
-    },
-    {
       "title": "Intelligenz, Intuition, Rechenleistung? – Was zum Verstehen nötig ist",
       "url": "https://www.swr.de/swrkultur/wissen/intelligenz-intuition-rechenleistung-was-zum-verstehen-noetig-ist-100.html",
       "description": "KI löst Matheprobleme, die jahrhundertelang ungelöst blieben. In Chemie und Physik findet KI inzwischen Lösungen, die kein Mensch wirklich versteht. Doch was heißt \"verstehen\"?",
@@ -100,35 +68,35 @@
       }
     },
     {
-      "title": "Verfassungskrise in Polen – Wie der Streit um die Justiz das Land lähmt",
-      "url": "https://www.swr.de/swrkultur/wissen/verfassungskrise-in-polen-wie-der-streit-um-die-justiz-das-land-laehmt-100.html",
-      "description": "Ende Oktober 2026 kam es in Warschau vor dem Verfassungsgericht zu Protesten und Tumulten. Die politischen Parteien sind über Gericht und Richter tief zerstritten und eine Lösung nicht in Sicht.",
-      "date": "Tue, 15 Dec 2026",
+      "title": "Ein erfülltes Leben – Wie wir Sinn finden",
+      "url": "https://www.swr.de/swrkultur/wissen/ein-erfuelltes-leben-wie-wir-sinn-finden-100.html",
+      "description": "Ein erfülltes Leben wird oft mit Wohlstand und Gesundheit gleichgesetzt. Aber es ist viel mehr als das. Und das Beste: Man kann es lernen!",
+      "date": "Wed, 23 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 20,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 15,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
         "total": 20
       }
     },
     {
-      "title": "Die Chemie des Kochens – Warum wir Speisen dünsten, braten, grillen",
-      "url": "https://www.swr.de/swrkultur/wissen/die-chemie-des-kochens-warum-wir-speisen-duensten-braten-grillen-100.html",
-      "description": "Hinter dem Kochen stecken chemische Prozesse. Wer sie kennt, bereitet Speisen nicht nur aromatischer zu, sondern auch gesünder und bekömmlicher – und tut etwas für die Psyche.",
-      "date": "Fri, 11 Dec 2026",
+      "title": "Tee in der Weltgeschichte (2/2) – Teekriege und die Macht der Tee-Nationen",
+      "url": "https://www.swr.de/swrkultur/wissen/tee-in-der-weltgeschichte-teekriege-und-die-macht-der-tee-nationen-100.html",
+      "description": "Im 19. Jahrhundert verstärkt Großbritannien den Teehandel mit China. Doch das ging nicht gut. Die Folge waren die Opiumkriege – und der Aufbau Indiens zur Tee-Nation.",
+      "date": "Mon, 28 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
-        "daily": 20,
-        "phil": 0,
+        "daily": 10,
+        "phil": 5,
         "flaneur": 0,
         "novelty": 0,
-        "total": 20
+        "total": 15
       }
     },
     {
@@ -145,6 +113,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 15
+      }
+    },
+    {
+      "title": "Selbstbestimmt im Alter – Wohnen und Pflege anders gestalten",
+      "url": "https://www.swr.de/swrkultur/wissen/selbstbestimmt-im-alter-wohnen-und-pflege-anders-gestalten-100.html",
+      "description": "Der Pflegenotstand ist groß. Manche setzen auf Nachbarschaftshilfe oder Zeitkonten, bei denen ehrenamtliche Arbeitsstunden für Hilfe im Alter angespart werden. Echte Alternativen?",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 10,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 10
       }
     },
     {
@@ -180,16 +164,16 @@
       }
     },
     {
-      "title": "Obdachlosigkeit – Was Städte dagegen tun können",
-      "url": "https://www.swr.de/swrkultur/wissen/obdachlosigkeit-was-staedte-dagegen-tun-koennen-100.html",
-      "description": "Die beste Strategie gegen Obdachlosigkeit: sie zu verhindern. Kommunen können Menschen helfen, wenn der Verlust der Wohnung droht. Neben Wohnraum brauchen Obdachlose Sinn im Leben.",
-      "date": "Thu, 10 Dec 2026",
+      "title": "Tee in der Weltgeschichte (1/2) – Von der Seidenstraße bis zur Boston Tea Party",
+      "url": "https://www.swr.de/swrkultur/wissen/tee-in-der-weltgeschichte-von-der-seidenstrasse-bis-zur-boston-tea-party-100.html",
+      "description": "Tee gehört zu den Stoffen, die die Welt geprägt haben. Der Handel mit Tee verband Asien und Europa. Der Streit um Tee wiederum beschleunigte die Gründung der USA.",
+      "date": "Mon, 28 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 9,
       "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
+        "daily": 5,
+        "phil": 0,
         "flaneur": 4,
         "novelty": 0,
         "total": 9
@@ -209,6 +193,22 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 5
+      }
+    },
+    {
+      "title": "Feuerwerk – Zwischen Spektakel und Böllerverbot",
+      "url": "https://www.swr.de/swrkultur/wissen/feuerwerk-zwischen-spektakel-und-verbotsdebatte-100.html",
+      "description": "Ein Feuerwerk kann ein Kunstwerk sein. Dafür ist eine Ausbildung nötig. An Silvester wird an vielen Orten einfach nur geböllert und geknallt.",
+      "date": "Thu, 31 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {

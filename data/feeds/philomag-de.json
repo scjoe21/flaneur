@@ -1,24 +1,8 @@
 {
   "sourceId": "philomag-de",
   "sourceName": "Philosophie Magazin (Deutschland)",
-  "fetchedAt": "2026-12-27T21:25:32.407315+00:00",
+  "fetchedAt": "2027-01-01T12:02:48.066331+00:00",
   "items": [
-    {
-      "title": "Weihnachten als Atmosphärenfest",
-      "url": "https://www.philomag.de/artikel/weihnachten-als-atmosphaerenfest",
-      "description": "Warum feiern wir Weihnachten? Ist es schlicht eine religiöse Tradition, die kapitalistisch vereinnahmt wurde? Unser Autor meint: Das Besondere des Fests liegt in einer selbstbezüglichen Besinnlichkeit.",
-      "date": "Fri, 18 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 25,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
     {
       "title": "Die Kraft des Weihnachtsglücks",
       "url": "https://www.philomag.de/artikel/die-kraft-des-weihnachtsgluecks",
@@ -33,6 +17,70 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 25
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-6",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Charlotte Ruble.",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-5",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben.",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-4",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Antonia Siebeck.",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
+      }
+    },
+    {
+      "title": "Empfehlungen aus der Redaktion",
+      "url": "https://www.philomag.de/artikel/empfehlungen-aus-der-redaktion-3",
+      "description": "Das turbulente Jahr 2026 neigt sich dem Ende zu. Um es philosophisch ausklingen zu lassen, versammelt die Redaktion ihre Blütenlese, die sie dieses Jahr inspiriert, zum Nachdenken angeregt und nachhaltig begleitet haben. Heute: Das persönliche Best of 2026 von Jana C. Glaese.",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 19,
+      "scoreDetail": {
+        "daily": 5,
+        "phil": 10,
+        "flaneur": 4,
+        "novelty": 0,
+        "total": 19
       }
     },
     {
@@ -100,10 +148,10 @@
       }
     },
     {
-      "title": "Eine Antikolonialistin?",
-      "url": "https://www.philomag.de/artikel/eine-antikolonialistin",
-      "description": "Beauvoir beklagte nicht nur die Unterdrückung der Frau, sondern engagierte sich auch gegen Rassismus und Kolonialismus. Doch wie weit reichte ihr Blick? Zwei Perspektiven.",
-      "date": "Fri, 18 Dec 2026",
+      "title": "Wie die Welt feiert",
+      "url": "https://www.philomag.de/artikel/wie-die-welt-feiert",
+      "description": "Festivals, religiöse Rituale, Volksfeste … Überall auf der Welt singen und tanzen Menschen, um die Toten, die Gottheiten und ihre eigenen Ursprünge zu feiern. Eine Reise in die Vorstellungswelten Japans, Neuguineas und Uruguays.",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
@@ -116,16 +164,16 @@
       }
     },
     {
-      "title": "Feminismus ohne Frauen",
-      "url": "https://www.philomag.de/artikel/feminismus-ohne-frauen",
-      "description": "Dem akademischen Queerfeminismus scheint das weibliche Subjekt abhandenzukommen. Wie Beauvoir dabei helfen kann, es wiederzugewinnen.",
-      "date": "Thu, 17 Dec 2026",
+      "title": "Schreiben als Existenzial – Vor hundert Jahren starb Rainer Maria Rilke",
+      "url": "https://www.philomag.de/artikel/schreiben-als-existenzial-vor-hundert-jahren-starb-rainer-maria-rilke",
+      "description": "Mit einem feinfühligen Sensorium verdichtete Rainer Maria Rilke existenzielle Grundmotive des menschlichen Lebens in einem Werk, dem gleichsam ein Appell zur Selbstformung innewohnt. Jene künstlerische Haltung verfolgte Rilke in seinem eigenen Leben, in welchem das Schreiben als Konstante und unbedingte Haltung figurierte. Vor hundert Jahren starb der Dichter.",
+      "date": "Tue, 29 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 15,
       "scoreDetail": {
-        "daily": 15,
-        "phil": 0,
+        "daily": 0,
+        "phil": 15,
         "flaneur": 0,
         "novelty": 0,
         "total": 15
@@ -145,54 +193,6 @@
         "flaneur": 0,
         "novelty": 0,
         "total": 10
-      }
-    },
-    {
-      "title": "Lori Jo Marso: „Beauvoir eröffnet das Potenzial für kollektiven Widerstand“",
-      "url": "https://www.philomag.de/artikel/lori-jo-marso-beauvoir-eroeffnet-das-potenzial-fuer-kollektiven-widerstand",
-      "description": "Bisweilen wird Beauvoir als weiße und bürgerliche Theoretikerin abgetan. Im Gespräch erläutert Lori Marso, dass ihr politisches Denken umfassender war. Es trägt zum Verständnis verschiedener Formen der Unterdrückung bei – auch heute.",
-      "date": "Mon, 21 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Alexander Kluge über das Glück",
-      "url": "https://www.philomag.de/artikel/alexander-kluge-ueber-das-glueck",
-      "description": "",
-      "date": "Sun, 20 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 10,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 10
-      }
-    },
-    {
-      "title": "Dune 3 – Gespiegelte Sehnsüchte",
-      "url": "https://www.philomag.de/artikel/dune-3-gespiegelte-sehnsuechte",
-      "description": "Mit  Dune  hat Regisseur Denis Villeneuve eine monumentale Trilogie geschaffen. Mit dem letzten, heute erscheinenden Teil nimmt Villeneuve die Erwartungen und Sehnsüchte in den Blick, die messianische Führerfiguren erfüllen, und fragt im gleichen Zuge danach, was es heißt, ein Mensch zu sein.",
-      "date": "Thu, 17 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 9,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
-        "flaneur": 4,
-        "novelty": 0,
-        "total": 9
       }
     },
     {

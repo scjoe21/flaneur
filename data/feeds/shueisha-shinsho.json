@@ -1,7 +1,7 @@
 {
   "sourceId": "shueisha-shinsho",
   "sourceName": "Shueisha Shinsho Plus",
-  "fetchedAt": "2026-12-27T21:26:01.033808+00:00",
+  "fetchedAt": "2027-01-01T12:03:28.894148+00:00",
   "items": [
     {
       "title": "「未来が見える」と「その未来を望む」は別の話——構造を知ることは、なぜ希望になるのか",
@@ -54,7 +54,7 @@
     {
       "title": "第３回　編集の未来：松岡正剛を継承するために",
       "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38341",
-      "description": "吉村　田中優子さんとの対話では、「方法としての政治」というキーワードがありました。先ほども、優子さんは憲法を編集と重ねて語っていらっしゃいましたし、常日頃からジェンダー問題、女性問題についても発言されていますが、それもす […]",
+      "description": "吉村　田中優子さんとの対話では、「方法としての政治」というキーワードがありました。先ほども、優子さんは憲法を編集と重ねて語っていらっしゃいましたし（第２回参照）、常日頃からジェンダー問題、女性問題についても発言されていま […]",
       "date": "Fri, 25 Dec 2026",
       "thumbnail": "",
       "videoId": "",
@@ -68,19 +68,83 @@
       }
     },
     {
-      "title": "３Ｋから３Ｃへ　シブヤのライバルに昇格した池袋【前編】",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/makaizou_tokyo/38169",
-      "description": "ロンドン、パリ、ニューヨークは、鉄道の発達が都市の発展に直結したものである。東京もしかりだ。　しかし、それら欧米の都市と比べた時に、東京だけが持つ、極めてユニークな特徴がある。「渋谷」「新宿」「池袋」という私鉄三大ター […]",
-      "date": "Thu, 24 Dec 2026",
+      "title": "遥かなる帰郷の道（下）",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/sanga_manshukokugun/38421",
+      "description": "日本の降伏とともに、東北では国民党と共産党の勢力争いが始まっていた。ソ連軍が進駐し、国民政府による東北接収は、思うようには進まない。国民党軍の進出が遅れるあいだに、共産党軍は東北への部隊派遣を着々と進めていた。 　施に […]",
+      "date": "Thu, 31 Dec 2026",
       "thumbnail": "",
       "videoId": "",
-      "priority": 4,
+      "priority": 0,
       "scoreDetail": {
         "daily": 0,
         "phil": 0,
-        "flaneur": 4,
+        "flaneur": 0,
         "novelty": 0,
-        "total": 4
+        "total": 0
+      }
+    },
+    {
+      "title": "遥かなる帰郷の道（上）",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/sanga_manshukokugun/38417",
+      "description": "1945年8月15日、正午。 　ラジオが、日本の無条件降伏を告げた。 　そのとき、満洲国軍の少尉・施(し)明(めい)儒(じゅ)（31歳）は、河北省東部（冀(き)東(とう)）の榛(しん)子(し)鎮(ちん)にいた。故郷の吉 […]",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "化け物退治から生まれ変わりへ―稲生平太郎と小谷田勝五郎",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/atsutane/38412",
+      "description": "寛延二年（一七四九年）のこと。備後国三次みよし藩（現・広島県三次市）に暮らす一六歳の少年・稲生平太郎（幼名、後に武太夫と改名、七代目稲生忠左衛門正令いのうちゅうざえもんまさよし[1]）が、三〇日間にわたって次々と現れる […]",
+      "date": "Wed, 30 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "西島大介インタビュー「世の中の役に立たないものこそ、芸術になる―漫画・音楽・ゲームを横断して辿り着いた『アートのきざし』理論」",
+      "url": "https://shinsho-plus.shueisha.co.jp/interview/daisuke_ishizima/38401",
+      "description": "―『アートのきざし』の連載と講座のお話に入る前に、西島さんのキャリアについて伺えればと思います。ご本人から、デビューから現在に至るまでの漫画家としての歩みをお聞かせください。 2004年に早川書房から雑誌連載を経ず、いき […]",
+      "date": "Tue, 29 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "お笑いは流行っていないのに、M-1は漫才師に何の夢を見せるのか",
+      "url": "https://shinsho-plus.shueisha.co.jp/column/manzai_m/38395",
+      "description": "M-1はその年の「漫才見本市」として長く機能していた。たとえばそれぞれの漫才は「しゃべくり漫才」「コント漫才」「システム漫才」などとカテゴライズされ、決勝においてはこれらさまざまなバリエーションの漫才を集め、「この漫才師 […]",
+      "date": "Mon, 28 Dec 2026",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
       }
     },
     {
@@ -88,70 +152,6 @@
       "url": "https://shinsho-plus.shueisha.co.jp/column/hara_giants/38367",
       "description": "2012年春、通算9シーズン目を迎えた原体制は、最大の危機を迎えていた。 　開幕を目前に控えた3月15日に朝日新聞が、巨人の「契約金超過」問題を一面トップで報じた。1997年から2004年にかけて、球界で申し合わせた新 […]",
       "date": "Fri, 25 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "第２回　編集を生きる：フラジャイルを抱えて自分が変わる",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38339",
-      "description": "吉村　９人のみなさんとの対話が少しずつ重なりながら、『松岡正剛論』は続いていくわけですが、康代学匠の章では、「フラジャイル」という松岡正剛のキーワードが出てきました。康代学匠が、松岡正剛の言葉の中でも、「フラジャイル」に […]",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "囲い込まれていく好奇心・知識・注意",
-      "url": "https://shinsho-plus.shueisha.co.jp/column/tadashi_tamura/38365",
-      "description": "この連載（『知ることはあなたの世界をどう変えるのか』）では、これまでさまざまなアプローチで「知ること」について考えてきた。 　なにかについて知る。それは一定の記憶容量を持った（自分という）容器のなかに情報を詰めこんでい […]",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "第１回　編集とは何か：主体性、震災、日本語をめぐって",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/tanaka_inoue_suzuki_yoshimura/38337",
-      "description": "吉村　まずは田中優子さんに伺いたいと思います。この『松岡正剛論』の田中優子さんによる序論および第一章は、松岡正剛の核心は「主体性を超えることだ」というところから話が始まるんですよね。優子さんがその点を特に強調されていると […]",
-      "date": "Thu, 24 Dec 2026",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 0,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 0,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 0
-      }
-    },
-    {
-      "title": "「長女だから継ぐ」を経済学はどう説明するか〜日本のファミリービジネスにある「家」という構造",
-      "url": "https://shinsho-plus.shueisha.co.jp/interview/ootuka_yasukawa/38110",
-      "description": "構成／井尾淳子　撮影／織田桂子 ——お二人は、一橋大学経済学部の同級生だったと聞いています。当時から交流があったのでしょうか。 安川　いえ、当時、交流はなかったんです。一橋の経済学部は、たしか一学年250人くらいでしたか […]",
-      "date": "Thu, 24 Dec 2026",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,

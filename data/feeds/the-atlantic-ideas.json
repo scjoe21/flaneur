@@ -1,61 +1,45 @@
 {
   "sourceId": "the-atlantic-ideas",
   "sourceName": "The Atlantic — Ideas",
-  "fetchedAt": "2026-12-27T21:25:45.754878+00:00",
+  "fetchedAt": "2027-01-01T12:03:11.266217+00:00",
   "items": [
     {
-      "title": "How to Make Free Health Care Make Sense",
-      "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/?utm_source=feed",
+      "title": "How the South Swallowed Higher Education",
+      "url": "https://www.theatlantic.com/ideas/2026/12/southern-public-universities-enrollment/689937/?utm_source=feed",
       "description": "",
-      "date": "2026-12-23",
+      "date": "2026-12-31",
       "thumbnail": "",
       "videoId": "",
-      "priority": 20,
+      "priority": 15,
       "scoreDetail": {
         "daily": 15,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 20
-      }
-    },
-    {
-      "title": "The Questions Trump Needs to Ask Before Invading Cuba",
-      "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba/689981/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-27",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 0,
-        "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Your AI Agent Isn’t Working for You",
-      "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed",
-      "description": "",
-      "date": "2026-12-26",
-      "thumbnail": "",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
         "phil": 0,
         "flaneur": 0,
         "novelty": 0,
-        "total": 5
+        "total": 15
       }
     },
     {
-      "title": "The Demographic Crisis Comes for Colleges",
-      "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/?utm_source=feed",
+      "title": "Why Did Trump Strike Cuba Now?",
+      "url": "https://www.theatlantic.com/ideas/2026/12/five-explanations-what-trump-just-did-cuba/689983/?utm_source=feed",
       "description": "",
-      "date": "2026-12-22",
+      "date": "2026-12-28",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 15,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 15
+      }
+    },
+    {
+      "title": "Workers Aren’t Ready for What’s About to Happen to Their Jobs",
+      "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-30",
       "thumbnail": "",
       "videoId": "",
       "priority": 5,
@@ -68,10 +52,10 @@
       }
     },
     {
-      "title": "The $1,915 Hair Appointment",
-      "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
+      "title": "Photographs Do Not Exist Anymore",
+      "url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/?utm_source=feed",
       "description": "",
-      "date": "2026-12-27",
+      "date": "2027-01-01",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -84,10 +68,10 @@
       }
     },
     {
-      "title": "The Misunderstood Story of Two of America’s Most Famous Songs",
-      "url": "https://www.theatlantic.com/ideas/2026/12/irving-berlin-woody-guthrie/689965/?utm_source=feed",
+      "title": "Zelensky Has News for Trump’s Negotiators",
+      "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/?utm_source=feed",
       "description": "",
-      "date": "2026-12-25",
+      "date": "2026-12-31",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -100,10 +84,10 @@
       }
     },
     {
-      "title": "At Least We’re Not Fighting About Starbucks Cups Anymore",
-      "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+      "title": "Russia Is Fighting Dirty—With America’s Help",
+      "url": "https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?utm_source=feed",
       "description": "",
-      "date": "2026-12-24",
+      "date": "2026-12-31",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -116,10 +100,10 @@
       }
     },
     {
-      "title": "Trump’s Time Tax",
-      "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
+      "title": "Regime Change in Cuba Just Got Harder",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed",
       "description": "",
-      "date": "2026-12-24",
+      "date": "2026-12-30",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -132,10 +116,10 @@
       }
     },
     {
-      "title": "Christianity Is Becoming a Minority Religion",
-      "url": "https://www.theatlantic.com/ideas/2026/12/christianity-minority-religion/689896/?utm_source=feed",
+      "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+      "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
       "description": "",
-      "date": "2026-12-24",
+      "date": "2026-12-30",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -148,10 +132,10 @@
       }
     },
     {
-      "title": "Trusting God Through the Fire",
-      "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
+      "title": "Trump Promises Regime Change Without the Hard Parts",
+      "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed",
       "description": "",
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -164,10 +148,10 @@
       }
     },
     {
-      "title": "The Shame of the Christian Right",
-      "url": "https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed",
+      "title": "Trump’s Motives in Cuba Are Obviously Suspect",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
       "description": "",
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -180,10 +164,10 @@
       }
     },
     {
-      "title": "The Second Second Amendment",
-      "url": "https://www.theatlantic.com/ideas/2026/12/milwaukee-shooting-gun-control/689915/?utm_source=feed",
+      "title": "A Partly Convincing Rationale for the Cuba Attack",
+      "url": "https://www.theatlantic.com/ideas/2026/12/partly-convincing-rationale-cuba-attack/689990/?utm_source=feed",
       "description": "",
-      "date": "2026-12-23",
+      "date": "2026-12-29",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -196,10 +180,10 @@
       }
     },
     {
-      "title": "The Booing of J. D. Vance Wasn’t Funny",
-      "url": "https://www.theatlantic.com/ideas/2026/12/jd-vance-mcentee-2028-republican/689923/?utm_source=feed",
+      "title": "The Island That Beckons to Cranks and Scientists Alike",
+      "url": "https://www.theatlantic.com/ideas/2026/12/easter-island-collapse-mystery/689925/?utm_source=feed",
       "description": "",
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -212,10 +196,10 @@
       }
     },
     {
-      "title": "Security Clearances Aren’t What They Used to Be",
-      "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/?utm_source=feed",
+      "title": "Remember the Maine",
+      "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
       "description": "",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
@@ -228,10 +212,26 @@
       }
     },
     {
-      "title": "At the Funeral of Jacky Liang",
-      "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-funeral-new-york/689892/?utm_source=feed",
+      "title": "Trump’s One Moment of Inadvertent Candor",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-press-conference/689985/?utm_source=feed",
       "description": "",
-      "date": "2026-12-21",
+      "date": "2026-12-28",
+      "thumbnail": "",
+      "videoId": "",
+      "priority": 0,
+      "scoreDetail": {
+        "daily": 0,
+        "phil": 0,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 0
+      }
+    },
+    {
+      "title": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+      "url": "https://www.theatlantic.com/ideas/2026/12/trump-jfk-cuba/689984/?utm_source=feed",
+      "description": "",
+      "date": "2026-12-28",
       "thumbnail": "",
       "videoId": "",
       "priority": 0,
