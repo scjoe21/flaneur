@@ -1,282 +1,6 @@
 {
   "weeks": [
     {
-      "week": "2026-W28",
-      "tags": [
-        "어리석음",
-        "치폴라",
-        "인간본성",
-        "기억",
-        "정체성",
-        "유아기",
-        "내부조사",
-        "정의",
-        "권력구조",
-        "AI 관계",
-        "친밀감",
-        "외로움",
-        "집중",
-        "무위",
-        "도가철학",
-        "죽음",
-        "존엄",
-        "삶의 마무리",
-        "완결 거부",
-        "스트리밍 소비",
-        "부정성",
-        "플랫폼 경제",
-        "데이터 착취",
-        "맥켄지 워크",
-        "동물 복지",
-        "에우다이모니아",
-        "행복의 기준",
-        "부르디외",
-        "아비투스",
-        "계층과 선택",
-        "애도",
-        "조상",
-        "관계",
-        "실존주의",
-        "선택의 불안",
-        "자유",
-        "천재 신화",
-        "지식의 위계",
-        "지적 삶",
-        "사랑의 인식론",
-        "취약성",
-        "누스바움",
-        "전문가 신화",
-        "확신의 위험",
-        "인식론적 겸손"
-      ],
-      "articles": [
-        {
-          "title": "어리석음에도 법칙이 있다",
-          "summary": "나쁜 의도 없이도 세상을 망치는 사람들—멍청함은 생각보다 훨씬 위험하다",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "어리석음",
-            "치폴라",
-            "인간본성"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=g7LyRp_KJ8c",
-          "originalTitle": "LES LOIS DE LA STUPIDITÉ"
-        },
-        {
-          "title": "우리는 왜 유아기를 기억하지 못하는가",
-          "summary": "존재했지만 기억에 없는 시간—그 공백은 '나'에 대해 무엇을 말하는가",
-          "philosopher": "존 로크 (John Locke)",
-          "philosophers": [
-            "존 로크 (John Locke)",
-            "리쾨르 (Paul Ricoeur)"
-          ],
-          "tags": [
-            "기억",
-            "정체성",
-            "유아기"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/amnesie-infantile-pourquoi-navons-nous-aucun-souvenir-avant-lage-de-2-3-ans",
-          "originalTitle": "\"Amnésie infantile\" : pourquoi n’avons-nous aucun souvenir avant l'âge de 2-3 ans ?"
-        },
-        {
-          "title": "기업 내부 조사라는 이름의 정의",
-          "summary": "회사가 스스로 조사하고 스스로 판결한다—그 결과를 우리는 믿을 수 있는가?",
-          "philosopher": "리쾨르 (Paul Ricoeur)",
-          "philosophers": [
-            "리쾨르 (Paul Ricoeur)"
-          ],
-          "tags": [
-            "내부조사",
-            "정의",
-            "권력구조"
-          ],
-          "sourceUrl": "https://www.philomag.com/articles/les-enquetes-internes-en-entreprise-fragile-instrument-de-justice",
-          "originalTitle": "Les enquêtes internes en entreprise, fragile instrument de justice"
-        },
-        {
-          "title": "AI 친구와 4일을 보내면 무슨 일이 일어나는가",
-          "summary": "앱 하나로 생긴 '친구'—그 관계는 우리에게 무엇을 말해주는가?",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "AI 관계",
-            "친밀감",
-            "외로움"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=SpsgpbS4qEI",
-          "originalTitle": "Selbstexperiment: Können wir mit einer KI befreundet sein?| NANO"
-        },
-        {
-          "title": "소의 뼈를 가르는 칼—집중이란 무엇인가",
-          "summary": "완전한 몰입의 순간, 우리는 어디에 있는가?",
-          "philosopher": "장자 (Zhuangzi)",
-          "philosophers": [
-            "장자 (Zhuangzi)"
-          ],
-          "tags": [
-            "집중",
-            "무위",
-            "도가철학"
-          ],
-          "sourceUrl": "https://www.philomag.de/artikel/von-der-kunst-ochsen-zu-zerteilen",
-          "originalTitle": "Von der Kunst, Ochsen zu zerteilen"
-        },
-        {
-          "title": "우리는 어떻게 죽을 것인가",
-          "summary": "죽음을 연구한 사람이 말하는, 잘 죽는다는 것의 의미",
-          "philosopher": "하이데거 (Martin Heidegger)",
-          "philosophers": [
-            "하이데거 (Martin Heidegger)"
-          ],
-          "tags": [
-            "죽음",
-            "존엄",
-            "삶의 마무리"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=l0eNcB3ELSA",
-          "originalTitle": "Wie sieht die Zukunft des Sterbens aus? | Sternstunde Philosophie | SRF Kultur"
-        },
-        {
-          "title": "끝나지 않는 이야기의 철학",
-          "summary": "스트리밍 시대, 우리는 왜 모든 것이 계속되기를 원하는가?",
-          "philosopher": "헤겔 (Hegel)",
-          "philosophers": [
-            "헤겔 (Hegel)"
-          ],
-          "tags": [
-            "완결 거부",
-            "스트리밍 소비",
-            "부정성"
-          ],
-          "sourceUrl": "https://www.iltascabile.com/linguaggi/niente-e-davvero-finito-anche-se-netflix-dice-il-contrario/",
-          "originalTitle": "Niente è davvero finito (anche se Netflix dice il contrario)"
-        },
-        {
-          "title": "자본주의 이후, 더 나쁜 무언가",
-          "summary": "우리가 사는 체제가 자본주의가 아니라면, 그것은 무엇인가?",
-          "philosopher": "마르크스 (Karl Marx)",
-          "philosophers": [
-            "마르크스 (Karl Marx)"
-          ],
-          "tags": [
-            "플랫폼 경제",
-            "데이터 착취",
-            "맥켄지 워크"
-          ],
-          "sourceUrl": "https://not.neroeditions.com/disfare-la-macchina/",
-          "originalTitle": "Disfare la macchina"
-        },
-        {
-          "title": "동물도 행복할 권리가 있는가",
-          "summary": "고통 없음이 곧 행복인가—동물 복지가 던지는 불편한 철학적 질문",
-          "philosopher": "아리스토텔레스 (Aristotle)",
-          "philosophers": [
-            "아리스토텔레스 (Aristotle)",
-            "피터 싱어 (Peter Singer)"
-          ],
-          "tags": [
-            "동물 복지",
-            "에우다이모니아",
-            "행복의 기준"
-          ],
-          "sourceUrl": "https://www.iltascabile.com/scienze/ricerca-felicita-animale/",
-          "originalTitle": "La ricerca della felicità animale"
-        },
-        {
-          "title": "우리는 정말 자유롭게 행동하는가",
-          "summary": "몸에 새겨진 사회의 규칙—우리가 선택이라 믿는 것의 정체",
-          "philosopher": "부르디외 (Pierre Bourdieu)",
-          "philosophers": [
-            "부르디외 (Pierre Bourdieu)"
-          ],
-          "tags": [
-            "부르디외",
-            "아비투스",
-            "계층과 선택"
-          ],
-          "sourceUrl": "https://psyche.co/videos/the-hidden-rules-of-the-game-that-dictate-how-we-navigate-the-world",
-          "originalTitle": "Pierre Bourdieu: habitus"
-        },
-        {
-          "title": "왜 우리는 죽은 이에게 말을 거는가",
-          "summary": "아무도 듣지 않는 곳을 향해 말할 때, 우리는 무엇과 연결되는가",
-          "philosopher": "",
-          "philosophers": [],
-          "tags": [
-            "애도",
-            "조상",
-            "관계"
-          ],
-          "sourceUrl": "https://psyche.co/ideas/why-you-should-talk-to-your-dead-ancestors",
-          "originalTitle": "Why you should talk to your dead ancestors"
-        },
-        {
-          "title": "선택의 고통: 자유는 왜 무거운가",
-          "summary": "전쟁의 폐허 위에서 사르트르가 던진 질문—자유는 선물인가, 형벌인가?",
-          "philosopher": "사르트르 (Jean-Paul Sartre)",
-          "philosophers": [
-            "사르트르 (Jean-Paul Sartre)"
-          ],
-          "tags": [
-            "실존주의",
-            "선택의 불안",
-            "자유"
-          ],
-          "sourceUrl": "https://aeon.co/essays/re-reading-sartres-lecture-existentialism-is-a-humanism",
-          "originalTitle": "The anguish of choice"
-        },
-        {
-          "title": "천재 신화가 지우는 사람들",
-          "summary": "학위도 명함도 없는 곳에서 철학이 살아 숨쉰다면, 우리는 지식을 어디서 찾아야 하는가?",
-          "philosopher": "플라톤 (Plato)",
-          "philosophers": [
-            "플라톤 (Plato)",
-            "한나 아렌트 (Hannah Arendt)"
-          ],
-          "tags": [
-            "천재 신화",
-            "지식의 위계",
-            "지적 삶"
-          ],
-          "sourceUrl": "https://bigthink.com/series/full-interview/myth-of-genius/",
-          "originalTitle": "The myth of genius, and who it intentionally leaves out"
-        },
-        {
-          "title": "사랑을 안다고 말할 수 있는가",
-          "summary": "사랑한다는 확신이 흔들릴 때, 그 흔들림은 배신인가 진실인가?",
-          "philosopher": "누스바움 (Martha Nussbaum)",
-          "philosophers": [
-            "누스바움 (Martha Nussbaum)",
-            "플라톤 (Plato)"
-          ],
-          "tags": [
-            "사랑의 인식론",
-            "취약성",
-            "누스바움"
-          ],
-          "sourceUrl": "https://www.themarginalian.org/2026/06/30/martha-nussbaum-loves-knowledge/",
-          "originalTitle": "How Do You Know That You Love Somebody? Philosopher Martha Nussbaum’s Incompleteness Theorem of the Heart’s Truth, from Plato to Proust"
-        },
-        {
-          "title": "전문가를 맹신할 때 우리는 무엇을 잃는가",
-          "summary": "자신 있는 목소리가 틀렸을 때, 우리는 왜 그것을 미리 알아채지 못했는가?",
-          "philosopher": "소크라테스 (Socrates)",
-          "philosophers": [
-            "소크라테스 (Socrates)",
-            "이사야 벌린 (Isaiah Berlin)"
-          ],
-          "tags": [
-            "전문가 신화",
-            "확신의 위험",
-            "인식론적 겸손"
-          ],
-          "sourceUrl": "https://www.youtube.com/watch?v=_7bYBL29M6U",
-          "originalTitle": "The Hedgehog Theory: Why Your Favorite Smart Person Is (Probably) Full of Sh*t"
-        }
-      ]
-    },
-    {
       "week": "2026-W29",
       "tags": [
         "윤리적 이기주의",
@@ -7270,6 +6994,283 @@
           ],
           "sourceUrl": "https://kangaeruhito.jp/article/764588",
           "originalTitle": "第６回　ルッコラの野性"
+        }
+      ]
+    },
+    {
+      "week": "2027-W01",
+      "tags": [
+        "환대",
+        "이민",
+        "타자성",
+        "결정",
+        "실천적 지혜",
+        "신중함",
+        "쾌락주의",
+        "실존적 불안",
+        "고대 철학",
+        "역사 서사",
+        "게임",
+        "기억",
+        "도시와 농촌",
+        "인정 투쟁",
+        "근대성",
+        "진정성",
+        "자아",
+        "자기최적화",
+        "삶의 긍정",
+        "소망",
+        "내면의 힘",
+        "시민 불복종",
+        "양심",
+        "도덕적 책임",
+        "상상력",
+        "판타지",
+        "의미 만들기",
+        "어포던스",
+        "몸의 지각",
+        "도시 공간",
+        "분노",
+        "카타르시스",
+        "감정조절",
+        "철학사",
+        "지식의 정치학",
+        "이슬람 철학",
+        "몸",
+        "기술",
+        "자기소외",
+        "공감",
+        "디지털 관계",
+        "감정 피로",
+        "시간",
+        "속도",
+        "딥타임",
+        "내면의 목소리",
+        "사유의 다양성",
+        "아나우라리아",
+        "자연 공동체",
+        "문명 거부",
+        "귀농 철학",
+        "디지털 창조물",
+        "기술과 자본",
+        "게임 산업"
+      ],
+      "articles": [
+        {
+          "title": "환대는 왜 다시 정치가 됐는가",
+          "summary": "두려움을 파는 사람들이 득세할 때, 타인을 맞아들인다는 것은 무엇을 의미하는가?",
+          "philosopher": "자크 데리다 (Jacques Derrida)",
+          "tags": [
+            "환대",
+            "이민",
+            "타자성"
+          ],
+          "sourceUrl": "https://theconversation.com/lhospitalite-une-valeur-a-reaffirmer-face-aux-entrepreneurs-de-la-peur-299478",
+          "originalTitle": "L’hospitalité, une valeur à réaffirmer face aux « entrepreneurs de la peur »"
+        },
+        {
+          "title": "결정하는 용기: 신중함이란 무엇인가",
+          "summary": "고대 철학의 프로네시스가 돌아온다—위험을 계산하는 것과 위험을 감수하는 것 사이에서 우리는 어떻게 선택하는가?",
+          "philosopher": "카트린 판 오펠른 (Catherine Van Offelen)",
+          "tags": [
+            "결정",
+            "실천적 지혜",
+            "신중함"
+          ],
+          "sourceUrl": "https://www.radiofrance.fr/franceinter/podcasts/sous-le-soleil-de-platon/sous-le-soleil-de-platon-du-vendredi-01-janvier-2027-9630410",
+          "originalTitle": "Catherine Van Offelen : comment trouver la force de trancher ?"
+        },
+        {
+          "title": "쾌락을 찬미하면서 왜 불안한가",
+          "summary": "행복을 노래한 철학자가 가장 비극적인 목소리로 말한 이유는 무엇인가?",
+          "philosopher": "루크레티우스 (Titus Lucretius Carus)",
+          "tags": [
+            "쾌락주의",
+            "실존적 불안",
+            "고대 철학"
+          ],
+          "sourceUrl": "https://www.radiofrance.fr",
+          "originalTitle": "\"De la nature des choses\" de Lucrèce, en vers et contre tout : Lucrèce, un Épicure version angoissé"
+        },
+        {
+          "title": "게임이 역사를 다시 쓸 때",
+          "summary": "전쟁을 배경으로 한 게임 속 선택들이 우리의 역사 감각을 조용히 바꾸고 있다",
+          "philosopher": "폴 리쾨르 (Paul Ricœur)",
+          "tags": [
+            "역사 서사",
+            "게임",
+            "기억"
+          ],
+          "sourceUrl": "https://www.deutschlandfunk.de/computerspiele-erinnerungskultur-geschichte-ns-serious-games-essay-wilpert-100.html",
+          "originalTitle": "Gamechanger - Computerspiele verändern den Blick auf die Vergangenheit"
+        },
+        {
+          "title": "도시와 농촌, 그 오래된 불신의 뿌리",
+          "summary": "도시인과 농촌인이 서로를 경멸할 때, 그 시선 안에 무엇이 숨어 있는가",
+          "philosopher": "게오르크 짐멜 (Georg Simmel)",
+          "tags": [
+            "도시와 농촌",
+            "인정 투쟁",
+            "근대성"
+          ],
+          "sourceUrl": "https://www.deutschlandfunkkultur.de/babel-gegen-bullerbue-der-ewige-konflikt-zwischen-stadt-und-land-100.html",
+          "originalTitle": "Babel gegen Bullerbü? Der ewige Konflikt zwischen Stadt und Land"
+        },
+        {
+          "title": "나의 '진짜 나'는 존재하는가",
+          "summary": "자기 최적화 시대, '진정한 자아'를 찾으라는 명령은 해방인가 또 다른 감옥인가?",
+          "philosopher": "찰스 테일러 (Charles Taylor)",
+          "tags": [
+            "진정성",
+            "자아",
+            "자기최적화"
+          ],
+          "sourceUrl": "https://www.swr.de/swrkultur/wissen/die-geschichte-des-ich-von-der-selbstbefreiung-zur-selbstoptimierung-100.html",
+          "originalTitle": "Die Geschichte des Ich – Von der Selbstbefreiung zur Selbstoptimierung"
+        },
+        {
+          "title": "최선의 소망이란 무엇인가",
+          "summary": "에티 힐레줌이 극한의 고통 속에서 발견한 삶을 긍정하는 법",
+          "philosopher": "에티 힐레줌 (Etty Hillesum)",
+          "tags": [
+            "삶의 긍정",
+            "소망",
+            "내면의 힘"
+          ],
+          "sourceUrl": "https://www.youtube.com/shorts/GNdn4UpfGf8",
+          "originalTitle": "Il miglior augurio che ci si possa fare (con Etty Hillesum)"
+        },
+        {
+          "title": "불복종은 언제 의무가 되는가",
+          "summary": "법을 어기지 않는 것만으로 양심이 깨끗하다고 말할 수 있는가",
+          "philosopher": "헨리 데이비드 소로 (Henry David Thoreau)",
+          "tags": [
+            "시민 불복종",
+            "양심",
+            "도덕적 책임"
+          ],
+          "sourceUrl": "https://www.youtube.com/shorts/X-w2YB6JTRA",
+          "originalTitle": "\"Disobbedienza civile\" di Henry David Thoreau [Un libro in un minuto #017]"
+        },
+        {
+          "title": "존재하지 않는 것을 보는 이유",
+          "summary": "달 위의 토끼, 드래곤, 마녀—인간은 왜 없는 것을 보려 하는가?",
+          "philosopher": "리치아 트로이시 (Licia Troisi)",
+          "tags": [
+            "상상력",
+            "판타지",
+            "의미 만들기"
+          ],
+          "sourceUrl": "https://www.youtube.com/watch?v=92qi7Z4iG68",
+          "originalTitle": "Perché vediamo cose che NON esistono (e perché ci serve) | Licia Troisi al Cogito Festival"
+        },
+        {
+          "title": "스케이터의 눈으로 세계를 본다",
+          "summary": "몸이 먼저 읽는 공간—스케이터의 시선이 드러내는 지각의 철학",
+          "philosopher": "앤드루 버카레프 (Andrei A. Buckareff)",
+          "tags": [
+            "어포던스",
+            "몸의 지각",
+            "도시 공간"
+          ],
+          "sourceUrl": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye",
+          "originalTitle": "What does it take to see the world with a skater’s eye?"
+        },
+        {
+          "title": "화를 터뜨리면 왜 더 화가 나는가",
+          "summary": "분노를 쏟아낼수록 불이 꺼지기는커녕 더 크게 타오르는 역설",
+          "philosopher": "레너드 버코위츠 (Leonard Berkowitz)",
+          "tags": [
+            "분노",
+            "카타르시스",
+            "감정조절"
+          ],
+          "sourceUrl": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+          "originalTitle": "Why catharsis isn’t the answer to anger"
+        },
+        {
+          "title": "지워진 사상가, 아베로에스의 실종",
+          "summary": "서양 철학사에서 지워진 이슬람 철학자—그 삭제가 드러내는 앎의 정치학",
+          "philosopher": "이븐 루시드 (Ibn Rushd / Averroes)",
+          "tags": [
+            "철학사",
+            "지식의 정치학",
+            "이슬람 철학"
+          ],
+          "sourceUrl": "https://philosophersmag.com/the-commentator-vanishes/",
+          "originalTitle": "The Commentator Vanishes"
+        },
+        {
+          "title": "숫자가 건강을 대신할 때",
+          "summary": "피트니스 트래커가 점수를 올려줄수록, 우리는 왜 자신의 몸을 더 못 믿게 되는가?",
+          "philosopher": "찰스 굿하트 (Charles Goodhart)",
+          "tags": [
+            "몸",
+            "기술",
+            "자기소외"
+          ],
+          "sourceUrl": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954/",
+          "originalTitle": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment"
+        },
+        {
+          "title": "공감이 사라지는 시대",
+          "summary": "우리는 점점 타인의 고통에 무감각해지고 있다—그 이유는 무엇인가?",
+          "philosopher": "에드워드 티치너 (Edward Bradford Titchener)",
+          "tags": [
+            "공감",
+            "디지털 관계",
+            "감정 피로"
+          ],
+          "sourceUrl": "https://www.noemamag.com/the-end-of-empathy",
+          "originalTitle": "The End Of Empathy"
+        },
+        {
+          "title": "느리게 산다는 것의 철학",
+          "summary": "'깊은 시간'을 사유하는 인류학자가 말하는, 속도를 내려놓을 때 비로소 보이는 것들",
+          "philosopher": "빈센트 이알렌티 (Vincent Ialenti)",
+          "tags": [
+            "시간",
+            "속도",
+            "딥타임"
+          ],
+          "sourceUrl": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
+          "originalTitle": "An Anthropologist on a New Way to Slow Down and Change How We Live"
+        },
+        {
+          "title": "머릿속이 언제나 조용한 사람들",
+          "summary": "글을 읽을 때 내면의 목소리가 들리지 않는 사람들, 그 침묵은 무엇을 말하는가?",
+          "philosopher": "율리아나 자노비치 (Juliana Zanobi)",
+          "tags": [
+            "내면의 목소리",
+            "사유의 다양성",
+            "아나우라리아"
+          ],
+          "sourceUrl": "https://kangaeruhito.jp/article/764580",
+          "originalTitle": "8．アナウラリア――頭の中がずっと静か"
+        },
+        {
+          "title": "'대지로 돌아가라'는 꿈을 여전히 사는 사람들",
+          "summary": "문명을 떠나 손수 지은 유토피아에서 사는 사람들, 그 선택은 탈출인가 철학인가?",
+          "philosopher": "장-자크 루소 (Jean-Jacques Rousseau)",
+          "tags": [
+            "자연 공동체",
+            "문명 거부",
+            "귀농 철학"
+          ],
+          "sourceUrl": "https://wired.jp/article/whats-left-of-the-back-to-the-landers/",
+          "originalTitle": "自然のなかで暮らすという夢──「大地へ帰れ」運動をいまも生き続ける人々"
+        },
+        {
+          "title": "8천만 달러를 모은 게임사는 왜 열흘 만에 문을 닫았는가",
+          "summary": "찬사받던 게임이 출시 열흘 만에 사라진 이유, 그 이면에 숨은 창조와 자본의 역설",
+          "philosopher": "베르나르 스티글레르 (Bernard Stiegler)",
+          "tags": [
+            "디지털 창조물",
+            "기술과 자본",
+            "게임 산업"
+          ],
+          "sourceUrl": "https://wired.jp/article/why-bonfire-studios-is-closing-after-arkheron-launch/",
+          "originalTitle": "8,000万ドルを集めたゲーム会社は、なぜ新作発売10日で閉鎖を決めたのか"
         }
       ]
     }

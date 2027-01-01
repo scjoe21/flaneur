@@ -1,8 +1,24 @@
 {
   "sourceId": "le-precepteur",
   "sourceName": "Le Précepteur",
-  "fetchedAt": "2027-01-01T12:02:41.488912+00:00",
+  "fetchedAt": "2027-01-01T19:45:07.259901+00:00",
   "items": [
+    {
+      "title": "3H DE KANT",
+      "url": "https://www.youtube.com/watch?v=C1V79mqpGUc",
+      "description": "Qu'est-ce qui rend une action vraiment morale ? Notre raison peut-elle connaître la réalité telle qu'elle est ? Pourquoi est-il si important de penser par soi-même ? Cette compilation de 3 heures rassemble quatre épisodes consacrés à Emmanuel Kant.\n\nElle aborde les notions d'impératif catégorique, de devoir moral, de limites de la connaissance, de mensonge et d'autonomie de la pensée.\n\nSommaire :\n\n00:00:00 - L'impératif catégorique\n\n00:30:22 - Les limites de notre connaissance\n\n01:12:28 - Le men",
+      "date": "2027-01-01",
+      "thumbnail": "https://i4.ytimg.com/vi/C1V79mqpGUc/hqdefault.jpg",
+      "videoId": "C1V79mqpGUc",
+      "priority": 35,
+      "scoreDetail": {
+        "daily": 15,
+        "phil": 15,
+        "flaneur": 0,
+        "novelty": 5,
+        "total": 35
+      }
+    },
     {
       "title": "4H DE PLATON",
       "url": "https://www.youtube.com/watch?v=DI1GRr_luwI",
@@ -110,22 +126,6 @@
       "scoreDetail": {
         "daily": 15,
         "phil": 15,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 30
-      }
-    },
-    {
-      "title": "La trahison d'un ami",
-      "url": "https://www.youtube.com/shorts/0fVH6DYFN4s",
-      "description": "Il y a 2 000 ans, les stoïciens affirmaient déjà que ce qui nous met en colère, ce ne sont pas les autres, mais nos propres jugements. Dans cette vidéo, je vous explique pourquoi, dans la trahison d'un ami, ce qui nous fait souffrir n'est pas tant l'acte de trahison que nos attentes, nos espoirs et nos projections.\n\n🚀 Pensez à liker, à vous abonner et à partager !\n\nExtrait de l'épisode « LE STOÏCISME - Perdre sa colère » : https://youtu.be/RkiZ88orTIo\n\n#philosophie #précepteur #stoïcisme #colère",
-      "date": "2026-12-13",
-      "thumbnail": "https://i1.ytimg.com/vi/0fVH6DYFN4s/hqdefault.jpg",
-      "videoId": "0fVH6DYFN4s",
-      "priority": 30,
-      "scoreDetail": {
-        "daily": 20,
-        "phil": 10,
         "flaneur": 0,
         "novelty": 0,
         "total": 30

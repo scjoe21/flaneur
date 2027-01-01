@@ -1,7 +1,7 @@
 {
   "sourceId": "big-think",
   "sourceName": "Big Think",
-  "fetchedAt": "2027-01-01T12:03:10.746648+00:00",
+  "fetchedAt": "2027-01-01T19:45:26.408947+00:00",
   "items": [
     {
       "title": "How Wikipedia became a source of truth",
@@ -17,6 +17,22 @@
         "flaneur": 4,
         "novelty": 0,
         "total": 44
+      }
+    },
+    {
+      "title": "10 of Big Think’s favorite books in 2026",
+      "url": "https://bigthink.com/books/favorite-books-2026/",
+      "description": "Each year, I’m gobsmacked at how many books are published. According to  Bowker’s data , about 650,000 traditionally published books came out in 2025, with millions of indie titles also seeing release. The data isn’t in for 2026, but if trends continue, even more will have come out this year. \n No one has the time to read all the new books they want, even if their interests are narrow. If they aren’t, it is truly overwhelming to consider all the intriguing books you’ll miss. \n As Big Think’s boo",
+      "date": "Fri, 01 Jan 2027",
+      "thumbnail": "https://bigthink.com/wp-content/uploads/2026/12/Favorite-Books-of-2026.jpg?quality=85&w=640",
+      "videoId": "",
+      "priority": 25,
+      "scoreDetail": {
+        "daily": 20,
+        "phil": 5,
+        "flaneur": 0,
+        "novelty": 0,
+        "total": 25
       }
     },
     {
@@ -142,22 +158,6 @@
       "scoreDetail": {
         "daily": 0,
         "phil": 5,
-        "flaneur": 0,
-        "novelty": 0,
-        "total": 5
-      }
-    },
-    {
-      "title": "Planetary rings only arise from a violent past",
-      "url": "https://bigthink.com/starts-with-a-bang/planetary-rings/",
-      "description": "It was more than 400 years ago — all the way back in 1610 — that humanity got our first glimpse of planetary rings. Looking at Saturn through his primitive telescope, Galileo Galilei noted that there were protrusions coming out of both sides of its planetary disk: a feature that he likened to “ears” surrounding it. By mid-century, other astronomers like Christiaan Huygens had gone further and noted a gap separating these protrusions from the planet itself:  Saturn was surrounded by a giant ring ",
-      "date": "Tue, 29 Dec 2026",
-      "thumbnail": "https://bigthink.com/wp-content/uploads/2023/02/PIA17172.jpg?quality=85&w=640",
-      "videoId": "",
-      "priority": 5,
-      "scoreDetail": {
-        "daily": 5,
-        "phil": 0,
         "flaneur": 0,
         "novelty": 0,
         "total": 5
